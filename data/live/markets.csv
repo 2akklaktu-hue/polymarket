@@ -2499,3 +2499,6 @@ id,cid,slug,question,end,neg
 2498,0x3a6998fb31ff0ea9ffc69c6bd046913478dda862a10ff9904891f57b1ce1e7f1,atp-sweeny-schoolk-2026-11-28,Playford: Dane Sweeny vs Tristan Schoolkate,2026-12-06T00:30:00Z,0
 2499,0x195a84991ad6275e20f3905d7f0cc7704d2a5777766402bc68a58a9408f50bfd,h100-average-rental-price-in-june-2027-above-2pt80,Will the average Ornn H100 rental price in June 2027 be above $2.80?,2027-07-01T03:59:00Z,0
 2500,0x8d95c12e9eb7edb29c8d1b270a82088e2df4b11a9f196dd0c4134d5e3e4b074f,h100-average-rental-price-in-march-2027-above-3pt40,Will the average Ornn H100 rental price in March 2027 be above $3.40?,2027-04-01T03:59:00Z,0
+2501,0x23eeb0575dd290ffc08ad791c6addf587c61e9496f7797ca51bac02b1de71478,atp-matsuok-imamura-2026-11-28,Yokohama: Hayato Matsuoka vs Masamichi Imamura,2026-12-06T01:00:00Z,0
+2502,0x0e0c2832e752ee71a5ae4a7541190b18cac7449d470356c14b3a7be2588add7a,nfl-ten-jax-2026-11-29,Titans vs. Jaguars,2026-11-29T21:05:00Z,0
+2503,0x09d5a3b705c3caeb831b265cbf5ae599bbe6f1a2cb16fb92c1c32dc6909524cd,b200-average-rental-price-in-december-2028-above-9pt00,Will the average Ornn B200 rental price in December 2028 be above $9.00?,2029-01-01T04:59:00Z,0
