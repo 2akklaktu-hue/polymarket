@@ -2507,3 +2507,6 @@ id,cid,slug,question,end,neg
 2506,0xab07860f9c9b193d4d1ab2ebc943d6474f24d3e126ecd8f7329790c8f3764c01,crint-aus-gbr-2026-11-29,England Tour of Australia T20s: Australia vs England,2026-12-06T08:15:00Z,0
 2507,0x05f833290eabae49d925d94b7827809a527b2e4d8fbc5bd7063c98cb3e9613f3,h100-average-rental-price-in-june-2027-above-3pt80,Will the average Ornn H100 rental price in June 2027 be above $3.80?,2027-07-01T03:59:00Z,0
 2508,0x460b2dfbac252986b5280ee2bc8a5d89b2301bf69f82ab122defe1b21240bf72,h100-average-rental-price-in-june-2027-above-2pt60,Will the average Ornn H100 rental price in June 2027 be above $2.60?,2027-07-01T03:59:00Z,0
+2509,0x82b35ea901213bcceb48c8220bb44111656129f14a7a40773587f8c7090a5359,atp-ovchare-henning-2026-11-29,Hersonissos 4: Oleksandr Ovcharenko vs Philip Henning,2026-12-06T08:00:00Z,0
+2510,0x0fb7fe88bf8afe78ba10aac2c4598e44f4a3de39c86084ba6f12b5efbf808376,atp-faurel-duran-2026-11-29,Ankara: Thomas Faurel vs Tuncay Duran,2026-12-06T08:00:00Z,0
+2511,0x974708aeadc41001ac98d94bdb52a8953d7b62591763b7c2edfc961b96c46208,elon-musk-of-tweets-november-24-december-1-2026-240-259,"Will Elon Musk post 240-259 tweets from November 24 to December 1, 2026?",2026-12-01T17:00:00Z,1
