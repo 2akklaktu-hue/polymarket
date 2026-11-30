@@ -1,13 +1,13 @@
-живых рынков: 2098 | дешёвых исходов: 86
-подтверждения собраны по 4 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 86 | сильных: 0 | средних: 3 | ждут ИИ: 0 | с оценкой ИИ: 19
+живых рынков: 2072 | дешёвых исходов: 88
+подтверждения собраны по 9 исходам
+  ИИ: 9.0% (medium) при цене 9.1¢ — Will another country leave OPEC in 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 88 | сильных: 0 | средних: 3 | ждут ИИ: 0 | с оценкой ИИ: 19
   средний  ДА   8.1¢ рынок  7.5% | ИИ 14.0% (low) -> оценка 8.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Putin visits US by December 31, 2026?
-  средний  ДА  11.2¢ рынок 10.6% | ИИ 28.0% (medium) -> оценка 15.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | news (прислан) | Will Sheikh Hasina return to Bangladesh by December 17?
+  средний  ДА  12.6¢ рынок 11.5% | ИИ 28.0% (medium) -> оценка 16.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | news (прислан) | Will Sheikh Hasina return to Bangladesh by December 17?
   средний  ДА   3.5¢ рынок  3.1% | ИИ 3.0% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Mojtaba Khamenei be TIME Person of the Year 2026?
-  слабый   ДА   8.4¢ рынок  8.3% | ИИ 6.9% (low) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Foreign intervention in Gaza by December 31?
-  слабый   ДА   4.9¢ рынок  4.9% | ИИ 5.0% (low) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
-  слабый   ДА   6.5¢ рынок  6.3% | ИИ 5.0% (medium) -> оценка 5.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Donald Trump be TIME Person of the Year 2026?
-закрылось прошлых сигналов: 2
+  слабый   ДА   9.1¢ рынок  8.5% | ИИ 9.0% (medium) -> оценка 8.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will another country leave OPEC in 2026?
+  слабый   ДА   5.0¢ рынок  5.0% | ИИ 5.0% (low) -> оценка 5.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
+  слабый   ДА   7.3¢ рынок  7.1% | ИИ 5.0% (medium) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Donald Trump be TIME Person of the Year 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 34
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 38
