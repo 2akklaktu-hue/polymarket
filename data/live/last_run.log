@@ -1,12 +1,15 @@
-живых рынков: 2099 | дешёвых исходов: 101
-подтверждения собраны по 10 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 99 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 20
-  средний  ДА  10.7¢ рынок 10.2% | ИИ 28.0% (medium) -> оценка 15.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | news | Will Sheikh Hasina return to Bangladesh by December 17?
+живых рынков: 2098 | дешёвых исходов: 100
+подтверждения собраны по 8 исходам
+  ИИ: 5.0% (low) при цене 5.9¢ — Will the next US-Iran senior diplomatic meeting take place i [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
+оценено: 100 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 20
+  средний  ДА  10.6¢ рынок 10.1% | ИИ 28.0% (medium) -> оценка 15.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | news | Will Sheikh Hasina return to Bangladesh by December 17?
   средний  ДА   6.5¢ рынок  6.3% | ИИ 7.5% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Flávio Bolsonaro be the #1 searched person on Google this year?
   слабый   ДА   4.6¢ рынок  4.5% | ИИ 5.0% (medium) -> оценка 4.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Donald Trump be TIME Person of the Year 2026?
-  слабый   ДА   5.5¢ рынок  5.4% | ИИ 5.0% (low) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
   слабый   ДА   5.7¢ рынок  5.5% | ИИ 5.2% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
+  слабый   ДА   5.5¢ рынок  5.3% | ИИ 5.0% (low) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
   слабый   ДА   8.0¢ рынок  7.8% | ИИ 8.0% (low) -> оценка 7.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be TIME Person of the Year 2026?
+  -> снят: Will Donald Trump rank in Google’s Top 5 Most Searched Peopl — подтверждение пропало: оценка бота теперь 5.9%, Kalshi даёт 5.5%, рынок — 6.2%
+  -> снят: Will Trump pardon Jensen Huang before 2027? — подтверждение пропало: Kalshi даёт 5.5%, рынок — 6.8%
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 2 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
