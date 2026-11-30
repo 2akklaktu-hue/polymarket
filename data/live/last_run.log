@@ -1,14 +1,16 @@
-живых рынков: 2097 | дешёвых исходов: 77
-подтверждения собраны по 8 исходам
-  ИИ: 13.5% (low) при цене 14.0¢ — US x Iran Effective Ceasefire by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 77 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 17
-  средний  ДА  11.0¢ рынок 10.2% | ИИ 28.0% (medium) -> оценка 15.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | news | Will Sheikh Hasina return to Bangladesh by December 17?
-  средний  ДА  12.1¢ рынок 11.5% | ИИ 14.0% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Putin visits US by December 31, 2026?
-  слабый   ДА   7.2¢ рынок  7.1% | ИИ 6.9% (low) -> оценка 7.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Foreign intervention in Gaza by December 31?
+живых рынков: 2097 | дешёвых исходов: 84
+подтверждения собраны по 9 исходам
+  ИИ: 3.0% (low) при цене 3.4¢ — Will Mojtaba Khamenei be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
+оценено: 82 | сильных: 0 | средних: 3 | ждут ИИ: 0 | с оценкой ИИ: 18
+  средний  ДА   9.1¢ рынок  8.0% | ИИ 14.0% (low) -> оценка 8.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Putin visits US by December 31, 2026?
+  средний  ДА  11.2¢ рынок 10.7% | ИИ 28.0% (medium) -> оценка 15.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | news | Will Sheikh Hasina return to Bangladesh by December 17?
+  средний  ДА   3.4¢ рынок  3.0% | ИИ 3.0% (low) -> оценка 3.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Mojtaba Khamenei be TIME Person of the Year 2026?
+  слабый   ДА   8.0¢ рынок  8.0% | ИИ 6.9% (low) -> оценка 7.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Foreign intervention in Gaza by December 31?
+  слабый   ДА   5.5¢ рынок  5.5% | ИИ 5.0% (low) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
   слабый   ДА   6.5¢ рынок  6.3% | ИИ 5.0% (medium) -> оценка 5.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Donald Trump be TIME Person of the Year 2026?
-  слабый   НЕТ  4.5¢ рынок  4.4% | ИИ 4.2% (high) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   5.3¢ рынок  5.2% | ИИ 5.0% (low) -> оценка 5.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
-закрылось прошлых сигналов: 1
+  -> новый средний: ДА 11.2¢ | news | Will Sheikh Hasina return to Bangladesh by December 17?
+  -> новый средний: ДА 3.4¢ | venue | Will Mojtaba Khamenei be TIME Person of the Year 2026?
+  -> снят: Will Flávio Bolsonaro be the #1 searched person on Google th — рынок закрылся или ушёл из числа активных
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 2, снятых 1 — отправлено | под наблюдением: 2 | запросов к Polymarket: 39
