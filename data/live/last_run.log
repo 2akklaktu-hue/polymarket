@@ -1,13 +1,12 @@
-живых рынков: 2065 | дешёвых исходов: 90
-подтверждения собраны по 8 исходам
-  ИИ: 7.7% (medium) при цене 7.9¢ — Will "Steps" be the top global Netflix movie this week? [nvidia/nemotron-3-ultra-550b-a55b:free]
+живых рынков: 2059 | дешёвых исходов: 88
+подтверждения собраны по 7 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 89 | сильных: 0 | средних: 1 | ждут ИИ: 0 | с оценкой ИИ: 18
-  средний  ДА  10.7¢ рынок  9.9% | ИИ 28.0% (medium) -> оценка 15.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | news | Will Sheikh Hasina return to Bangladesh by December 17?
+оценено: 88 | сильных: 0 | средних: 1 | ждут ИИ: 0 | с оценкой ИИ: 17
+  средний  ДА  10.3¢ рынок  9.7% | ИИ 28.0% (medium) -> оценка 15.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | news | Will Sheikh Hasina return to Bangladesh by December 17?
   слабый   ДА   4.8¢ рынок  4.8% | ИИ 5.0% (medium) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Donald Trump be TIME Person of the Year 2026?
   слабый   ДА   5.5¢ рынок  5.5% | ИИ 5.0% (low) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
   слабый   ДА   7.9¢ рынок  7.8% | ИИ 7.5% (low) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Flávio Bolsonaro be the #1 searched person on Google this year?
-  слабый   ДА  12.2¢ рынок 11.9% | ИИ 11.0% (low) -> оценка 11.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Avengers: Doomsday be the top grossing movie of 2026?
-  слабый   НЕТ  7.9¢ рынок  7.7% | ИИ 7.7% (medium) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will "Steps" be the top global Netflix movie this week?
+  слабый   НЕТ  7.3¢ рынок  7.1% | ИИ 7.7% (medium) -> оценка 7.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will "Steps" be the top global Netflix movie this week?
+  слабый   ДА  12.3¢ рынок 11.9% | ИИ 11.0% (low) -> оценка 11.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Avengers: Doomsday be the top grossing movie of 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 32
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 36
