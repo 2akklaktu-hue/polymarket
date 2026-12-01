@@ -1,13 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 115
-подтверждения собраны по 10 исходам
-  ИИ: 13.5% (low) при цене 14.0¢ — Israel x Iran ceasefire continues through December 15? [nvidia/nemotron-3-ultra-550b-a55b:free]
+живых рынков: 2100 | дешёвых исходов: 112
+подтверждения собраны по 8 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
 оценено: 112 | сильных: 0 | средних: 3 | ждут ИИ: 0 | с оценкой ИИ: 24
-  средний  ДА   7.2¢ рынок  6.9% | ИИ 7.1% (low) -> оценка 6.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Flávio Bolsonaro be the #1 searched person on Google this year?
+  средний  ДА   7.0¢ рынок  6.9% | ИИ 7.1% (low) -> оценка 6.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Flávio Bolsonaro be the #1 searched person on Google this year?
   средний  ДА  14.1¢ рынок 13.5% | ИИ 13.5% (low) -> оценка 13.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Gina Hinojosa be TIME Person of the Year 2026?
-  средний  ДА   3.7¢ рынок  3.4% | ИИ 3.5% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | US imports Russian diesel by December 31?
-  слабый   ДА   4.4¢ рынок  4.3% | ИИ 5.0% (low) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
-  слабый   ДА   6.4¢ рынок  6.2% | ИИ 8.0% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be TIME Person of the Year 2026?
-  слабый   ДА   6.2¢ рынок  6.0% | ИИ 5.2% (low) -> оценка 5.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
+  средний  ДА   3.6¢ рынок  3.4% | ИИ 3.5% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | US imports Russian diesel by December 31?
+  слабый   ДА   4.1¢ рынок  4.0% | ИИ 5.0% (low) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
+  слабый   ДА   7.1¢ рынок  7.0% | ИИ 7.0% (low) -> оценка 7.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Donald Trump be TIME Person of the Year 2026?
+  слабый   НЕТ  8.9¢ рынок  8.7% | ИИ 7.5% (low) -> оценка 8.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang publicly testify before Congress by December 3, 2026
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 39
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 35
