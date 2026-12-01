@@ -12,7 +12,7 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-11-18T13:53:39Z,digest,слабый,0x52226ec4393285ffc942019f20e3210e9311fc64cf1c7a9d1e9fbf27237352a6,YES,0.0592,0.0535,0.0700,0.0604,,"Will Gavin Newsom announce a Presidential run by December 31, 2026?",
 2026-11-18T13:53:39Z,digest,слабый,0x01248b04a39b281ca18c0352a243e1d6f6cf5f99f36a21675e7b9e1f3b0deb72,YES,0.0590,0.0525,0.0510,0.0523,,Will Kuwait recognize Israel by December 31?,
 2026-11-19T12:54:01Z,digest,средний,0x7d542d01581ab32518a4131ef852dbc5167697c8dd9600f3fb0c24df2a417ce1,YES,0.0500,0.0480,0.0700,0.0546,venue,US imports Russian diesel by November 30?,
-2026-11-19T12:54:01Z,digest,слабый,0xa1ed5e3ec8604bac737a1ea5a4c82ef672d685462fd9cb56343c357223ccd0fb,YES,0.1270,0.1230,0.1500,0.1270,,"Israeli airspace closed by November 30, 2026?",
+2026-11-19T12:54:01Z,digest,слабый,0xa1ed5e3ec8604bac737a1ea5a4c82ef672d685462fd9cb56343c357223ccd0fb,YES,0.1270,0.1230,0.1500,0.1270,,"Israeli airspace closed by November 30, 2026?",lose
 2026-11-19T12:54:01Z,digest,слабый,0xe34a08b2a8d0f9e5033dc1bc1ee153509e414196c3e8044d5e99b64b974eeea6,YES,0.0360,0.0355,0.0350,0.0354,,Israel x Turkey military clash before 2027?,
 2026-11-20T11:26:21Z,digest,слабый,0x7c5b4ba0bbdaac06e5fbbe38f6aa582ef0278e162ac91e175d475ab887346c8a,YES,0.0576,0.0525,0.0650,0.0563,,Will Kai Cenat finish his GTA VI marathon by November 22?,win
 2026-11-21T09:42:15Z,digest,средний,0x9db8905bffc0df478b336591504245614c631976329df65efd7609f32167a693,YES,0.0918,0.0895,0.8000,0.3879,news,Will 1 Fed rate hike happen in 2026?,
@@ -35,14 +35,14 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-11-23T16:29:48Z,strong,сильный,0x9b1a03b41a1a68c209e9c3caf3d8af3f878420d6dbe8cb8afffd66049e73b114,NO,0.0394,0.0335,0.0730,0.0501,news+whales,Another Fed rate hike in 2026?,
 2026-11-23T16:29:49Z,alert,средний,0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827,YES,0.0440,0.0370,,,venue,Will there be at least 10000 measles cases in the U.S. in 2026?,
 2026-11-23T17:25:49Z,strong,сильный,0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0,YES,0.0303,0.0295,0.0530,0.0394,news+whales,Will there be no change in Fed interest rates after the December 2026 meeting?,
-2026-11-23T20:15:12Z,alert,средний,0xca5c9aac1854c8358c003993254bc069a21a58930ffe2cb2bfbebd4f7d34c214,YES,0.1460,0.1350,,,whales,"Kimberly Powell announced resignation or removal by November 30, 2026?",
+2026-11-23T20:15:12Z,alert,средний,0xca5c9aac1854c8358c003993254bc069a21a58930ffe2cb2bfbebd4f7d34c214,YES,0.1460,0.1350,,,whales,"Kimberly Powell announced resignation or removal by November 30, 2026?",lose
 2026-11-23T21:11:56Z,alert,средний,0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46,YES,0.1253,0.1100,,,venue,Will Anthropic have the best AI model at the end of December 2026?,
 2026-11-24T00:03:50Z,alert,средний,0x2fa62443d655983d31aeed0fcb2d803bc13586bc8c7a947063a79506c4101e46,NO,0.0707,0.0650,,,venue,Will Lindsay Clancy rank in Google’s Top 5 Most Searched People in the US of 2026?,
 2026-11-24T13:28:44Z,alert,средний,0xab345686c04663dea92c753a0d9e28080961b889cdfd1e37d400c272d4c72a94,NO,0.1149,0.1050,,,venue,Will Google have the third highest OpenRouter market share the week of November 23?,lose
 2026-11-24T16:18:39Z,alert,средний,0x48a3e95c0bc1b9305e56445a7affcb857fd61e0ae0d78a4778310a1108ceb08a,YES,0.0908,0.0850,,,venue,Will Marco Rubio leave the Trump administration before 2027?,
 2026-11-25T00:06:41Z,alert,средний,0x79047bbe7d17ba36eaed8d6317845819cfd3725838afd1638affac5d99fcfcec,YES,0.0474,0.0435,,,venue,Will Flávio Bolsonaro be the #1 searched person on Google this year?,
 2026-11-25T00:06:41Z,alert,средний,0x1d64e87444a527dc7363c4c4f9b1ba3d4096944d4e15f98ebb0c6ec065efc63b,NO,0.0585,0.0535,,,venue,Will Trump meet with Mohammed bin Salman in 2026?,
-2026-11-25T09:51:56Z,digest,средний,0xca5c9aac1854c8358c003993254bc069a21a58930ffe2cb2bfbebd4f7d34c214,YES,0.0733,0.0650,0.0750,0.0665,whales,"Kimberly Powell announced resignation or removal by November 30, 2026?",
+2026-11-25T09:51:56Z,digest,средний,0xca5c9aac1854c8358c003993254bc069a21a58930ffe2cb2bfbebd4f7d34c214,YES,0.0733,0.0650,0.0750,0.0665,whales,"Kimberly Powell announced resignation or removal by November 30, 2026?",lose
 2026-11-25T11:45:07Z,alert,средний,0x84064fc8eaa80d257f8673867b0a3c84c1935aeb9fda5a74cecd14b3a2c8b94c,YES,0.0797,0.0740,,,venue,"Ilhan Omar arrested by December 31, 2026?",
 2026-11-26T00:19:59Z,alert,средний,0xdf534da8c97a6b652a03140e40b621508d409ad95de50249d94a3c410b1b7621,YES,0.0807,0.0750,0.0800,0.0758,venue,Trump declassifies new UFO files by December 15?,
 2026-11-26T09:38:53Z,digest,средний,0xdf534da8c97a6b652a03140e40b621508d409ad95de50249d94a3c410b1b7621,YES,0.1211,0.1100,0.1200,0.1115,venue,Trump declassifies new UFO files by December 15?,
@@ -61,3 +61,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-11-29T09:36:12Z,digest,средний,0x29c56e4a6b8cc8d889f3c0f928312f18ed79300b863c88dab941e7bd68946d19,YES,0.0980,0.0885,0.2800,0.1459,news,Will Sheikh Hasina return to Bangladesh by December 17?,
 2026-11-30T20:16:04Z,alert,средний,0x78dec188011aa0e913ad017a4e377f2f832ca63e14d2adefa5011c3dd3f78cb2,YES,0.0343,0.0300,0.0300,0.0300,venue,Will Mojtaba Khamenei be TIME Person of the Year 2026?,
 2026-12-01T01:59:41Z,alert,средний,0x528c9e678b30a590d2d408e250a69a31503c57dc0a14756146109485be61bcb1,YES,0.1211,0.1150,0.1150,0.1150,venue,Will Joshua Turek be TIME Person of the Year 2026?,
+2026-12-01T07:38:34Z,alert,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,
