@@ -62,3 +62,6 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-11-30T20:16:04Z,alert,средний,0x78dec188011aa0e913ad017a4e377f2f832ca63e14d2adefa5011c3dd3f78cb2,YES,0.0343,0.0300,0.0300,0.0300,venue,Will Mojtaba Khamenei be TIME Person of the Year 2026?,
 2026-12-01T01:59:41Z,alert,средний,0x528c9e678b30a590d2d408e250a69a31503c57dc0a14756146109485be61bcb1,YES,0.1211,0.1150,0.1150,0.1150,venue,Will Joshua Turek be TIME Person of the Year 2026?,
 2026-12-01T07:38:34Z,alert,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,
+2026-12-01T09:33:09Z,alert,средний,0x182c4ed2f471ae9281f292aa88abac70c0b94c38442261d4a6edf8271e913290,YES,0.0390,0.0345,0.0350,0.0346,venue,US imports Russian diesel by December 31?,
+2026-12-01T09:33:09Z,digest,средний,0x182c4ed2f471ae9281f292aa88abac70c0b94c38442261d4a6edf8271e913290,YES,0.0390,0.0345,0.0350,0.0346,venue,US imports Russian diesel by December 31?,
+2026-12-01T09:33:09Z,digest,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,
