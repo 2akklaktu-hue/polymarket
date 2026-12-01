@@ -2621,3 +2621,5 @@ id,cid,slug,question,end,neg
 2620,0x5c5b2f0e777ee92122c819ac96c16f38c4c94c843ab8de31f95be88d324ff7c9,will-rsa-2048-be-factored-by-december-31-2028,"Will the RSA-2048 challenge number be factored by December 31, 2028?",2029-01-01T04:59:00Z,0
 2621,0x59925ff5a84e6eaebd1ed1c6dd776ed27264fd9c52ba99c7020c630f3f720f75,will-san-francisco-49ers-win-the-2027-nfl-nfc-championship-832,Will San Francisco 49ers win the 2027 NFL NFC Championship?,2027-01-25T00:00:00Z,1
 2622,0xf6ecbdccc8c5139875da5ac5df461cf5d8c12abe2776baf9461dbecaeb3ab864,will-ac-milan-win-the-2026-27-serie-a-championship-20260701200118401,Will AC Milan win the 2026-27 Serie A Championship?,2027-05-30T23:59:00Z,1
+2623,0x01830bef19aa396d49ea8fbc5b042846a5000000000000000000000000000000,kim-jong-un-visits-china-by-december-31-2026,"Kim Jong Un visits China by December 31, 2026?",2027-01-01T04:59:00Z,0
+2624,0x00fa983ebd0f1c5392b7b1f5ef321d4e5823734f995ac53db10c0d7ee23abc9d,gpu-compute-futures-traded-in-the-us-by-december-31-2026,"Will a GPU compute futures contract trade on a US exchange by December 31, 2026?",2027-01-01T04:59:00Z,0
