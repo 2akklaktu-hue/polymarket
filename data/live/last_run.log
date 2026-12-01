@@ -1,14 +1,13 @@
-живых рынков: 2095 | дешёвых исходов: 89
-подтверждения собраны по 9 исходам
-  ИИ: 11.5% (low) при цене 12.1¢ — Will Joshua Turek be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
-оценено: 89 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 18
+живых рынков: 2042 | дешёвых исходов: 87
+подтверждения собраны по 8 исходам
+  ИИ: 7.1% (low) при цене 7.2¢ — Will Flávio Bolsonaro be the #1 searched person on Google th [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
+оценено: 87 | сильных: 0 | средних: 3 | ждут ИИ: 0 | с оценкой ИИ: 19
   средний  ДА   9.1¢ рынок  8.5% | ИИ 14.0% (low) -> оценка 9.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Putin visits US by December 31, 2026?
-  средний  ДА  12.1¢ рынок 11.5% | ИИ 11.5% (low) -> оценка 11.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Joshua Turek be TIME Person of the Year 2026?
-  слабый   ДА   5.8¢ рынок  5.7% | ИИ 5.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Donald Trump be TIME Person of the Year 2026?
+  средний  ДА   7.2¢ рынок  7.1% | ИИ 7.1% (low) -> оценка 7.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Flávio Bolsonaro be the #1 searched person on Google this year?
+  средний  ДА  13.1¢ рынок 12.0% | ИИ 11.5% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Joshua Turek be TIME Person of the Year 2026?
   слабый   ДА   4.8¢ рынок  4.8% | ИИ 5.0% (low) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
-  слабый   НЕТ  4.8¢ рынок  4.7% | ИИ 4.2% (high) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   7.0¢ рынок  6.8% | ИИ 8.0% (low) -> оценка 6.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be TIME Person of the Year 2026?
-  -> новый средний: ДА 12.1¢ | venue | Will Joshua Turek be TIME Person of the Year 2026?
+  слабый   ДА   6.0¢ рынок  5.8% | ИИ 5.0% (medium) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Donald Trump be TIME Person of the Year 2026?
+  слабый   НЕТ  4.8¢ рынок  4.8% | ИИ 4.2% (high) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
 
-сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 38
