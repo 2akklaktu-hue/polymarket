@@ -1,13 +1,14 @@
-живых рынков: 2079 | дешёвых исходов: 103
-подтверждения собраны по 10 исходам
-  ИИ: 14.5% (low) при цене 15.1¢ — Will Trump's approval rating hit 35% in 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
-оценено: 103 | сильных: 0 | средних: 3 | ждут ИИ: 0 | с оценкой ИИ: 28
-  средний  ДА   3.3¢ рынок  3.2% | ИИ 4.0% (low) -> оценка 3.3% [baidu/ernie-5.5-flash-preview:free] | venue (прислан) | Will Donald Trump rank in Google’s Top 5 Most Searched People of 2026?
-  средний  ДА   4.7¢ рынок  4.5% | ИИ 5.0% (low) -> оценка 4.6% [baidu/ernie-5.5-flash-preview:free] | venue (прислан) | Will Marco Rubio leave the Trump administration before 2027?
-  средний  ДА  11.5¢ рынок 10.8% | ИИ 10.7% (low) -> оценка 10.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | AI bubble burst in 2026?
-  слабый   ДА   4.5¢ рынок  4.5% | ИИ 3.5% (low) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US imports Russian diesel by December 31?
+живых рынков: 1976 | дешёвых исходов: 100
+подтверждения собраны по 11 исходам
+  ИИ: 3.3% (low) при цене 3.4¢ — Will Victor Glover be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
+оценено: 100 | сильных: 0 | средних: 3 | ждут ИИ: 0 | с оценкой ИИ: 30
+  средний  ДА   3.4¢ рынок  3.3% | ИИ 3.3% (low) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Victor Glover be TIME Person of the Year 2026?
+  средний  ДА   4.6¢ рынок  4.4% | ИИ 5.0% (low) -> оценка 4.5% [baidu/ernie-5.5-flash-preview:free] | venue (прислан) | Will Marco Rubio leave the Trump administration before 2027?
+  средний  ДА  11.4¢ рынок 10.8% | ИИ 10.7% (low) -> оценка 10.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | AI bubble burst in 2026?
   слабый   ДА   6.2¢ рынок  6.0% | ИИ 7.0% (low) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Donald Trump be TIME Person of the Year 2026?
   слабый   НЕТ  5.7¢ рынок  5.6% | ИИ 6.7% (high) -> оценка 6.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
+  слабый   ДА   5.1¢ рынок  5.1% | ИИ 4.5% (low) -> оценка 5.0% [recursive/flint-v1.0:free] | без подтверждений | Will Jensen Huang be TIME Person of the Year 2026?
+  -> новый средний: ДА 3.4¢ | venue | Will Victor Glover be TIME Person of the Year 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 39
+сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 4 | запросов к Polymarket: 39
