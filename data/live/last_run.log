@@ -1,13 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 86
-подтверждения собраны по 9 исходам
-  ИИ: 11.0% (low) при цене 12.1¢ — Will Howard Lutnick leave the Trump administration before 20 [nvidia/nemotron-3-ultra-550b-a55b:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 86 | сильных: 0 | средних: 0 | ждут ИИ: 0 | с оценкой ИИ: 24
+живых рынков: 2082 | дешёвых исходов: 88
+подтверждения собраны по 10 исходам
+  ИИ: 6.5% (low) при цене 7.0¢ — Russia x Ukraine ceasefire agreement by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 87 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 22
+  средний  ДА   3.2¢ рынок  3.1% | ИИ 3.3% (low) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Victor Glover be TIME Person of the Year 2026?
+  средний  ДА   4.1¢ рынок  4.0% | ИИ 6.0% (low) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Dario Amodei be TIME Person of the Year 2026?
   слабый   ДА   4.8¢ рынок  4.8% | ИИ 5.0% (medium) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
-  слабый   ДА   7.8¢ рынок  7.7% | ИИ 4.5% (medium) -> оценка 6.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US imports Russian diesel by December 31?
-  слабый   ДА   3.3¢ рынок  3.2% | ИИ 3.5% (low) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
-  слабый   НЕТ  5.2¢ рынок  5.2% | ИИ 6.7% (high) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   3.6¢ рынок  3.6% | ИИ 3.5% (low) -> оценка 3.5% [baidu/ernie-5.5-flash-preview:free] | без подтверждений | Will the Fed increase interest rates by 50+ bps after the December 202
-  слабый   ДА   7.4¢ рынок  7.2% | ИИ 7.1% (low) -> оценка 7.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Flávio Bolsonaro be the #1 searched person on Google this year?
+  слабый   ДА   3.4¢ рынок  3.4% | ИИ 3.5% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
+  слабый   ДА   6.1¢ рынок  5.9% | ИИ 7.0% (low) -> оценка 6.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Donald Trump be TIME Person of the Year 2026?
+  слабый   НЕТ  5.0¢ рынок  5.0% | ИИ 6.7% (high) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 37
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 42
