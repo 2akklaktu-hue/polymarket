@@ -67,3 +67,6 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-01T09:33:09Z,digest,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,
 2026-12-01T13:36:25Z,alert,средний,0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168,YES,0.1118,0.1065,0.1070,0.1066,whales,AI bubble burst in 2026?,
 2026-12-02T04:46:58Z,alert,средний,0x44bec47228dbab8e0a04621bb46311ca732cabb461979bad372c7ad6e87ac667,YES,0.0474,0.0450,0.0450,0.0450,venue,Will Jensen Huang be TIME Person of the Year 2026?,
+2026-12-02T09:48:34Z,digest,средний,0xa5773c68b749cfb85b05d58d32816096d72b6b3da65f10a9e9f8c1c29dc5f852,YES,0.0394,0.0330,0.0400,0.0341,venue,Will Donald Trump rank in Google’s Top 5 Most Searched People of 2026?,
+2026-12-02T09:48:34Z,digest,средний,0x48a3e95c0bc1b9305e56445a7affcb857fd61e0ae0d78a4778310a1108ceb08a,YES,0.0474,0.0450,0.0500,0.0457,venue,Will Marco Rubio leave the Trump administration before 2027?,
+2026-12-02T09:48:34Z,digest,средний,0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168,YES,0.1191,0.1100,0.1070,0.1095,whales,AI bubble burst in 2026?,
