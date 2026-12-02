@@ -66,3 +66,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-01T09:33:09Z,digest,средний,0x182c4ed2f471ae9281f292aa88abac70c0b94c38442261d4a6edf8271e913290,YES,0.0390,0.0345,0.0350,0.0346,venue,US imports Russian diesel by December 31?,
 2026-12-01T09:33:09Z,digest,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,
 2026-12-01T13:36:25Z,alert,средний,0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168,YES,0.1118,0.1065,0.1070,0.1066,whales,AI bubble burst in 2026?,
+2026-12-02T04:46:58Z,alert,средний,0x44bec47228dbab8e0a04621bb46311ca732cabb461979bad372c7ad6e87ac667,YES,0.0474,0.0450,0.0450,0.0450,venue,Will Jensen Huang be TIME Person of the Year 2026?,
