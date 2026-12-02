@@ -1,13 +1,14 @@
-живых рынков: 2094 | дешёвых исходов: 94
-подтверждения собраны по 10 исходам
-  ИИ: 5.0% (medium) при цене 5.3¢ — Will Hamas agree to disarm by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 11 оценок из 16, бесплатно
-оценено: 93 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 27
+живых рынков: 2010 | дешёвых исходов: 90
+подтверждения собраны по 8 исходам
+  ИИ: 10.5% (low) при цене 11.1¢ — Will November 2026 CPI MoM be -0.3% or lower? [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 12 оценок из 16, бесплатно
+оценено: 90 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 27
   средний  ДА   4.7¢ рынок  4.5% | ИИ 5.0% (low) -> оценка 4.6% [baidu/ernie-5.5-flash-preview:free] | venue (прислан) | Will Marco Rubio leave the Trump administration before 2027?
-  средний  ДА  13.9¢ рынок 13.2% | ИИ 10.7% (low) -> оценка 12.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | AI bubble burst in 2026?
+  средний  ДА  13.7¢ рынок 12.7% | ИИ 10.7% (low) -> оценка 12.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | AI bubble burst in 2026?
   слабый   ДА   3.5¢ рынок  3.5% | ИИ 3.5% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
   слабый   ДА   6.0¢ рынок  5.8% | ИИ 4.5% (low) -> оценка 5.6% [recursive/flint-v1.0:free] | без подтверждений | Will Jensen Huang be TIME Person of the Year 2026?
-  слабый   НЕТ  6.0¢ рынок  5.8% | ИИ 6.7% (high) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
+  слабый   НЕТ  5.6¢ рынок  5.4% | ИИ 6.7% (high) -> оценка 6.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
   слабый   ДА   5.3¢ рынок  5.2% | ИИ 5.0% (medium) -> оценка 5.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
+  -> снят: Will Victor Glover be TIME Person of the Year 2026? — подтверждение пропало: оценка бота теперь 3.6%, Kalshi даёт 4.5%, рынок — 3.7%
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 39
+сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 2 | запросов к Polymarket: 34
