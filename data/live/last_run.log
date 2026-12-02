@@ -1,15 +1,13 @@
-живых рынков: 2095 | дешёвых исходов: 106
-подтверждения собраны по 8 исходам
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (503: Provider returned error)
-  ! ИИ: baidu/ernie-5.5-flash-preview:free не ответила (429: Provider returned error)
-  ИИ: 98.0% (high) при цене 4.9¢ — Kim Jong Un visits China by December 31, 2026? [nvidia/nemotron-3.5-lightning:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
-оценено: 106 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 25
+живых рынков: 2092 | дешёвых исходов: 103
+подтверждения собраны по 10 исходам
+  ИИ: 3.5% (medium) при цене 3.2¢ — Will Trump pardon Jensen Huang before 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
+оценено: 103 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 23
   средний  ДА   4.8¢ рынок  4.5% | ИИ 5.0% (low) -> оценка 4.5% [baidu/ernie-5.5-flash-preview:free] | venue (прислан) | Will Marco Rubio leave the Trump administration before 2027?
-  средний  ДА  11.0¢ рынок 10.4% | ИИ 10.7% (low) -> оценка 10.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | AI bubble burst in 2026?
-  слабый   ДА   5.0¢ рынок  5.0% | ИИ 10.0% (low) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+  средний  ДА  10.6¢ рынок 10.1% | ИИ 10.7% (low) -> оценка 10.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | AI bubble burst in 2026?
+  слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.5% (medium) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Trump pardon Jensen Huang before 2027?
   слабый   ДА   4.7¢ рынок  4.7% | ИИ 3.5% (low) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US imports Russian diesel by December 31?
   слабый   ДА   8.1¢ рынок  8.0% | ИИ 7.1% (low) -> оценка 7.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Flávio Bolsonaro be the #1 searched person on Google this year?
-  слабый   ДА   6.2¢ рынок  6.0% | ИИ 7.0% (low) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Donald Trump be TIME Person of the Year 2026?
+  слабый   ДА   6.2¢ рынок  6.0% | ИИ 5.2% (low) -> оценка 5.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 37
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 41
