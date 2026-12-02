@@ -1,13 +1,13 @@
-живых рынков: 2082 | дешёвых исходов: 84
-подтверждения собраны по 7 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 84 | сильных: 0 | средних: 0 | ждут ИИ: 0 | с оценкой ИИ: 23
+живых рынков: 2100 | дешёвых исходов: 86
+подтверждения собраны по 9 исходам
+  ИИ: 11.0% (low) при цене 12.1¢ — Will Howard Lutnick leave the Trump administration before 20 [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
+оценено: 86 | сильных: 0 | средних: 0 | ждут ИИ: 0 | с оценкой ИИ: 24
   слабый   ДА   4.8¢ рынок  4.8% | ИИ 5.0% (medium) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
-  слабый   ДА   3.5¢ рынок  3.5% | ИИ 3.5% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
-  слабый   НЕТ  5.6¢ рынок  5.4% | ИИ 6.7% (high) -> оценка 6.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   4.1¢ рынок  4.0% | ИИ 3.5% (low) -> оценка 4.0% [baidu/ernie-5.5-flash-preview:free] | без подтверждений | Will the Fed increase interest rates by 50+ bps after the December 202
-  слабый   ДА   6.3¢ рынок  6.1% | ИИ 7.0% (low) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Donald Trump be TIME Person of the Year 2026?
+  слабый   ДА   7.8¢ рынок  7.7% | ИИ 4.5% (medium) -> оценка 6.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US imports Russian diesel by December 31?
+  слабый   ДА   3.3¢ рынок  3.2% | ИИ 3.5% (low) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
+  слабый   НЕТ  5.2¢ рынок  5.2% | ИИ 6.7% (high) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
+  слабый   ДА   3.6¢ рынок  3.6% | ИИ 3.5% (low) -> оценка 3.5% [baidu/ernie-5.5-flash-preview:free] | без подтверждений | Will the Fed increase interest rates by 50+ bps after the December 202
   слабый   ДА   7.4¢ рынок  7.2% | ИИ 7.1% (low) -> оценка 7.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Flávio Bolsonaro be the #1 searched person on Google this year?
-  -> снят: AI bubble burst in 2026? — подтверждение пропало: оценка бота теперь 12%, Manifold даёт 10%, рынок — 13%
 
-сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 0 | запросов к Polymarket: 37
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 37
