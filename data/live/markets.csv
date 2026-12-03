@@ -2775,3 +2775,6 @@ id,cid,slug,question,end,neg
 2774,0x65d9aebd2ead1efd9c9cdbed220e66da909ad4d7e8d113d78ffb09a5b9115d47,bitcoin-above-50k-on-december-5-2026,"Will the price of Bitcoin be above $50,000 on December 5?",2026-12-05T17:00:00Z,0
 2775,0x01f15ad01971e7d0e80c486f4986cddf72000000000000000000000000000000,will-bitcoin-reach-75k-in-december-2026,"Will Bitcoin reach $75,000 in December?",2027-01-01T05:00:00Z,0
 2776,0x1490febefdc84d2dd9351727d8dfe9569c584735d0275ffd565eeae350ccafba,will-the-swiss-national-bank-increase-the-snb-policy-rate-by-25-bps-at-the-december-meeting,Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meeting?,2026-12-10T00:00:00Z,1
+2777,0xb00a88b8abe4dc54e062d27898e0f39992481a4ec92b29f20f343c374149371b,wta-dodin-hodzic-2026-12-03,Angers: Oceane Dodin vs Mina Hodzic,2026-12-10T09:00:00Z,0
+2778,0x6e461f3d14cceb8f69c8e4032aa61471f403e88b5e21c17c998ac358236b2051,bitcoin-above-58k-on-december-4-2026,"Will the price of Bitcoin be above $58,000 on December 4?",2026-12-04T17:00:00Z,0
+2779,0x3d1acea3a1a8c24dffa7972ddb21a709699dfa4ed06892a192a305b37fb51916,elon-musk-of-tweets-november-27-december-4-2026-380-399,"Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?",2026-12-04T17:00:00Z,1
