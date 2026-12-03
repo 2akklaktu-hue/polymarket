@@ -1,13 +1,14 @@
-живых рынков: 2098 | дешёвых исходов: 94
-подтверждения собраны по 8 исходам
-  ИИ: 5.0% (low) при цене 4.9¢ — Will the Fed increase interest rates by 50+ bps after the De [nvidia/nemotron-3-ultra-550b-a55b:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 94 | сильных: 0 | средних: 0 | ждут ИИ: 0 | с оценкой ИИ: 22
+живых рынков: 2100 | дешёвых исходов: 98
+подтверждения собраны по 6 исходам
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (0: ReadTimeout)
+  ИИ: 7.0% (low) при цене 8.4¢ — Will a polynomial-time classical factoring algorithm be foun [baidu/ernie-5.5-flash-preview:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 98 | сильных: 0 | средних: 0 | ждут ИИ: 0 | с оценкой ИИ: 24
   слабый   ДА   4.1¢ рынок  4.0% | ИИ 5.0% (medium) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
   слабый   ДА   3.4¢ рынок  3.4% | ИИ 3.5% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
+  слабый   ДА   6.7¢ рынок  6.6% | ИИ 6.0% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
+  слабый   ДА   4.7¢ рынок  4.7% | ИИ 5.0% (low) -> оценка 4.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed increase interest rates by 50+ bps after the December 202
   слабый   ДА   7.6¢ рынок  7.4% | ИИ 7.0% (low) -> оценка 7.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Donald Trump be TIME Person of the Year 2026?
-  слабый   НЕТ  6.2¢ рынок  6.0% | ИИ 6.7% (high) -> оценка 6.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   5.3¢ рынок  5.2% | ИИ 4.5% (medium) -> оценка 5.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US imports Russian diesel by December 31?
-  слабый   НЕТ  3.4¢ рынок  3.3% | ИИ 3.6% (medium) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Israel x Iran ceasefire continues through December 6?
+  слабый   НЕТ  5.9¢ рынок  5.7% | ИИ 6.7% (high) -> оценка 6.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 31
