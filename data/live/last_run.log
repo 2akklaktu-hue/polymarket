@@ -1,13 +1,13 @@
-живых рынков: 2069 | дешёвых исходов: 92
-подтверждения собраны по 9 исходам
-  ИИ: 3.5% (medium) при цене 3.7¢ — Will a new country join the Abraham Accords before 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
-оценено: 92 | сильных: 0 | средних: 1 | ждут ИИ: 0 | с оценкой ИИ: 19
+живых рынков: 2099 | дешёвых исходов: 98
+подтверждения собраны по 11 исходам
+  ИИ: 11.0% (low) при цене 11.9¢ — US x Iran effective ceasefire continues through December 3,  [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
+оценено: 98 | сильных: 0 | средних: 2 | ждут ИИ: 0 | с оценкой ИИ: 24
+  средний  ДА  11.1¢ рынок 10.5% | ИИ 11.5% (low) -> оценка 10.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Joshua Turek be TIME Person of the Year 2026?
   средний  ДА  11.1¢ рынок 10.5% | ИИ 11.0% (low) -> оценка 10.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Howard Lutnick leave the Trump administration before 2027?
-  слабый   НЕТ  4.8¢ рынок  4.8% | ИИ 6.7% (high) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
+  слабый   ДА   4.2¢ рынок  4.0% | ИИ 4.5% (medium) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Marco Rubio leave the Trump administration before 2027?
   слабый   ДА   4.8¢ рынок  4.8% | ИИ 5.0% (medium) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
-  слабый   ДА   3.7¢ рынок  3.6% | ИИ 3.5% (medium) -> оценка 3.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will a new country join the Abraham Accords before 2027?
   слабый   ДА   3.4¢ рынок  3.4% | ИИ 3.5% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
   слабый   ДА   8.1¢ рынок  8.0% | ИИ 7.0% (low) -> оценка 7.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Donald Trump be TIME Person of the Year 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 40
