@@ -2797,3 +2797,4 @@ id,cid,slug,question,end,neg
 2796,0x0157f2f83a4a9c223770e438ce335ad941000000000000000000000000000000,will-bitcoin-reach-80k-in-december-2026,"Will Bitcoin reach $80,000 in December?",2027-01-01T05:00:00Z,0
 2797,0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000,will-bitcoin-dip-to-40k-in-december-2026,"Will Bitcoin dip to $40,000 in December?",2027-01-01T05:00:00Z,0
 2798,0x0694928e9fcce564153080b9a952f5baa593f119a9efa8b908e51deb784253ee,bitcoin-above-50k-on-december-6-2026,"Will the price of Bitcoin be above $50,000 on December 6?",2026-12-06T17:00:00Z,0
+2799,0x01a58da09fb7f52482d1b0debd2d647580000000000000000000000000000000,cs2-g2-lgc-2026-12-04,Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3,2026-12-04T10:00:00Z,0
