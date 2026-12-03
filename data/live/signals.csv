@@ -72,3 +72,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-02T09:48:34Z,digest,средний,0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168,YES,0.1191,0.1100,0.1070,0.1095,whales,AI bubble burst in 2026?,
 2026-12-02T12:39:28Z,alert,средний,0x22215d1b4337eb3bf7dc9778e934e8b81622ee452eec229ecaa00c8f7d2b209c,YES,0.0343,0.0330,0.0330,0.0330,venue,Will Victor Glover be TIME Person of the Year 2026?,
 2026-12-02T23:55:09Z,alert,средний,0x6eb86679303704bfc4dc014b21914063124bdd26702a77f5bc1d6d1aa6178483,YES,0.1110,0.1050,0.1100,0.1058,venue,Will Howard Lutnick leave the Trump administration before 2027?,
+2026-12-03T09:20:21Z,digest,средний,0x528c9e678b30a590d2d408e250a69a31503c57dc0a14756146109485be61bcb1,YES,0.1110,0.1050,0.1150,0.1065,venue,Will Joshua Turek be TIME Person of the Year 2026?,
