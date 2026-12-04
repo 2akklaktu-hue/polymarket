@@ -2837,3 +2837,5 @@ id,cid,slug,question,end,neg
 2836,0x80204d78d53d2760e72a698fb355343b39f743a4ba43b4c769e4681b4a0bd504,b200-average-rental-price-in-february-2027-above-6pt50,Will the average Ornn B200 rental price in February 2027 be above $6.50?,2027-03-01T04:59:00Z,0
 2837,0x01c2a8cf62cf940b126687429b9d775fc7000000000000000000000000000000,wta-kartal-burel-2026-12-04,Angers: Sonay Kartal vs Clara Burel,2026-12-11T17:30:00Z,0
 2838,0x018fe69ced609170893f1961d6503137f3000000000000000000000000000000,crint-zaf-bgd-2026-12-04,Bangladesh Tour of South Africa ODIs: South Africa vs Bangladesh,2026-12-11T11:30:00Z,0
+2839,0x01dae142a90eee1da484e2e0cc332b8b76000000000000000000000000000000,atp-aboian-agameno-2026-12-04,Bogota 2: Valerio Aboian vs Franco Agamenone,2026-12-11T15:00:00Z,0
+2840,0x2202ce976781476f182b9f4255803ca5d2e36da01b2f201f23368492ca5fdbbe,bitcoin-above-48k-on-december-7-2026,"Will the price of Bitcoin be above $48,000 on December 7?",2026-12-07T17:00:00Z,0
