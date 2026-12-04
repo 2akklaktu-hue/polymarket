@@ -1,14 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 93
-подтверждения собраны по 9 исходам
-  ИИ: 11.0% (low) при цене 13.5¢ — Jensen Huang announced resignation or removal again by Decem [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Хуанга восстановили в должности 23 ноября; с тех пор официального объявления об уходе не было, а правила требуют именно такого объявления до
+живых рынков: 2100 | дешёвых исходов: 104
+подтверждения собраны по 11 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 93 | сильных: 0 | средних: 1 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 19
-  сильный  НЕТ  4.0¢ рынок  4.0% | ИИ 6.7% (high) -> оценка 5.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
-  средний  ДА   3.4¢ рынок  3.3% | ИИ 4.0% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Mojtaba Khamenei be TIME Person of the Year 2026?
-  слабый   ДА   6.1¢ рынок  5.5% | ИИ 7.0% (medium) -> оценка 6.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Trump pardon Jensen Huang before 2027?
-  слабый   НЕТ  3.3¢ рынок  3.2% | ИИ 3.6% (medium) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Israel x Iran ceasefire continues through December 6?
+оценено: 104 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 19
+  сильный  НЕТ  3.7¢ рынок  3.6% | ИИ 6.7% (high) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
+  слабый   ДА   6.4¢ рынок  6.2% | ИИ 7.0% (medium) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Trump pardon Jensen Huang before 2027?
+  слабый   НЕТ  3.6¢ рынок  3.6% | ИИ 3.6% (medium) -> оценка 3.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Israel x Iran ceasefire continues through December 6?
   слабый   ДА   7.6¢ рынок  7.4% | ИИ 6.0% (low) -> оценка 7.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
-  слабый   ДА   5.9¢ рынок  5.8% | ИИ 7.0% (low) -> оценка 5.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
+  слабый   ДА   4.6¢ рынок  4.5% | ИИ 4.5% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US imports Russian diesel by December 31?
+  слабый   ДА   3.9¢ рынок  3.9% | ИИ 4.0% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Mojtaba Khamenei be TIME Person of the Year 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 40

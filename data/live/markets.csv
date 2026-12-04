@@ -2839,3 +2839,8 @@ id,cid,slug,question,end,neg
 2838,0x018fe69ced609170893f1961d6503137f3000000000000000000000000000000,crint-zaf-bgd-2026-12-04,Bangladesh Tour of South Africa ODIs: South Africa vs Bangladesh,2026-12-11T11:30:00Z,0
 2839,0x01dae142a90eee1da484e2e0cc332b8b76000000000000000000000000000000,atp-aboian-agameno-2026-12-04,Bogota 2: Valerio Aboian vs Franco Agamenone,2026-12-11T15:00:00Z,0
 2840,0x2202ce976781476f182b9f4255803ca5d2e36da01b2f201f23368492ca5fdbbe,bitcoin-above-48k-on-december-7-2026,"Will the price of Bitcoin be above $48,000 on December 7?",2026-12-07T17:00:00Z,0
+2841,0x01753319bb8fee27a4107e8999c03197e5000000000000000000000000000000,atp-kicker-soto-2026-12-04,Temuco: Nicolas Kicker vs Matias Soto,2026-12-11T19:30:00Z,0
+2842,0x1b4f4929c61c4985aecf445fc9dc0d669fa833458b461040ed6fec3ece4f2874,elon-musk-of-tweets-december-3-december-5-2026-40-64,"Will Elon Musk post 40-64 tweets from December 3 to December 5, 2026?",2026-12-05T17:00:00Z,1
+2843,0xf36edb44b661bacc57be95ed6a7062809e91a0aec6802f16aac62398dbbce69e,will-satoshi-move-any-bitcoin-by-june-30-2027,"Will Satoshi move any Bitcoin by June 30, 2027?",2027-07-01T03:59:00Z,0
+2844,0x3f3945f8430c75817f53458d129a766248560277db65fae0925e063f14c8347f,bitcoin-quantum-resistant-upgrade-implemented-in-2026,Bitcoin quantum-resistant upgrade implemented in 2026?,2027-01-01T04:59:00Z,0
+2845,0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000,will-bitcoin-dip-to-37pt5k-in-december-2026,"Will Bitcoin dip to $37,500 in December?",2027-01-01T05:00:00Z,0
