@@ -1,12 +1,13 @@
-живых рынков: 2097 | дешёвых исходов: 115
-подтверждения собраны по 9 исходам
+живых рынков: 2100 | дешёвых исходов: 114
+подтверждения собраны по 7 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 115 | сильных: 0 | средних: 0 | ждут ИИ: 0 | с оценкой ИИ: 26
-  слабый   НЕТ  4.9¢ рынок  4.4% | ИИ 8.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Trump meet with Mohammed bin Salman in 2026?
+оценено: 114 | сильных: 0 | средних: 1 | ждут ИИ: 0 | с оценкой ИИ: 26
+  средний  НЕТ  4.3¢ рынок  4.1% | ИИ 8.0% (medium) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Trump meet with Mohammed bin Salman in 2026?
+  слабый   ДА   8.1¢ рынок  7.8% | ИИ 13.0% (medium) -> оценка 9.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Trump pardon Jensen Huang before 2027?
   слабый   ДА   4.1¢ рынок  4.0% | ИИ 5.0% (medium) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
-  слабый   ДА   8.7¢ рынок  8.5% | ИИ 13.0% (medium) -> оценка 9.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Trump pardon Jensen Huang before 2027?
   слабый   ДА   3.1¢ рынок  3.0% | ИИ 3.5% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
   слабый   ДА   6.6¢ рынок  6.5% | ИИ 6.0% (low) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
-  слабый   ДА   4.7¢ рынок  4.7% | ИИ 5.0% (low) -> оценка 4.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed increase interest rates by 50+ bps after the December 202
+  слабый   ДА   4.4¢ рынок  4.3% | ИИ 5.0% (low) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed increase interest rates by 50+ bps after the December 202
+  -> новый средний: НЕТ 4.3¢ | venue | Will Trump meet with Mohammed bin Salman in 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
+сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 31
