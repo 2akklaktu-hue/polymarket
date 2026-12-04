@@ -1,14 +1,13 @@
-живых рынков: 2085 | дешёвых исходов: 104
-подтверждения собраны по 8 исходам
-  ИИ: 13.0% (medium) при цене 14.1¢ — Will Trump pardon Jensen Huang before 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
-ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
-оценено: 104 | сильных: 0 | средних: 1 | ждут ИИ: 0 | с оценкой ИИ: 25
+живых рынков: 2060 | дешёвых исходов: 107
+подтверждения собраны по 9 исходам
+  ИИ: 4.5% (low) при цене 4.9¢ — Will Trump pardon Elizabeth Holmes before 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
+ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
+оценено: 107 | сильных: 0 | средних: 1 | ждут ИИ: 0 | с оценкой ИИ: 25
   средний  ДА   3.2¢ рынок  3.1% | ИИ 3.0% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Mojtaba Khamenei be TIME Person of the Year 2026?
   слабый   ДА   4.1¢ рынок  4.0% | ИИ 5.0% (medium) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
   слабый   ДА   7.4¢ рынок  7.2% | ИИ 7.0% (low) -> оценка 7.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Donald Trump be TIME Person of the Year 2026?
+  слабый   НЕТ  3.1¢ рынок  3.0% | ИИ 3.6% (medium) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Israel x Iran ceasefire continues through December 6?
   слабый   ДА   6.6¢ рынок  6.5% | ИИ 6.0% (low) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
-  слабый   НЕТ  5.2¢ рынок  5.2% | ИИ 6.7% (high) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   4.4¢ рынок  4.3% | ИИ 5.0% (low) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed increase interest rates by 50+ bps after the December 202
-  -> снят: Ilhan Omar arrested by December 31, 2026? — подтверждение пропало: оценка бота теперь 9.9%, Kalshi даёт 9.5%, рынок — 9.8%
+  слабый   НЕТ  5.6¢ рынок  5.4% | ИИ 6.7% (high) -> оценка 6.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
 
-сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 1 | запросов к Polymarket: 32
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
