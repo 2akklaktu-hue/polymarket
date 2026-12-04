@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 109
-подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
-оценено: 109 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 21
-  сильный  НЕТ  4.0¢ рынок  3.9% | ИИ 6.7% (high) -> оценка 5.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   5.6¢ рынок  4.9% | ИИ 7.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Trump pardon Jensen Huang before 2027?
-  слабый   ДА  10.4¢ рынок 10.3% | ИИ 3.5% (medium) -> оценка 8.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will a new country join the Abraham Accords before 2027?
-  слабый   ДА   3.4¢ рынок  3.4% | ИИ 3.5% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
-  слабый   ДА  12.6¢ рынок 12.4% | ИИ 12.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Keisha Lance Bottoms be TIME Person of the Year 2026?
+живых рынков: 2099 | дешёвых исходов: 104
+подтверждения собраны по 11 исходам
+  ИИ: 7.0% (low) при цене 8.1¢ — Will Jensen Huang be arrested by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Новости описывают только слушания в Конгрессе и политические обвинения, но ни одного сообщения об уголовном деле, ордере на арест или физиче
+ИИ (OpenRouter, бесплатные модели): за сутки 11 оценок из 16, бесплатно
+оценено: 104 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 1 | с оценкой ИИ: 21
+  сильный  НЕТ  3.6¢ рынок  3.5% | ИИ 6.7% (high) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
+  средний  ДА   3.4¢ рынок  3.1% | ИИ 4.0% (low) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Mojtaba Khamenei be TIME Person of the Year 2026?
+  слабый   ДА   5.1¢ рынок  4.6% | ИИ 7.0% (medium) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Trump pardon Jensen Huang before 2027?
+  слабый   ДА   3.5¢ рынок  3.5% | ИИ 3.5% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
   слабый   ДА   6.6¢ рынок  6.5% | ИИ 6.5% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Italy recognize Palestine before 2027?
+  слабый   ДА   6.5¢ рынок  6.3% | ИИ 6.0% (low) -> оценка 6.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 37
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 42
