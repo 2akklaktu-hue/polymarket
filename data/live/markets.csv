@@ -2859,3 +2859,5 @@ id,cid,slug,question,end,neg
 2858,0x6e4c5f927f0b75d771cb7249c3703066811015a2b62eb57439686f31176684f8,ethereum-above-1500-on-december-5-2026,"Will the price of Ethereum be above $1,500 on December 5?",2026-12-05T17:00:00Z,0
 2859,0x01fee1cce52be924730cca9a7f9af535d3000000000000000000000000000000,will-bitcoin-reach-60k-in-december-2026,"Will Bitcoin reach $60,000 in December?",2027-01-01T05:00:00Z,0
 2860,0x82ba39d5607d974404760d4df46bb35bea9dcf9cea423cc7f8b92be3b9d7de8b,will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election,Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election?,2027-04-18T23:59:00Z,1
+2861,0x0f27f35043317a32f7f19f719b348bd07abc9143bfbaf45434e4bc5c9aba0083,ethereum-above-1400-on-december-5-2026,"Will the price of Ethereum be above $1,400 on December 5?",2026-12-05T17:00:00Z,0
+2862,0x450d14a253442ebd44ddd36d65575befacca38060ccd44689226bdee9bf0215a,will-bitcoin-dip-to-40k-november-30-december-6-2026,"Will Bitcoin dip to $40,000 November 30-December 6?",2026-12-07T05:00:00Z,0
