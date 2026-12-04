@@ -2850,3 +2850,7 @@ id,cid,slug,question,end,neg
 2849,0x014f6327406e95076b1c234c842515fd9d000000000000000000000000000000,cs2-nip-vit-2026-12-05,Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3,2026-12-05T12:00:00Z,0
 2850,0x8814e5c9a3639fc1420df9880ffe7f833a1083df40c71a1f8761d7ce9546d15d,h200-average-rental-price-in-march-2027-above-7pt00,Will the average Ornn H200 rental price in March 2027 be above $7.00?,2027-04-01T03:59:00Z,0
 2851,0x52c58b096852d011e34c431e18bbff1a65c25c6a850d6446e4c5ed400f65f25f,h200-average-rental-price-in-june-2027-above-8pt00,Will the average Ornn H200 rental price in June 2027 be above $8.00?,2027-07-01T03:59:00Z,0
+2852,0x3add6be7d7fea149ed394d603cb6c16689f0dbbf686a5a3eb9d555630c0e6661,lal-bar-cel-2026-12-05-bar,Will FC Barcelona win on 2026-12-05?,2026-12-05T20:00:00Z,1
+2853,0x0173c4cca0ab6c88b552ae6d55ada8e313000000000000000000000000000000,atp-haita-kozlov-2026-12-04,Bogota 2: Stefan Haita vs Stefan Kozlov,2026-12-11T15:00:00Z,0
+2854,0xbfb20c079d3a31863fc1bb2c57fbcca347291e03c5b60263846aa2aa3eb7f2e2,bitcoin-above-52k-on-december-6-2026,"Will the price of Bitcoin be above $52,000 on December 6?",2026-12-06T17:00:00Z,0
+2855,0x40c42a9a7349011ec19b2608ce26d4273b8a94d77129ac3a86424806a8fa23fd,will-tiger-woods-play-in-a-pga-tournament-in-2026,Will Tiger Woods play in a PGA Tournament in 2026?,2027-01-01T04:59:00Z,0
