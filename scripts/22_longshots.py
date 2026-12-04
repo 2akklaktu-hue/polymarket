@@ -10,8 +10,8 @@
 Что присылает.
   * Сигнал — сразу, в том же прогоне: сильный (согласны два источника из
     трёх) и средний (один источник). Если ИИ включён, сигнал сперва
-    оценивает он: без его оценки сообщение не уходит, а такие исходы стоят
-    в очереди к ИИ первыми. Новый сигнал проходит пороги входа, присланный
+    оценивает он: без его свежей оценки сообщение не уходит, а такие исходы
+    стоят в очереди к ИИ первыми. Новый сигнал проходит пороги входа, присланный
     держится на мягких порогах удержания, чтобы не мигать от тика цены.
   * Поправку к нему — тоже сразу: средний стал сильным, либо сигнал снят
     (подтверждение пропало, цена ушла из диапазона, рынок закрылся).
@@ -45,6 +45,8 @@ import sys
 import time
 from importlib import import_module
 from pathlib import Path
+
+import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pmlib import judge, sources  # noqa: E402
@@ -92,7 +94,22 @@ _PRICE_LEVEL = re.compile(
     # чужие шансы: «Ossoff's nomination odds dip to 10%» — исход решает цена
     # другого рынка, а не новость
     r"|(?:\b(?:odds|chances?)\b[^?]{0,40}?\b(?:dip|drop|fall|rise|reach|hit|"
-    r"climb|exceed|surge)\w*\s+(?:to\s+|above\s+|below\s+)?\d[\d.]*\s*%)", re.I)
+    r"climb|exceed|surge)\w*\s+(?:to\s+|above\s+|below\s+)?\d[\d.]*\s*%)"
+    # макростатистика и рейтинги: «CPI MoM -0.3% or lower», «inflation reach
+    # 4.5%», «approval rating hit 35%» — исход решает опубликованная цифра.
+    # Ставка ФРС сюда не входит: её решает заседание, а не публикация
+    r"|(?:\b(?:CPI|PCE|GDP|inflation|unemployment|jobless|payrolls?|"
+    r"approval rating|favorability)\b[^?]*?\d[\d.]*\s*%)"
+    # Чарты и рейтинги по данным: Netflix, Billboard, Spotify, поиск Google,
+    # доли OpenRouter. Их считают открытые счётчики, за которыми следит и
+    # рынок, а Kalshi торгует теми же чартами, отсюда «подтверждения» в 1–2
+    # тика. 14.11–04.12 такие рынки дали 6 из 12 закрывшихся средних и
+    # сильных сигналов, и все шесть проиграли
+    r"|(?:(?:\btop\b|#\d+|\bnumber (?:one|two|three|\d+)\b)[^?]{0,40}"
+    r"\b(?:netflix|spotify|box office|app store)\b)"
+    r"|(?:\bbillboard\b)|(?:\bhot 100\b)"
+    r"|(?:\bmost searched\b)|(?:\bsearched (?:person|people)\b)"
+    r"|(?:\bopenrouter\b[^?]*\bshare\b)", re.I)
 
 # --- сколько работы за прогон --------------------------------------------
 N_EVIDENCE = 12           # самых «оживших» — на сбор подтверждений
@@ -128,6 +145,13 @@ ALERT_LEVEL = 1           # с какой силы: 1 — средние и си
 MISS_RUNS = 2             # сигнала нет столько прогонов подряд — сообщаем «снят».
                           # Один прогон без подтверждения бывает случайным:
                           # площадка не ответила, цена качнулась через порог
+HIT_RUNS = 2              # новый СРЕДНИЙ сигнал объявляется, только если держится
+                          # столько прогонов подряд. 26.11–04.12 девять средних
+                          # прожили один прогон: сообщение «новый» и через два
+                          # часа «снят» — читать их было незачем. Сильный (два
+                          # источника) уходит сразу
+SEEN_GAP_H = 2.5          # «подряд» — если прошлый раз он был не раньше этого
+GONE_PER_MSG = 8          # снятий в одном сообщении: предел Telegram — 4096 знаков
 COOLDOWN_H = 48.0         # снятый сигнал не объявляется заново раньше этого, если
                           # не стал сильнее. При 12 часах за 23–25.11 бот около семи
                           # раз заново объявил рынки, которые сам же снимал
@@ -146,6 +170,7 @@ VENUE_SIM = 0.6           # без ИИ: рынок «тот же», если с
 VENUE_DAYS = 3.0          # ...и срок отличается не больше чем на три дня
 VENUE_MAX_RATIO = 3.0     # ...и цена там не выше здешней втрое
 VENUE_MAX_GAP = 0.10      # (или на 10 п.п. — что больше): иначе вопрос не тот
+VENUE_STALE_H = 6.0       # цена Kalshi из записи ИИ, если в свежих данных рынка нет
 # Порог входа и порог удержания разные. Цены здесь 3–15¢ и ходят шагом 1¢,
 # поэтому при одном пороге сигнал включался и выключался от одного тика:
 # RFK Jr. по 3.0¢ против 4% на Kalshi — ×1.33, сигнал; по 3.1¢ — ×1.29, снят.
@@ -258,6 +283,7 @@ def select(raw: list[dict], now: float, watching: set[str] = frozenset()) -> lis
                 "vol24": vol24, "vol1wk": _f(m.get("volume1wk"), 0.0),
                 "days": days, "end": end, "cat": cat,
                 "desc": str(m.get("description") or ""),
+                "eid": str(ev.get("id") or ""),
                 "event_title": str(ev.get("title") or ""),
                 "siblings": [(lbl, p) for k, lbl, p in sorted(
                     by_event.get(str(ev.get("id") or ""), []), key=lambda x: -x[2])
@@ -289,6 +315,29 @@ def score1(c: dict) -> float:
 
 
 # ---------------------------------------------------------- подтверждения
+
+def fetch_open(api: Api, cids: list[str]) -> tuple[list[dict], set[str]]:
+    """Открытые рынки по conditionId: (рынки, cid, которые проверить не удалось).
+
+    Общий список gamma ограничен ~2100 рынками, и присланный сигнал, у
+    которого просел оборот, из него выпадал. Бот принимал это за закрытие:
+    26.11–04.12 четыре сообщения «рынок закрылся» из 37 снятий были ложными —
+    все четыре рынка торговались дальше. Без closed=true gamma отдаёт по
+    condition_ids только открытые рынки: чего нет в ответе, то закрыто.
+    """
+    out: list[dict] = []
+    unsure: set[str] = set()
+    for i in range(0, len(cids), 20):
+        part = cids[i:i + 20]
+        try:
+            got = api.get(f"{GAMMA}/markets",
+                          [("condition_ids", x) for x in part] + [("limit", 50)])
+        except ApiError:
+            unsure.update(part)          # не знаем — значит, и снимать не за что
+            continue
+        out += [m for m in got or [] if not m.get("closed")]
+    return out, unsure
+
 
 def gather(api: Api, c: dict, wallets: dict) -> dict:
     query = sources.search_query(c["q"])
@@ -354,12 +403,16 @@ def venue_guess(c: dict, ev: dict) -> tuple[dict, float] | None:
     return None
 
 
-def ai_venue(c: dict, ev: dict | None, ai: dict) -> tuple[dict, float] | None:
+def ai_venue(c: dict, ev: dict | None, ai: dict,
+             now: float | None = None) -> tuple[dict, float] | None:
     """Рынок площадки, который ИИ признал тем же исходом, — по СВЕЖЕЙ цене.
 
     Запись ИИ живёт до трёх суток, а цена Kalshi в ней та, что была в момент
     оценки. Поэтому из записи берётся только, какой это рынок и какая там
     наша сторона, а цена — из последнего сбора данных, если рынок в нём есть.
+    Если его там нет (поиск Kalshi не ответил или выдал другое), цена из
+    записи засчитывается не дольше VENUE_STALE_H: прежде сигнал держался на
+    ней до трёх суток, хотя рынка Kalshi бот больше не видел.
     Слабая модель тоже путает участников, поэтому и её выбор проходит
     ту же проверку чисел и имён, что и грубая догадка.
     """
@@ -370,7 +423,13 @@ def ai_venue(c: dict, ev: dict | None, ai: dict) -> tuple[dict, float] | None:
     same_side = abs(vp - v0["prob"]) <= abs(vp - (1.0 - v0["prob"]))
     v = next((x for x in (ev or {}).get("venues") or []
               if x.get("venue") == v0.get("venue") and x.get("title") == v0.get("title")),
-             v0)
+             None)
+    if v is None:
+        age_h = ((now if now is not None else time.time())
+                 - float(ai.get("ts") or 0)) / 3600.0
+        if age_h >= VENUE_STALE_H:
+            return None
+        v = v0
     pv = v["prob"] if same_side else 1.0 - v["prob"]
     return (v, pv) if venue_plausible(c, pv) else None
 
@@ -487,13 +546,17 @@ def cents(p: float) -> str:
 def why_lines(c: dict, ai: dict | None, a: dict) -> list[str]:
     """Причины простыми словами — по строке на источник, которому есть что сказать."""
     L = []
-    if ai and ai.get("reason"):
+    if ai:
+        # Строка ИИ есть всегда, когда он оценивал. Прежде без пояснения она
+        # пропадала целиком, а «на всякий случай» цифра выводилась, только если
+        # больше сказать было нечего, — то есть почти никогда: рядом почти
+        # всегда стоит строка Kalshi.
+        why = esc(ai.get("reason") or "") or "пояснения модель не дала"
         if a["ai_ok"]:
-            L.append(f"• <b>Новости:</b> {esc(ai['reason'])}")
+            L.append(f"• <b>Новости:</b> {why}")
         else:
             # мнение ИИ полезно прочитать, но подтверждением оно не считается
-            L.append(f"• <b>Новости</b> (ИИ даёт {pct(ai['p'])}, в счёт не идёт): "
-                     f"{esc(ai['reason'])}")
+            L.append(f"• <b>Новости</b> (ИИ даёт {pct(ai['p'])}, в счёт не идёт): {why}")
     if a["venue"] is not None and a["pv"] is not None:
         v = a["venue"]
         word = "тот же исход" if a["venue_exact"] else "похожий рынок"
@@ -562,10 +625,7 @@ def signal_message(c: dict, ev: dict | None, ai: dict | None, a: dict,
          f"{1.0 / c['cost']:.0f}×",
          f"Рынок даёт {pct(c['mkt'])}{guide}", "",
          "<b>Почему рынок может ошибаться:</b>"]
-    why = why_lines(c, ai, a)
-    if not why and a["p_ai"] is not None:
-        why = [f"• <b>Новости:</b> ИИ оценивает шанс в {pct(a['p_ai'])}"]
-    L += why
+    L += why_lines(c, ai, a)
     if not ai:
         L += news_lines(c, ev, now)
     risks = []
@@ -597,7 +657,9 @@ def why_gone(prev: dict, m: dict | None, c: dict | None,
     (None: не прошёл отбор), asm — его оценка в этом прогоне (None: не оценён).
     """
     if m is None:
-        return "рынок закрылся или ушёл из числа активных", None
+        # присланные рынки, выпавшие из общего списка, запрашиваются отдельно
+        # (fetch_open), поэтому отсутствие здесь значит именно закрытие
+        return "рынок закрылся или снят с торгов", None
     bid, ask = _f(m.get("bestBid")), _f(m.get("bestAsk"))
     px = (ask if prev.get("yes") else 1.0 - bid) if bid == bid and ask == ask else None
     if c is None:
@@ -606,8 +668,12 @@ def why_gone(prev: dict, m: dict | None, c: dict | None,
                     f"бот больше не считает"), px
         if px is not None and px < P_LO:
             return f"цена упала ниже {cents(P_LO)}", px
-        return ("рынок перестал проходить отбор: мал оборот, широк спред "
-                "или до конца осталось меньше суток"), px
+        days = (_end_ts(str(m.get("endDate") or "")) - time.time()) / 86400.0
+        if days < MIN_DAYS:
+            return "до конца рынка осталось меньше суток", px
+        if days > MAX_DAYS:
+            return (f"срок рынка перенесли: до конца больше {MAX_DAYS:.0f} дней"), px
+        return "рынок перестал проходить отбор: мал оборот или широк спред", px
     if asm is None:
         return "по рынку не удалось собрать свежие данные", c["cost"]
     if asm["ai_outlier"] and not asm["ai_ok"]:
@@ -650,7 +716,7 @@ def gone_message(items: list[tuple[dict, str, float | None]]) -> str:
 
 
 def update_signals(rated: list[tuple], sent: dict, now: float,
-                   ready=lambda t: True) -> list[tuple]:
+                   ready=lambda t: True, unsure=frozenset()) -> list[tuple]:
     """Что изменилось с прошлого прогона. Меняет `sent`, возвращает события.
 
     ("new", t)    сигнал появился — t это (кандидат, данные, ИИ, оценка);
@@ -684,13 +750,25 @@ def update_signals(rated: list[tuple], sent: dict, now: float,
         if prev and now - float(prev.get("gone_ts") or 0) < COOLDOWN_H * 3600.0 \
                 and entry <= int(prev.get("level") or 0):
             continue                      # недавно снят и сильнее не стал
+        # Одно событие — один сигнал. Исходы одного события связаны: выиграть
+        # может только один, а бывает, что это одна ставка с разных сторон.
+        # 23.11 ушли два сильных сигнала на одно решение ФРС, 01.12 бот вёл
+        # сразу два исхода «Человека года TIME». Второй объявляется, только
+        # если он сильнее уже присланного.
+        eid = str(c.get("eid") or "")
+        if eid and any(v.get("active") and v.get("eid") == eid and k != key
+                       and entry <= int(v.get("level") or 0)
+                       for k, v in sent.items()):
+            continue
         sent[key] = {"ts": now, "active": True, "miss": 0, "level": asm["level"],
                      "cost": round(c["cost"], 4), "cid": c["cid"], "yes": c["yes"],
-                     "side": c["side"], "q": c["q"], "url": c["url"]}
+                     "side": c["side"], "q": c["q"], "url": c["url"], "eid": eid}
         events.append(("new", t))
     for key, prev in sent.items():
         if not prev.get("active") or key in live:
             continue
+        if str(prev.get("cid")) in unsure:
+            continue                      # рынок не удалось запросить — промах не считаем
         prev["miss"] = int(prev.get("miss") or 0) + 1
         if prev["miss"] >= MISS_RUNS:
             prev["active"], prev["gone_ts"], prev["ts"] = False, now, now
@@ -727,11 +805,7 @@ def digest_message(rows: list[tuple], n_cands: int, n_strong: int,
         L += ["", f"{i}. <b>{esc(c['q'])}</b>",
               f"{c['side']} по {cents(c['cost'])} (выплата {1.0 / c['cost']:.0f}×) · "
               f"рынок {pct(c['mkt'])}{est} · <b>{STRENGTH_RU[a['level']]}</b>"]
-        why = why_lines(c, ai, a)
-        if not why and a["p_ai"] is not None:
-            # подтверждение дал ИИ, но без пояснения — показать хотя бы цифру
-            why = [f"• <b>Новости:</b> ИИ оценивает шанс в {pct(a['p_ai'])}"]
-        L += why
+        L += why_lines(c, ai, a)
         if not ai:
             L += news_lines(c, ev, now)
         L.append(f'<a href="{esc(c["url"])}">Открыть рынок</a> · '
@@ -848,7 +922,7 @@ def state_load() -> dict:
         st = json.loads(STATE.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         st = {}
-    for k in ("ev", "ai", "sent", "wallets"):
+    for k in ("ev", "ai", "sent", "wallets", "seen"):
         if not isinstance(st.get(k), dict):
             st[k] = {}
     return st
@@ -863,6 +937,7 @@ def state_save(st: dict, now: float) -> None:
     st["ev"] = fresh(st["ev"], 72.0)
     st["ai"] = fresh(st["ai"], 14 * 24.0)
     st["sent"] = fresh(st["sent"], 14 * 24.0)
+    st["seen"] = fresh(st["seen"], 24.0)
     st["wallets"] = fresh(st["wallets"], sources.WALLET_TTL_H)
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(st, ensure_ascii=False, separators=(",", ":")),
@@ -886,6 +961,19 @@ def ai_needed(c: dict, old: dict | None, now: float, watched: bool = False) -> b
     return age_h >= AI_TTL_H and moved >= AI_MOVED
 
 
+def ai_fresh(c: dict, rec: dict | None, now: float, watched: bool = False) -> bool:
+    """Можно ли объявлять сигнал по этой оценке ИИ: она есть и не устарела.
+
+    Оценка хранится трое суток, но мнение, данное при другой цене, — уже не
+    мнение о нынешней ставке. Прежде сигналу хватало любой оценки моложе
+    72 часов: 27.11 «Bolsonaro» ушёл с оценкой 70-часовой давности (тогда
+    4.7¢, при сигнале 7.3¢), 04.12 «MBS» — с 68-часовой (7.1¢ против 4.3¢),
+    а 30.11 «Jensen Huang» — с 71-часовой: через час она истекла, и сигнал
+    сняли уже без мнения ИИ.
+    """
+    return rec is not None and not ai_needed(c, rec, now, watched)
+
+
 # --------------------------------------------------------------------- main
 
 def main() -> int:
@@ -905,7 +993,15 @@ def main() -> int:
     api = Api(min_interval=0.06)
     st = state_load()
 
-    raw = pulse.fetch_markets(api)
+    # gamma отдаёт не больше ~2100 рынков. Без окна дат это были самые
+    # торгуемые рынки вообще (04.12 — от $1300 в сутки), и порог оборота $1000
+    # фактически не действовал. С окном 1–60 дней — все рынки нужного срока
+    # от ~$450 в сутки.
+    def iso(t: float) -> str:
+        return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(t))
+
+    raw = pulse.fetch_markets(api, {"end_date_min": iso(now + MIN_DAYS * 86400.0),
+                                    "end_date_max": iso(now + MAX_DAYS * 86400.0)})
     if not raw:
         print("! gamma не отдала ни одного рынка")
         return 1
@@ -913,6 +1009,14 @@ def main() -> int:
     # данные обновляются первыми, и к ИИ они идут сразу после ждущих сигналов —
     # именно про них надо вовремя узнать, что ситуация изменилась.
     watching = {k for k, v in st["sent"].items() if v.get("active")}
+    # присланные, которых нет в списке, запрашиваются по одному (см. fetch_open)
+    have = {str(m.get("conditionId")) for m in raw}
+    lost = sorted({str(st["sent"][k].get("cid")) for k in watching} - have)
+    found, unsure = fetch_open(api, lost)
+    raw += found
+    if lost:
+        print(f"присланных вне общего списка: {len(lost)}, из них открыты: "
+              f"{len(found)}, не проверены: {len(unsure)}", flush=True)
     cands = select(raw, now, watching)
     cands.sort(key=lambda c: -c["score1"])
     print(f"живых рынков: {len(raw)} | дешёвых исходов: {len(cands)}", flush=True)
@@ -950,9 +1054,12 @@ def main() -> int:
     for c in known:
         c["score2"] = score2(c, ev_of(c), now)
     # Ждут ИИ исходы, которые уже прошли бы как сигнал по площадке или игрокам,
-    # но ИИ их ещё не видел: без его оценки сигнал не уходит (update_signals).
+    # но свежей оценки ИИ у них нет: без неё сигнал не уходит (ready ниже).
+    # Именно свежей, а не любой: старая оценка, данная при другой цене,
+    # прежде пропускала сигнал мимо очереди к ИИ (см. ai_fresh).
     pending = {c["key"] for c in known
-               if c["key"] not in watching and ai_of(c) is None
+               if c["key"] not in watching
+               and not ai_fresh(c, st["ai"].get(c["key"]), now)
                and assess(c, ev_of(c), None)["level"] >= ALERT_LEVEL}
     # очередь на ИИ: ждущие сигналы, затем присланные, затем остальные
     known.sort(key=lambda c: (0 if c["key"] in pending else
@@ -967,8 +1074,10 @@ def main() -> int:
     if ai_on:
         # Суточный потолок раздаётся по часам: иначе он кончался бы в первые
         # два прогона после полуночи, и на новость в середине дня не оставалось.
-        # Ждущий сигнал идёт вне этой раскладки, в пределах суточного потолка:
-        # иначе он ждал бы оценки по нескольку часов.
+        # Ждущий и уже присланный сигналы идут вне этой раскладки, в пределах
+        # суточного потолка: иначе ждущий ждал бы оценки по нескольку часов,
+        # а у присланного оценка успевала истечь — и бот снимал сигнал, так и
+        # не сказав, что думает о нём теперь (Jensen Huang, 30.11).
         hour_now = time.gmtime(now).tm_hour
         paced = math.ceil(AI_PER_DAY * (hour_now + 1) / 24.0)
         used = 0
@@ -977,10 +1086,10 @@ def main() -> int:
             if (used >= AI_PER_RUN or int(day["n"]) >= AI_PER_DAY
                     or time.time() - t_ai > AI_TIME_S):
                 break
-            if c["key"] not in pending and (
-                    int(day["n"]) >= paced
-                    or not ai_needed(c, st["ai"].get(c["key"]), now,
-                                     watched=c["key"] in watching)):
+            watched = c["key"] in watching
+            if ai_fresh(c, st["ai"].get(c["key"]), now, watched=watched):
+                continue
+            if c["key"] not in pending and not watched and int(day["n"]) >= paced:
                 continue
             ev = ev_of(c)
             try:
@@ -999,6 +1108,9 @@ def main() -> int:
             st["ai"][c["key"]] = dict(r, ts=now, cost=c["cost"])
             print(f"  ИИ: {r['p'] * 100:.1f}% ({r['confidence']}) при цене "
                   f"{c['cost'] * 100:.1f}¢ — {c['q'][:60]} [{r['model']}]", flush=True)
+            # пояснение — в отчёт прогона: без него по истории не проверить,
+            # в каком сообщении модель промолчала
+            print(f"      {r['reason'][:140] or 'без пояснения'}", flush=True)
         spent = "бесплатно" if ai_free else f"~${float(day['usd']):.3f}"
         print(f"ИИ ({judge.model()}): за сутки {day['n']} оценок из "
               f"{AI_PER_DAY}, {spent}", flush=True)
@@ -1019,21 +1131,44 @@ def main() -> int:
         asm["entry_level"] = entry
         rated.append((c, ev, ai, asm))
 
+    # Сколько прогонов подряд исход держится на уровне сигнала (по порогам
+    # входа). В пробном прогоне счёт не трогаем: иначе ручной --dry засчитался
+    # бы как лишний прогон.
+    seen = st["seen"] if not a.dry else copy.deepcopy(st["seen"])
+    for c, _ev, _ai, asm in rated:
+        if asm["entry_level"] >= ALERT_LEVEL:
+            s = seen.get(c["key"]) or {}
+            again = now - float(s.get("ts") or 0) < SEEN_GAP_H * 3600.0
+            seen[c["key"]] = {"n": int(s.get("n") or 0) + 1 if again else 1, "ts": now}
+
     def ready(t: tuple) -> bool:
-        """Можно ли объявлять сигнал: при включённом ИИ — только после его оценки."""
-        return not ai_on or t[2] is not None
+        """Можно ли объявлять сигнал: при включённом ИИ — только по его свежей оценке."""
+        c = t[0]
+        return not ai_on or ai_fresh(c, t[2], now, watched=c["key"] in watching)
+
+    def confirmed(t: tuple) -> bool:
+        """Новый средний сигнал держится HIT_RUNS прогонов подряд (сильный — сразу)."""
+        c, asm = t[0], t[3]
+        return (c["key"] in watching or asm["entry_level"] >= 2
+                or int((seen.get(c["key"]) or {}).get("n") or 0) >= HIT_RUNS)
+
+    def announce(t: tuple) -> bool:
+        return ready(t) and confirmed(t)
 
     # При равной силе вперёд идут исходы, которые ИИ уже оценил: у них есть
     # объяснение. Иначе сводку занимали неоценённые — у них «запас» считается
     # от голой цены и почти одинаков, так что порядок выходил случайным.
     rated.sort(key=lambda t: (-t[3]["level"], 0 if t[2] else 1,
                               -t[3]["ratio"], -t[0]["score2"]))
-    strong = [t for t in rated if t[3]["level"] == 2 and ready(t)]
+    strong = [t for t in rated if t[3]["level"] == 2 and announce(t)]
     waiting = {t[0]["key"] for t in rated if t[0]["key"] not in watching
                and t[3]["level"] >= ALERT_LEVEL and not ready(t)}
+    unconfirmed = {t[0]["key"] for t in rated if t[0]["key"] not in watching
+                   and t[3]["level"] >= ALERT_LEVEL and ready(t) and not confirmed(t)}
     print(f"оценено: {len(rated)} | сильных: {len(strong)} | средних: "
-          f"{sum(1 for t in rated if t[3]['level'] == 1 and ready(t))} | ждут ИИ: "
-          f"{len(waiting)} | с оценкой ИИ: {sum(1 for t in rated if t[2])}", flush=True)
+          f"{sum(1 for t in rated if t[3]['level'] == 1 and announce(t))} | ждут ИИ: "
+          f"{len(waiting)} | ждут повтора: {len(unconfirmed)} | с оценкой ИИ: "
+          f"{sum(1 for t in rated if t[2])}", flush=True)
     # Верх списка — в отчёт прогона: по нему видно, что бот думает о рынках,
     # даже когда в Telegram ничего не ушло.
     for c, _ev, ai, asm in rated[:6]:
@@ -1042,6 +1177,7 @@ def main() -> int:
                 else "ИИ не оценивал")
         note = "; ".join(x for x in (asm["note"],
                                      "ждёт оценки ИИ" if c["key"] in waiting else "",
+                                     "ждёт повтора" if c["key"] in unconfirmed else "",
                                      "прислан" if c["key"] in watching else "") if x)
         note = f" ({note})" if note else ""
         print(f"  {STRENGTH_RU[asm['level']]:8s} {c['side']:3s} {c['cost'] * 100:4.1f}¢ "
@@ -1055,21 +1191,62 @@ def main() -> int:
     if n_closed:
         print(f"закрылось прошлых сигналов: {n_closed}", flush=True)
 
-    def out(text: str) -> None:
+    n_fail = 0
+
+    def out(text: str) -> bool:
+        """Отправляет сообщение. False — не ушло, и событие надо повторить.
+
+        Прежде сбой Telegram посреди прогона ронял скрипт до сохранения
+        состояния: отправленное до сбоя ушло бы повторно, а остальное ждало
+        бы следующего прогона вслепую. Теперь неотправленное просто не
+        отмечается отправленным и повторяется в следующем прогоне.
+
+        Исключение — сообщение, которое Telegram отклонил по существу
+        («Bad Request»: слишком длинное, битая разметка). Повтор дал бы тот же
+        отказ каждый час без конца, поэтому оно пропускается с записью в отчёт.
+        """
+        nonlocal n_fail
         if a.dry:
             print("\n" + "-" * 70 + "\n" + re.sub(r"<[^>]+>", "", text))
-        else:
-            tg.send(text)
+            return True
+        for attempt in (1, 2):
+            try:
+                tg.send(text)
+                return True
+            except (requests.RequestException, RuntimeError, ValueError) as e:
+                # Текст сетевой ошибки содержит адрес запроса с токеном бота, а
+                # отчёт уходит в открытый репозиторий: печатаем только тип.
+                # RuntimeError — ответ самого Telegram, токена в нём нет.
+                why = str(e)[:200] if isinstance(e, RuntimeError) else type(e).__name__
+                if isinstance(e, RuntimeError) and "bad request" in why.lower():
+                    print(f"! Telegram отклонил сообщение, оно пропущено ({why})",
+                          flush=True)
+                    n_fail += 1
+                    return True
+                print(f"! Telegram: сообщение не ушло ({why})", flush=True)
+                if attempt == 1:
+                    time.sleep(5)
+        n_fail += 1
+        return False
 
     # --- 4. сигналы — сразу: новые, усилившиеся и снятые
     # в пробном прогоне память об отправленном не трогаем: работаем с копией
     sent = st["sent"] if not a.dry else copy.deepcopy(st["sent"])
+    before = copy.deepcopy(sent)         # чтобы откатить то, что не удалось отправить
+
+    def undo(key: str) -> None:
+        if key in before:
+            sent[key] = before[key]
+        else:
+            sent.pop(key, None)
+
     by_cid = {str(m.get("conditionId")): m for m in raw}
     cand_by_key = {c["key"]: c for c in cands}
     rated_by_key = {t[0]["key"]: t for t in rated}
     n_sent = 0
     gone: list[tuple] = []
-    for kind, x in update_signals(rated, sent, now, ready):
+    gone_keys: list[str] = []
+    for kind, x in update_signals(rated, sent, now, announce, unsure):
         if kind == "gone":
             prev, t = sent[x], rated_by_key.get(x)
             reason, px = why_gone(prev, by_cid.get(str(prev.get("cid"))),
@@ -1082,6 +1259,7 @@ def main() -> int:
                 reason = "рынок закрылся, ставка " + (
                     "выиграла" if res == "win" else "проиграла")
             gone.append((prev, reason, px))
+            gone_keys.append(x)
             print(f"  -> снят: {str(prev.get('q') or '')[:60]} — {reason}", flush=True)
             continue
         c, ev, ai, asm = x
@@ -1090,23 +1268,41 @@ def main() -> int:
         print(f"  -> {'усилился' if kind == 'up' else 'новый'} "
               f"{STRENGTH_RU[asm['level']]}: {c['side']} {c['cost'] * 100:.1f}¢ | "
               f"{asm['sources']} | {c['q'][:60]}", flush=True)
-        out(signal_message(c, ev, ai, asm, now, upgraded=kind == "up"))
+        if not out(signal_message(c, ev, ai, asm, now, upgraded=kind == "up")):
+            undo(c["key"])
+            continue
         n_sent += 1
         if not a.dry:
             log_add(log, "strong" if asm["level"] >= 2 else "alert", c, asm)
-    if gone:
-        out(gone_message(gone))
-    n_gone = len(gone)
+    # Снятия — одним сообщением, но порциями: у Telegram предел 4096 знаков,
+    # а одно снятие занимает до ~350. После перерыва в прогонах их бывает много.
+    n_gone = 0
+    for i in range(0, len(gone), GONE_PER_MSG):
+        if out(gone_message(gone[i:i + GONE_PER_MSG])):
+            n_gone += len(gone[i:i + GONE_PER_MSG])
+        else:
+            for k in gone_keys[i:i + GONE_PER_MSG]:
+                undo(k)
 
     # --- 5. сводка — раз в сутки
     hour = time.gmtime(now).tm_hour
     if a.digest or (st.get("digest_day") != today and hour >= DIGEST_HOUR_UTC):
-        # только средние и сильные, и только проверенные ИИ, если он включён;
-        # rated уже отсортирован по силе
-        top = [t for t in rated if t[3]["level"] >= 1 and ready(t)][:DIGEST_TOP]
-        out(digest_message(top, len(cands), len(strong), ai_on, ai_free,
-                           scorecard(log), now))
-        if not a.dry:
+        # только средние и сильные, прошедшие те же условия, что и сигнал
+        # сразу, и не больше одного исхода на событие; rated отсортирован по силе
+        top: list[tuple] = []
+        eids: set[str] = set()
+        for t in rated:
+            if t[3]["level"] < 1 or not announce(t):
+                continue
+            eid = str(t[0].get("eid") or "")
+            if eid and eid in eids:
+                continue
+            eids.add(eid)
+            top.append(t)
+            if len(top) >= DIGEST_TOP:
+                break
+        if out(digest_message(top, len(cands), len(strong), ai_on, ai_free,
+                              scorecard(log), now)) and not a.dry:
             st["digest_day"] = today
             for c, ev, ai, asm in top:
                 log_add(log, "digest", c, asm)
@@ -1116,6 +1312,7 @@ def main() -> int:
     state_save(st, now)   # кэш сохраняется и в пробном прогоне: он стоит запросов
     print(f"\nсигналов: новых и усилившихся {n_sent}, снятых {n_gone}"
           f"{' (пробный прогон, ничего не послано)' if a.dry else ' — отправлено'}"
+          f"{f' | НЕ ушло сообщений: {n_fail}' if n_fail else ''}"
           f" | под наблюдением: {sum(1 for v in sent.values() if v.get('active'))}"
           f" | запросов к Polymarket: {api.n_calls}")
     return 0

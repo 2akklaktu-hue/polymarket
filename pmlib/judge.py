@@ -273,14 +273,18 @@ def _finish(d: dict, ev: dict, **meta) -> dict | None:
         vp /= 100.0
     if not (0 <= vi < len(ev.get("venues") or []) and 0.0 <= vp <= 1.0):
         vi, vp = -1, -1.0
-    conf = d.get("confidence")
+    conf = str(d.get("confidence") or "").strip().lower()
+    # Модели без строгого формата ответа (nemotron-3-ultra, на которую пришлось
+    # 93% оценок 25.11–04.12) иногда называют поле пояснения по-своему.
+    reason = next((str(d[k]).strip() for k in ("reason", "explanation", "rationale")
+                   if str(d.get(k) or "").strip()), "")
     return dict({
         "p": p,
         "confidence": conf if conf in ("low", "medium", "high") else "low",
         "news_relevant": d.get("news_relevant") is True,
         "venue_index": vi,
         "venue_side_prob": vp,
-        "reason": str(d.get("reason") or "").strip()[:400],
+        "reason": reason[:400],
         "risk": str(d.get("risk") or "").strip()[:300],
     }, **meta)
 
@@ -426,8 +430,16 @@ def _or_call(mid: str, params: list[str], prompt: str):
 
 
 def _estimate_openrouter(c: dict, ev: dict) -> dict | None:
+    """Перебор бесплатных моделей до первого полного ответа.
+
+    Полный — с пояснением. Оценка без него в сообщении выглядит как «бот
+    промолчал»: цифра есть, а почему такая — не сказано. Поэтому такой ответ
+    откладывается про запас, и вопрос уходит следующей модели; запасной
+    возвращается, только если полного не дал никто.
+    """
     prompt = build_prompt(c, ev)
     limited = 0
+    spare: dict | None = None
     plan = _or_plan()
     for mid, params in plan:
         j, code, msg = _or_call(mid, params, prompt)
@@ -451,7 +463,16 @@ def _estimate_openrouter(c: dict, ev: dict) -> dict | None:
             print(f"  ! ИИ: {mid} ответила не по форме "
                   f"({ch.get('finish_reason')}), пробую следующую", flush=True)
             continue
-        return _finish(d, ev, model=str(j.get("model") or mid), trust=OR_TRUST, usd=0.0)
+        r = _finish(d, ev, model=str(j.get("model") or mid), trust=OR_TRUST, usd=0.0)
+        if r is None:
+            continue                 # _finish уже написал, что не так
+        if not r["reason"]:
+            print(f"  ! ИИ: {mid} не объяснила оценку, пробую следующую", flush=True)
+            spare = spare or r
+            continue
+        return r
+    if spare is not None:
+        return spare
     if limited and limited == len(plan):
         # 429 от всех подряд — это суточный лимит, а не перегрузка одной модели
         raise JudgeOff("бесплатные запросы OpenRouter на сегодня исчерпаны "

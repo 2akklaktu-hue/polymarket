@@ -76,11 +76,15 @@ def _end_ts(s) -> float:
         return float("nan")
 
 
-def fetch_markets(api: Api) -> list[dict]:
+def fetch_markets(api: Api, extra: dict | None = None) -> list[dict]:
     """Живые рынки в порядке убывания СУТОЧНОГО оборота.
 
     Сортировка по volume24hr, а не по общему объёму: нас интересует то, где
-    торгуют сейчас. Глубже offset ~2100 gamma отвечает 422 — это нормально.
+    торгуют сейчас. Глубже offset ~2100 gamma отвечает 422 — это нормально,
+    но значит, что видны только ~2100 самых торгуемых рынков (04.12.2026 —
+    от $1300 в сутки). extra — дополнительные условия запроса, например окно
+    дат конца (end_date_min/end_date_max): так в те же 2100 попадают все
+    рынки с нужным сроком, а не только самые оборотистые.
 
     Страницы листаются по offset, а оборот меняется прямо во время листания:
     рынок с конца одной страницы съезжает в начало следующей и приходит
@@ -97,7 +101,7 @@ def fetch_markets(api: Api) -> list[dict]:
             batch = api.get(f"{GAMMA}/markets",
                             {"limit": PAGE, "offset": off, "closed": "false",
                              "active": "true", "order": "volume24hr",
-                             "ascending": "false"})
+                             "ascending": "false", **(extra or {})})
         except ApiError:
             break
         if not batch:
