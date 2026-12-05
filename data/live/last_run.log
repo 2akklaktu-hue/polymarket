@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 99
-подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 11 оценок из 16, бесплатно
-оценено: 99 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+живых рынков: 2100 | дешёвых исходов: 100
+подтверждения собраны по 7 исходам
+  ИИ: 3.0% (low) при цене 5.2¢ — Will P vs BQP be solved by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает YES в 4.5%; новости подтверждают, что слухи о доказательстве от OpenAI опровергнуты самим OpenAI, а до дедлайна остаётся 26 
+ИИ (OpenRouter, бесплатные модели): за сутки 12 оценок из 16, бесплатно
+оценено: 100 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
   слабый   ДА   6.5¢ рынок  6.5% | ИИ 6.5% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Cuba military clash in 2026?
   слабый   ДА   3.5¢ рынок  3.5% | ИИ 3.0% (medium) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.8% (low) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Friedrich Merz out as Chancellor of Germany before December 31, 2026?
-  слабый   ДА   5.0¢ рынок  4.9% | ИИ 6.4% (medium) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Marco Rubio leave the Trump administration before 2027?
-  слабый   ДА   6.9¢ рынок  6.6% | ИИ 7.0% (low) -> оценка 6.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
+  слабый   ДА  15.4¢ рынок 14.7% | ИИ 11.0% (low) -> оценка 14.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Jensen Huang announced resignation or removal again by December 31, 20
+  слабый   ДА   6.2¢ рынок  5.8% | ИИ 7.0% (medium) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Trump pardon Jensen Huang before 2027?
   слабый   ДА  12.1¢ рынок 11.5% | ИИ 14.0% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Pete Hegseth out as Secretary of Defense by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 32
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 31
