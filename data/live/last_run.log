@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 104
-подтверждения собраны по 10 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 104 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 19
+живых рынков: 2100 | дешёвых исходов: 105
+подтверждения собраны по 11 исходам
+  ИИ: 30.0% (medium) при цене 9.3¢ — Will there be at least 10000 measles cases in the U.S. in 20 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Polymarket prices for ≥9k (41.5%) and ≥12.5k (3.1%) imply ≥10k probability ~30%, far above the current 8.8% price, which has risen 6.6pp in 
+ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
+оценено: 105 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 1 | с оценкой ИИ: 19
   сильный  НЕТ  3.5¢ рынок  3.4% | ИИ 6.7% (high) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
-  средний  ДА   6.3¢ рынок  5.3% | ИИ 7.0% (low) -> оценка 5.6% [baidu/ernie-5.5-flash-preview:free] | venue (прислан) | Will a polynomial-time classical factoring algorithm be found by Decem
-  слабый   ДА   4.5¢ рынок  4.5% | ИИ 4.5% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US imports Russian diesel by December 31?
-  слабый   ДА   4.1¢ рынок  4.0% | ИИ 3.5% (low) -> оценка 4.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
-  слабый   ДА   7.7¢ рынок  7.5% | ИИ 6.0% (low) -> оценка 7.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
+  средний  ДА   9.3¢ рынок  8.8% | ИИ 30.0% (medium) -> оценка 15.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | news (ждёт повтора) | Will there be at least 10000 measles cases in the U.S. in 2026?
+  слабый   ДА   4.4¢ рынок  4.3% | ИИ 3.5% (low) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
+  слабый   ДА   7.6¢ рынок  7.4% | ИИ 6.0% (low) -> оценка 7.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
+  слабый   ДА   4.6¢ рынок  4.5% | ИИ 4.5% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US imports Russian diesel by December 31?
   слабый   ДА   4.4¢ рынок  4.3% | ИИ 5.0% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 40
