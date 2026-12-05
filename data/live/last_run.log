@@ -1,13 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 105
-подтверждения собраны по 6 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 105 | сильных: 0 | средних: 1 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 19
-  сильный  НЕТ  3.7¢ рынок  3.6% | ИИ 6.7% (high) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
-  средний  ДА  12.6¢ рынок 12.2% | ИИ 30.0% (medium) -> оценка 17.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | news | Will there be at least 10000 measles cases in the U.S. in 2026?
+живых рынков: 2100 | дешёвых исходов: 108
+подтверждения собраны по 8 исходам
+  ИИ: 12.4% (low) при цене 12.6¢ — Will there be at least 10000 measles cases in the U.S. in 20 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс в 12.4%, другие пороги на Polymarket (≥9k — 42%, ≥12.5k — 3.1%) согласованы с этой ценой. Новости о вспышках в штатах о
+ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
+оценено: 108 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 20
+  средний  НЕТ  3.3¢ рынок  3.2% | ИИ 6.7% (high) -> оценка 4.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | news (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
   слабый   ДА   4.6¢ рынок  4.5% | ИИ 4.5% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US imports Russian diesel by December 31?
-  слабый   ДА   7.7¢ рынок  7.5% | ИИ 6.0% (low) -> оценка 7.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
-  слабый   ДА   6.3¢ рынок  6.1% | ИИ 7.0% (medium) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Trump pardon Jensen Huang before 2027?
-  слабый   ДА   4.5¢ рынок  4.3% | ИИ 5.0% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
-  -> новый средний: ДА 12.6¢ | news | Will there be at least 10000 measles cases in the U.S. in 20
+  слабый   ДА  12.6¢ рынок 12.4% | ИИ 12.4% (low) -> оценка 12.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (прислан) | Will there be at least 10000 measles cases in the U.S. in 2026?
+  слабый   ДА   3.6¢ рынок  3.6% | ИИ 3.5% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
+  слабый   ДА   6.2¢ рынок  6.0% | ИИ 7.0% (medium) -> оценка 6.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Trump pardon Jensen Huang before 2027?
+  слабый   ДА   6.3¢ рынок  6.1% | ИИ 7.0% (low) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
 
-сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 32
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 41
