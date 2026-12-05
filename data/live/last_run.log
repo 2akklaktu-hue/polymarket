@@ -1,15 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 111
-подтверждения собраны по 7 исходам
-  ИИ: 3.8% (low) при цене 4.0¢ — Friedrich Merz out as Chancellor of Germany before December  [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс ухода Мерца до 31.12.2026 в 3.8%; он стал канцлером всего 4 дня назад, новостей об отставке или кризисе нет, на Manifol
+живых рынков: 2100 | дешёвых исходов: 105
+подтверждения собраны по 6 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 111 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 20
-  сильный  НЕТ  3.6¢ рынок  3.5% | ИИ 6.7% (high) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
+оценено: 105 | сильных: 0 | средних: 1 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 19
+  сильный  НЕТ  3.7¢ рынок  3.6% | ИИ 6.7% (high) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will the Fed increase interest rates by 25 bps after the December 2026
+  средний  ДА  12.6¢ рынок 12.2% | ИИ 30.0% (medium) -> оценка 17.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | news | Will there be at least 10000 measles cases in the U.S. in 2026?
   слабый   ДА   4.6¢ рынок  4.5% | ИИ 4.5% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US imports Russian diesel by December 31?
-  слабый   ДА   4.2¢ рынок  4.2% | ИИ 3.5% (low) -> оценка 4.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Iran before 2027?
-  слабый   ДА   7.6¢ рынок  7.4% | ИИ 6.0% (low) -> оценка 7.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
-  слабый   ДА   3.0¢ рынок  2.9% | ИИ 3.0% (medium) -> оценка 3.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
-  слабый   НЕТ  6.1¢ рынок  5.9% | ИИ 3.6% (medium) -> оценка 5.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Israel x Iran ceasefire continues through December 6?
-  -> снят: Will a polynomial-time classical factoring algorithm be foun — подтверждение пропало: оценка бота теперь 5.9%, рынок — 5.7%
+  слабый   ДА   7.7¢ рынок  7.5% | ИИ 6.0% (low) -> оценка 7.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Dario Amodei be TIME Person of the Year 2026?
+  слабый   ДА   6.3¢ рынок  6.1% | ИИ 7.0% (medium) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Trump pardon Jensen Huang before 2027?
+  слабый   ДА   4.5¢ рынок  4.3% | ИИ 5.0% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Hamas agree to disarm by December 31?
+  -> новый средний: ДА 12.6¢ | news | Will there be at least 10000 measles cases in the U.S. in 20
 
-сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 32
