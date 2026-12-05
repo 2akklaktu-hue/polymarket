@@ -1,14 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 96
-подтверждения собраны по 8 исходам
-  ИИ: 14.0% (low) при цене 14.0¢ — Next Israeli government formed by December 15, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс образования правительства к 15 декабря в 86.5%, несмотря на дедлайн 6 декабря; новости указывают на прогресс Эйзенкота 
+живых рынков: 2100 | дешёвых исходов: 93
+подтверждения собраны по 7 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 96 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 17
-  средний  НЕТ 14.0¢ рынок 13.5% | ИИ 14.0% (low) -> оценка 13.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (ждёт повтора) | Next Israeli government formed by December 15, 2026?
+оценено: 93 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
   слабый   ДА   5.2¢ рынок  5.0% | ИИ 4.3% (medium) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   4.3¢ рынок  4.2% | ИИ 3.0% (medium) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
   слабый   НЕТ  4.3¢ рынок  4.2% | ИИ 4.5% (medium) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
-  слабый   НЕТ  3.5¢ рынок  3.4% | ИИ 3.6% (high) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   7.1¢ рынок  6.9% | ИИ 7.0% (low) -> оценка 6.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
+  слабый   НЕТ  3.4¢ рынок  3.4% | ИИ 3.6% (high) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
+  слабый   ДА  14.1¢ рынок 13.5% | ИИ 14.0% (low) -> оценка 13.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Pete Hegseth out as Secretary of Defense by December 31?
+  слабый   ДА   5.5¢ рынок  5.3% | ИИ 7.0% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 40
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
