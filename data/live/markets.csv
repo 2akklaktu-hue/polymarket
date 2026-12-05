@@ -2884,3 +2884,6 @@ id,cid,slug,question,end,neg
 2883,0xeaef336d5401625f9f5b117fa0e5c4eef99d69999153bcac02a83c928743738d,bitcoin-quantum-resistant-upgrade-activated-by-march-31-2027,"Bitcoin quantum-resistant upgrade activated by March 31, 2027?",2027-04-01T03:59:00Z,0
 2884,0x11921d4ea572e1f804a719ced0d5700676461f75d4394205ad6620f408138d0f,quantum-breaks-bitcoin-by-december-31-2026,"Quantum breaks Bitcoin by December 31, 2026?",2027-01-01T04:59:00Z,0
 2885,0x01a7eca04c452cad54b832800b5e48ebc1000000000000000000000000000000,atp-henning-quilez-2026-12-05,Hersonissos 5: Philip Henning vs Alejo Sanchez Quilez,2026-12-12T08:00:00Z,0
+2886,0x0175c3c51db5ef61ee79f800e88d4d3650000000000000000000000000000000,atp-faurel-blancan-2026-12-05,Chisinau 2: Thomas Faurel vs Geoffrey Blancaneaux,2026-12-12T08:00:00Z,0
+2887,0x7709a77d7782b1416cfc4030e10ce8565c8c14514cbceafc197afa6205ac87d0,will-satoshi-move-any-bitcoin-by-december-31-2027,"Will Satoshi move any Bitcoin by December 31, 2027?",2028-01-01T04:59:00Z,0
+2888,0xa9c48d6455ade5fba8c858b182e63dbede91c8bb7b366d95e32155c99e380884,us-announces-end-of-iranian-blockade-by-february-28-2027,"US announces end of Iranian blockade by February 28, 2027?",2027-03-01T04:59:00Z,0
