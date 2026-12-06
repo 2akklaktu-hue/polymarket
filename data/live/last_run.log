@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 106
-подтверждения собраны по 7 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
-оценено: 105 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
-  слабый   ДА   3.1¢ рынок  2.8% | ИИ 4.3% (medium) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+живых рынков: 2100 | дешёвых исходов: 104
+подтверждения собраны по 8 исходам
+  ИИ: 12.0% (low) при цене 11.2¢ — Iran-Oman Hormuz Agreement by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      The Eastern Herald reports Iran's Foreign Ministry says a Hormuz management deal with Oman is in its final stages, but no formal announcemen
+ИИ (OpenRouter, бесплатные модели): за сутки 11 оценок из 16, бесплатно
+оценено: 104 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+  слабый   ДА   3.1¢ рынок  2.9% | ИИ 4.3% (medium) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА  11.2¢ рынок 11.2% | ИИ 12.0% (low) -> оценка 11.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Iran-Oman Hormuz Agreement by December 31?
   слабый   НЕТ  5.5¢ рынок  5.4% | ИИ 4.5% (medium) -> оценка 5.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
   слабый   ДА   4.4¢ рынок  4.3% | ИИ 4.5% (low) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
-  слабый   ДА   7.1¢ рынок  7.0% | ИИ 4.5% (low) -> оценка 6.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump pardon Jensen Huang before 2027?
   слабый   ДА   6.5¢ рынок  6.3% | ИИ 7.0% (low) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
-  слабый   НЕТ  3.0¢ рынок  3.0% | ИИ 3.6% (high) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
+  слабый   ДА   7.3¢ рынок  7.1% | ИИ 4.5% (low) -> оценка 6.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump pardon Jensen Huang before 2027?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
