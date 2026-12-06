@@ -1,12 +1,15 @@
-живых рынков: 2100 | дешёвых исходов: 98
-подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 98 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
+живых рынков: 2100 | дешёвых исходов: 103
+подтверждения собраны по 14 исходам
+  ИИ: 14.1% (low) при цене 15.0¢ — Will Nvidia’s market capitalization be between $4.00T and $4 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок даёт 14.1% на этот диапазон, 84.9% — на <$4T, свыше $4.5T всего ~2%; свежих новостей нет.
+ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
+оценено: 103 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 20
+  средний  НЕТ 12.0¢ рынок 11.5% | ИИ 14.0% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales | Next Israeli government formed by December 15, 2026?
+  средний  ДА  15.0¢ рынок 14.1% | ИИ 14.1% (low) -> оценка 14.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (ждёт повтора) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
   слабый   ДА  11.2¢ рынок 11.2% | ИИ 12.0% (low) -> оценка 11.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Iran-Oman Hormuz Agreement by December 31?
-  слабый   НЕТ  6.4¢ рынок  6.3% | ИИ 4.5% (medium) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
-  слабый   ДА   4.1¢ рынок  4.0% | ИИ 4.0% (low) -> оценка 4.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Mojtaba Khamenei be TIME Person of the Year 2026?
-  слабый   НЕТ  3.1¢ рынок  3.0% | ИИ 3.6% (high) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
-  слабый   ДА   4.7¢ рынок  4.5% | ИИ 4.5% (low) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
-  слабый   ДА   6.3¢ рынок  6.0% | ИИ 4.5% (low) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump pardon Jensen Huang before 2027?
+  слабый   НЕТ  6.3¢ рынок  6.2% | ИИ 4.5% (medium) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
+  слабый   ДА   4.0¢ рынок  4.0% | ИИ 4.5% (low) -> оценка 4.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
+  слабый   ДА   3.2¢ рынок  3.1% | ИИ 2.0% (medium) -> оценка 2.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Satoshi's identity be revealed by December 31?
+  -> новый средний: НЕТ 12.0¢ | whales | Next Israeli government formed by December 15, 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 43
