@@ -1,17 +1,15 @@
-живых рынков: 2100 | дешёвых исходов: 89
-подтверждения собраны по 7 исходам
+живых рынков: 2100 | дешёвых исходов: 90
+подтверждения собраны по 12 исходам
   ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (0: ReadTimeout)
-  ИИ: 11.0% (low) при цене 11.9¢ — Will Nvidia’s market capitalization be between $4.00T and $4 [nvidia/nemotron-3.5-super-vl:free]
-      Рынок оценивает шанс в 11.3%, а остальные диапазоны того же события суммарно дают близкую картину; конкретных причин отклоняться от цены нет
-ИИ (OpenRouter, бесплатные модели): за сутки 13 оценок из 16, бесплатно
-оценено: 89 | сильных: 0 | средних: 4 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+  ИИ: 6.0% (low) при цене 5.7¢ — Will Donald Trump be TIME Person of the Year 2026? [nvidia/nemotron-3.5-super-vl:free]
+      Рынок оценивает шанс Трампа в 5,5%, аналогичный рынок на Kalshi — 7,5%. Свежих новостей о выборе TIME Человека года нет.
+ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
+оценено: 90 | сильных: 0 | средних: 3 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 18
   средний  ДА   3.6¢ рынок  3.3% | ИИ 3.4% (low) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Trump pardon Keonne Rodriguez before 2027?
-  средний  ДА   4.3¢ рынок  4.2% | ИИ 4.7% (low) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Jensen Huang be arrested by December 31, 2026?
-  средний  ДА  11.9¢ рынок 11.3% | ИИ 11.0% (low) -> оценка 11.3% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
+  средний  ДА   5.7¢ рынок  5.5% | ИИ 6.0% (low) -> оценка 5.6% [nvidia/nemotron-3.5-super-vl:free] | venue (ждёт повтора) | Will Donald Trump be TIME Person of the Year 2026?
+  средний  ДА  10.3¢ рынок  9.4% | ИИ 11.0% (low) -> оценка 9.6% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
   средний  ДА   6.1¢ рынок  5.5% | ИИ 5.0% (low) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА   9.1¢ рынок  8.5% | ИИ 7.0% (medium) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Troy Jackson be TIME Person of the Year 2026?
-  слабый   ДА   9.3¢ рынок  9.2% | ИИ 8.0% (medium) -> оценка 8.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia military action against an EU country by December 31, 2026?
-  -> новый средний: ДА 4.3¢ | venue | Will Jensen Huang be arrested by December 31, 2026?
-  -> снят: Will Roy Cooper be TIME Person of the Year 2026? — ИИ не видит запаса: его оценка 5.3%, рынок — 5.5%
+  слабый   ДА   9.1¢ рынок  8.0% | ИИ 7.0% (medium) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Troy Jackson be TIME Person of the Year 2026?
+  слабый   НЕТ  6.1¢ рынок  6.0% | ИИ 4.5% (medium) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
 
-сигналов: новых и усилившихся 1, снятых 1 — отправлено | под наблюдением: 4 | запросов к Polymarket: 34
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 4 | запросов к Polymarket: 42
