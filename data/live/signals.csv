@@ -86,3 +86,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-07T13:34:22Z,alert,средний,0x9a4ed5081c440aa7e04172506e68e2755c27d32f8b2abd81f48739db34e40b92,YES,0.0606,0.0550,0.0650,0.0565,venue,Will Roy Cooper be TIME Person of the Year 2026?,
 2026-12-07T15:30:58Z,alert,средний,0x8ccb9977b0134a3805e9a8b0520753dabea61215b5d8494ee78a1331eed1bc15,YES,0.0434,0.0425,0.0470,0.0432,venue,"Will Jensen Huang be arrested by December 31, 2026?",
 2026-12-07T17:27:15Z,alert,средний,0xba0808fbb35d07e14ecf98e22ca74bc4b5613947f614029432337298af267e4d,YES,0.0565,0.0550,0.0600,0.0558,venue,Will Donald Trump be TIME Person of the Year 2026?,
+2026-12-07T23:40:16Z,alert,средний,0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca,YES,0.1211,0.1150,0.1450,0.1195,whales,Will Jon Ossoff be TIME Person of the Year 2026?,
