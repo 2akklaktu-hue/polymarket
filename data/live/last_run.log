@@ -1,14 +1,12 @@
 живых рынков: 2100 | дешёвых исходов: 97
-подтверждения собраны по 7 исходам
-  ИИ: 6.5% (low) при цене 9.1¢ — Will Roy Cooper be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Полимаркет оценивает шанс Купера в 8%, но крупные покупатели за 48ч продают ДА на $6,2к (покупают НЕТ), а на Калши тот же исход стоит 12,5%;
+подтверждения собраны по 10 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
-оценено: 97 | сильных: 0 | средних: 3 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 20
+оценено: 97 | сильных: 0 | средних: 3 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
   средний  ДА   3.6¢ рынок  3.4% | ИИ 3.4% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Trump pardon Keonne Rodriguez before 2027?
-  средний  ДА   9.1¢ рынок  8.0% | ИИ 6.5% (low) -> оценка 7.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Roy Cooper be TIME Person of the Year 2026?
-  средний  ДА  13.7¢ рынок 13.0% | ИИ 14.1% (low) -> оценка 13.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
   средний  ДА   6.1¢ рынок  5.5% | ИИ 5.0% (low) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  средний  ДА  14.3¢ рынок 12.9% | ИИ 14.1% (low) -> оценка 13.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
   слабый   ДА   9.1¢ рынок  8.5% | ИИ 7.0% (medium) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Troy Jackson be TIME Person of the Year 2026?
+  слабый   НЕТ  6.2¢ рынок  6.0% | ИИ 4.5% (medium) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
   слабый   НЕТ  3.1¢ рынок  3.0% | ИИ 3.6% (high) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the Fed increase interest rates by 25 bps after the December 2026
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 37
