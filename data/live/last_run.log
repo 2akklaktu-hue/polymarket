@@ -1,14 +1,14 @@
-присланных вне общего списка: 1, из них открыты: 1, не проверены: 0
-живых рынков: 2101 | дешёвых исходов: 93
-подтверждения собраны по 13 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 93 | сильных: 0 | средних: 3 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
-  средний  ДА   5.6¢ рынок  5.3% | ИИ 6.0% (low) -> оценка 5.4% [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Donald Trump be TIME Person of the Year 2026?
-  средний  ДА  11.6¢ рынок 10.9% | ИИ 11.0% (low) -> оценка 10.9% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
-  средний  ДА   6.1¢ рынок  5.5% | ИИ 5.0% (low) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА  10.1¢ рынок 10.1% | ИИ 8.0% (medium) -> оценка 9.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia military action against an EU country by December 31, 2026?
+живых рынков: 2100 | дешёвых исходов: 89
+подтверждения собраны по 18 исходам
+  ИИ: 14.5% (low) при цене 15.1¢ — Will Jon Ossoff be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рыночная цена 14.5% согласуется с Kalshi (12.5%); новости касаются политического профиля Оссофа, а не выбора TIME; других конкретных сигнало
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 89 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 18
+  средний  ДА  15.1¢ рынок 14.5% | ИИ 14.5% (low) -> оценка 14.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (ждёт повтора) | Will Jon Ossoff be TIME Person of the Year 2026?
+  средний  ДА   9.1¢ рынок  8.5% | ИИ 5.0% (low) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  средний  ДА  10.0¢ рынок  9.2% | ИИ 11.0% (low) -> оценка 9.5% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
+  слабый   ДА  10.3¢ рынок 10.2% | ИИ 8.0% (medium) -> оценка 9.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia military action against an EU country by December 31, 2026?
   слабый   ДА   4.0¢ рынок  4.0% | ИИ 4.5% (low) -> оценка 4.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
   слабый   НЕТ  6.1¢ рынок  6.0% | ИИ 4.5% (medium) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
-  -> снят: Will Trump pardon Keonne Rodriguez before 2027? — рынок перестал проходить отбор: мал оборот или широк спред
 
-сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 3 | запросов к Polymarket: 41
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 53
