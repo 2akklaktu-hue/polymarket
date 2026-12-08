@@ -1,15 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 107
-подтверждения собраны по 7 исходам
-  ИИ: 8.3% (low) при цене 9.1¢ — Will Nvidia’s market capitalization be between $4.00T and $4 [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рыночные цены по всем скобкам образуют согласованное распределение: 89% на <$4T, 8.3% на $4–4.5T и лишь 2.2% на более высокие. Свежих новост
+живых рынков: 2100 | дешёвых исходов: 100
+подтверждения собраны по 9 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 11 оценок из 16, бесплатно
-оценено: 107 | сильных: 0 | средних: 4 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 23
-  средний  ДА   4.1¢ рынок  3.9% | ИИ 3.5% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Mojtaba Khamenei be TIME Person of the Year 2026?
-  средний  ДА   3.8¢ рынок  3.1% | ИИ 3.5% (low) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Robert F. Kennedy Jr. leave the Trump administration before 2027?
-  средний  ДА  13.1¢ рынок 12.5% | ИИ 14.5% (low) -> оценка 12.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Jon Ossoff be TIME Person of the Year 2026?
+оценено: 100 | сильных: 0 | средних: 5 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 23
+  средний  ДА   4.1¢ рынок  4.0% | ИИ 3.5% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Mojtaba Khamenei be TIME Person of the Year 2026?
+  средний  ДА   3.8¢ рынок  3.0% | ИИ 3.5% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Robert F. Kennedy Jr. leave the Trump administration before 2027?
+  средний  ДА  14.1¢ рынок 13.5% | ИИ 14.5% (low) -> оценка 13.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Jon Ossoff be TIME Person of the Year 2026?
   средний  ДА   8.1¢ рынок  7.5% | ИИ 7.5% (low) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  средний  ДА   9.1¢ рынок  8.3% | ИИ 8.3% (low) -> оценка 8.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
-  слабый   ДА   8.2¢ рынок  8.2% | ИИ 8.0% (low) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  -> новый средний: ДА 3.8¢ | venue | Will Robert F. Kennedy Jr. leave the Trump administration be
+  средний  ДА   7.7¢ рынок  6.1% | ИИ 8.3% (low) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
+  слабый   ДА   8.1¢ рынок  8.1% | ИИ 8.0% (low) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
 
-сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 4 | запросов к Polymarket: 37
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 4 | запросов к Polymarket: 40
