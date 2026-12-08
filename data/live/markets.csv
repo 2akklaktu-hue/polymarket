@@ -3036,3 +3036,6 @@ id,cid,slug,question,end,neg
 3035,0x7b8040a43d1cda8d9d363955f3dd27c72488a930f497bb432c3f375c047724a9,ucl-bay-slp-2026-12-08-slp,Will SK Slavia Praha win on 2026-12-08?,2026-12-08T20:00:00Z,1
 3036,0xbf2414aa67e512d32946e6e7da30efbeaf7054c165a8b4f627db23d60999c43d,ucl-ast-psg-2026-12-08-spread-home-2pt5,Spread: Aston Villa FC (-2.5),2026-12-08T20:00:00Z,0
 3037,0xad36b897b44da3eb7ac80196e25be685f45a91b439ba742bb676b56602f4bab0,will-a-single-person-become-times-2026-person-of-the-year,Will a single person become TIME's 2026 Person of the Year?,2027-02-01T04:59:00Z,0
+3038,0x015b334087d71bf65e3d77f65d8f7ed643000000000000000000000000000000,atp-demin-simundz-2026-12-07,Nonthaburi 3: Yaroslav Demin vs Josip Simundza,2026-12-15T04:30:00Z,0
+3039,0x017d4dbc9c6331c91d55ffd242af7bbe00000000000000000000000000000000,atp-purcell-trotter-2026-12-07,Nonthaburi 3: Max Purcell vs James Kent Trotter,2026-12-15T04:30:00Z,0
+3040,0xe6881c98fb208d589ec77b4e30ee94b569f89223fc9f3c03d6780aff2aa596b0,p-vs-np-solved-by-december-31-2027,"P vs NP solved by December 31, 2027?",2028-01-01T04:59:00Z,0
