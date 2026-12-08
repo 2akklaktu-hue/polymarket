@@ -1,14 +1,17 @@
-живых рынков: 2100 | дешёвых исходов: 98
-подтверждения собраны по 9 исходам
-  ИИ: 5.7% (low) при цене 6.8¢ — Will Nvidia’s market capitalization be between $4.00T and $4 [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс в 5.7% после новостей о падении акций Nvidia почти на половину с октября, что делает капитализацию ниже $4T наиболее ве
-ИИ (OpenRouter, бесплатные модели): за сутки 12 оценок из 16, бесплатно
-оценено: 98 | сильных: 0 | средних: 4 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 22
-  средний  ДА   3.9¢ рынок  3.1% | ИИ 3.5% (low) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Robert F. Kennedy Jr. leave the Trump administration before 2027?
+живых рынков: 2100 | дешёвых исходов: 97
+подтверждения собраны по 8 исходам
+  ИИ: 95.0% (high) при цене 8.1¢ — Will Nicolás Maduro be the leader of Venezuela end of 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Несколько свежих новостей от крупных изданий (NYT, ABC, UPI) сообщают, что Мадуро был свергнут в январе 2026 года, а Дельси Родригес являетс
+  ИИ: 8.5% (low) при цене 8.1¢ — Will Pete Hegseth leave the Trump administration before 2027 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket оценивает уход Хегсета до 2027 г. в 7.5%, цена падала 5 п.п. за сутки, крупные игроки покупают НЕТ. На Kalshi тот же исход 
+ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
+оценено: 97 | сильных: 1 | средних: 4 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 24
+  сильный  НЕТ  8.1¢ рынок  7.8% | ИИ 95.0% (high) -> оценка 44.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  средний  ДА   8.1¢ рынок  7.5% | ИИ 8.5% (low) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Pete Hegseth leave the Trump administration before 2027?
+  средний  ДА   3.9¢ рынок  3.2% | ИИ 3.5% (low) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Robert F. Kennedy Jr. leave the Trump administration before 2027?
   средний  ДА  13.1¢ рынок 12.5% | ИИ 14.5% (low) -> оценка 12.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Jon Ossoff be TIME Person of the Year 2026?
   средний  ДА   8.1¢ рынок  7.5% | ИИ 7.5% (low) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  средний  ДА   6.8¢ рынок  5.7% | ИИ 5.7% (low) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
-  слабый   ДА   5.9¢ рынок  5.8% | ИИ 12.0% (low) -> оценка 6.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Iran-Oman Hormuz Agreement by December 31?
-  слабый   ДА   8.2¢ рынок  8.1% | ИИ 8.0% (low) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  средний  ДА   6.5¢ рынок  5.8% | ИИ 5.7% (low) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
+  -> новый сильный: НЕТ 8.1¢ | news+whales | Will Nicolás Maduro be the leader of Venezuela end of 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 4 | запросов к Polymarket: 37
+сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 5 | запросов к Polymarket: 36

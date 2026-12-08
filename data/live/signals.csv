@@ -88,3 +88,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-07T17:27:15Z,alert,средний,0xba0808fbb35d07e14ecf98e22ca74bc4b5613947f614029432337298af267e4d,YES,0.0565,0.0550,0.0600,0.0558,venue,Will Donald Trump be TIME Person of the Year 2026?,
 2026-12-07T23:40:16Z,alert,средний,0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca,YES,0.1211,0.1150,0.1450,0.1195,whales,Will Jon Ossoff be TIME Person of the Year 2026?,
 2026-12-08T09:30:53Z,digest,средний,0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca,YES,0.1211,0.1150,0.1450,0.1195,whales,Will Jon Ossoff be TIME Person of the Year 2026?,
+2026-12-08T17:08:54Z,strong,сильный,0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f,NO,0.0807,0.0780,0.9500,0.4442,news+whales,Will Nicolás Maduro be the leader of Venezuela end of 2026?,
