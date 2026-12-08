@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 99
-подтверждения собраны по 7 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 99 | сильных: 0 | средних: 4 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
+живых рынков: 2100 | дешёвых исходов: 98
+подтверждения собраны по 6 исходам
+  ИИ: 8.0% (low) при цене 8.7¢ — US announces end of Iranian blockade by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс в 8,6%, новости за последнюю неделю фиксируют только ужесточение блокады и удары по танкерам, официальных заявлений о е
+ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
+оценено: 98 | сильных: 0 | средних: 4 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 21
   средний  ДА   3.8¢ рынок  3.8% | ИИ 3.5% (low) -> оценка 3.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Mojtaba Khamenei be TIME Person of the Year 2026?
   средний  ДА  12.1¢ рынок 11.5% | ИИ 14.5% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Jon Ossoff be TIME Person of the Year 2026?
   средний  ДА   9.1¢ рынок  8.5% | ИИ 7.5% (low) -> оценка 8.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  средний  ДА  11.1¢ рынок  9.8% | ИИ 11.0% (low) -> оценка 10.0% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
+  средний  ДА  11.4¢ рынок 10.2% | ИИ 11.0% (low) -> оценка 10.4% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
+  слабый   ДА   8.7¢ рынок  8.6% | ИИ 8.0% (low) -> оценка 8.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
   слабый   НЕТ  6.0¢ рынок  6.0% | ИИ 4.5% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
-  слабый   ДА   3.4¢ рынок  3.4% | ИИ 4.5% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 34
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 33
