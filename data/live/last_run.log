@@ -1,14 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 101
-подтверждения собраны по 12 исходам
-  ИИ: 8.3% (low) при цене 8.6¢ — Will the ECB announce a 25 bps increase at the December 2026 [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок и Kalshi (95.5% на хайк 1-25 б.п.) сильно ожидают повышение на 25 б.п.; сумма вероятностей других исходов на Polymarket ~7.6%, свежих 
-ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
-оценено: 101 | сильных: 0 | средних: 3 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 25
+живых рынков: 2100 | дешёвых исходов: 103
+подтверждения собраны по 7 исходам
+  ИИ: 3.5% (low) при цене 3.8¢ — Will Robert F. Kennedy Jr. leave the Trump administration be [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket даёт 3.1% на уход до 2027, Kalshi с тем же дедлайном — 5%. Новости показывают активную работу RFK Jr. (школы, MAHA, поддерж
+ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
+оценено: 100 | сильных: 0 | средних: 3 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 23
+  средний  ДА   3.8¢ рынок  3.1% | ИИ 3.5% (low) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Robert F. Kennedy Jr. leave the Trump administration before 2027?
   средний  ДА  13.1¢ рынок 12.5% | ИИ 14.5% (low) -> оценка 12.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Jon Ossoff be TIME Person of the Year 2026?
   средний  ДА  10.2¢ рынок  9.8% | ИИ 11.0% (low) -> оценка 9.9% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
   средний  ДА   8.1¢ рынок  7.5% | ИИ 7.5% (low) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА   8.3¢ рынок  8.2% | ИИ 8.0% (low) -> оценка 8.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  слабый   ДА   8.2¢ рынок  8.2% | ИИ 8.0% (low) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
   слабый   ДА   6.0¢ рынок  5.9% | ИИ 12.0% (low) -> оценка 6.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Iran-Oman Hormuz Agreement by December 31?
-  слабый   ДА   3.5¢ рынок  3.5% | ИИ 4.7% (low) -> оценка 3.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 39
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 37
