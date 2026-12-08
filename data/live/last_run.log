@@ -1,13 +1,16 @@
-живых рынков: 2100 | дешёвых исходов: 93
+живых рынков: 2100 | дешёвых исходов: 91
 подтверждения собраны по 5 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 93 | сильных: 0 | средних: 2 | ждут ИИ: 2 | ждут повтора: 0 | с оценкой ИИ: 18
-  средний  ДА  12.1¢ рынок 11.5% | ИИ 14.5% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales | Will Jon Ossoff be TIME Person of the Year 2026?
-  средний  ДА   9.1¢ рынок  8.5% | ИИ 5.0% (low) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  средний  ДА   9.7¢ рынок  8.9% | ИИ 11.0% (low) -> оценка 9.3% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
-  средний  ДА   3.9¢ рынок  3.9% | ИИ не оценивал | venue (ждёт оценки ИИ) | Will Mojtaba Khamenei be TIME Person of the Year 2026?
-  средний  ДА   3.3¢ рынок  3.0% | ИИ не оценивал | venue (ждёт оценки ИИ) | Will Christina Koch be TIME Person of the Year 2026?
-  слабый   ДА  10.6¢ рынок 10.4% | ИИ 8.0% (medium) -> оценка 9.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia military action against an EU country by December 31, 2026?
-  -> новый средний: ДА 12.1¢ | whales | Will Jon Ossoff be TIME Person of the Year 2026?
+  ИИ: 3.5% (low) при цене 3.9¢ — Will Mojtaba Khamenei be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шансы Моджабы Хамение в 3.8%, на Kalshi — 5.5%; новости касаются только общей обстановки в Иране, без упоминания TIME Person
+  ИИ: 7.5% (low) при цене 9.1¢ — Will Delcy Rodríguez be the leader of Venezuela end of 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket оценивает шанс Дельси Родригес в 8.5%, взаимно исключающий рынок того же события даёт Мадуро 91.2%. На Kalshi по тому же во
+ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
+оценено: 91 | сильных: 0 | средних: 4 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
+  средний  ДА   3.9¢ рынок  3.8% | ИИ 3.5% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Mojtaba Khamenei be TIME Person of the Year 2026?
+  средний  ДА  12.1¢ рынок 11.5% | ИИ 14.5% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Jon Ossoff be TIME Person of the Year 2026?
+  средний  ДА   9.1¢ рынок  8.5% | ИИ 7.5% (low) -> оценка 8.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  средний  ДА  10.0¢ рынок  9.2% | ИИ 11.0% (low) -> оценка 9.5% [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Nvidia’s market capitalization be between $4.00T and $4.50T at th
+  слабый   ДА   3.4¢ рынок  3.4% | ИИ 4.5% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
+  слабый   НЕТ  6.1¢ рынок  6.0% | ИИ 4.5% (medium) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will there be at least 7500 measles cases in the U.S. in 2026?
 
-сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 33
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 3 | запросов к Polymarket: 31
