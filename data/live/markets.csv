@@ -3031,3 +3031,8 @@ id,cid,slug,question,end,neg
 3030,0x01c22f7b1c1f8f6a41851fbc0d945f852b000000000000000000000000000000,atp-delaney-hong-2026-12-07,Nonthaburi 3: Jake Delaney vs Seong-Chan Hong,2026-12-15T03:00:00Z,0
 3031,0x2056e7b3347c8704715704d825ac892053756b71514f3de2c69891d5997a1eed,how-many-gta-vi-units-sold-reported-before-2027-9m-to-12m,Will Take-Two report between 9 million and 12 million GTA VI units sold before 2027?,2027-01-01T04:59:00Z,1
 3032,0x76483f7e41579e1710f1041c4b63fab2ea01738a7df0d7b0af4d196da93fc638,ucl-fcb-mnc-2026-12-08-mnc,Will Manchester City FC win on 2026-12-08?,2026-12-08T20:00:00Z,1
+3033,0x102df1f0784dc949bb1d7f4c4984ee171708f9dc4235d915cf2463a20c1860bb,ucl-fcb-mnc-2026-12-08-spread-away-3pt5,Spread: Manchester City FC (-3.5),2026-12-08T20:00:00Z,0
+3034,0x019643b30191223e9c470c0ba7ae14bc0d000000000000000000000000000000,will-bitcoin-dip-to-36k-december-7-13-2026,"Will Bitcoin dip to $36,000 December 7-13?",2026-12-14T05:00:00Z,0
+3035,0x7b8040a43d1cda8d9d363955f3dd27c72488a930f497bb432c3f375c047724a9,ucl-bay-slp-2026-12-08-slp,Will SK Slavia Praha win on 2026-12-08?,2026-12-08T20:00:00Z,1
+3036,0xbf2414aa67e512d32946e6e7da30efbeaf7054c165a8b4f627db23d60999c43d,ucl-ast-psg-2026-12-08-spread-home-2pt5,Spread: Aston Villa FC (-2.5),2026-12-08T20:00:00Z,0
+3037,0xad36b897b44da3eb7ac80196e25be685f45a91b439ba742bb676b56602f4bab0,will-a-single-person-become-times-2026-person-of-the-year,Will a single person become TIME's 2026 Person of the Year?,2027-02-01T04:59:00Z,0
