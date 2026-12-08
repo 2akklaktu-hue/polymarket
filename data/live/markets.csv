@@ -3027,3 +3027,6 @@ id,cid,slug,question,end,neg
 3026,0xd4002406d91f9795eaf11a9ae3528064b1d0b5dd78c1f0f5f37b3cc7cab9efe0,b200-average-rental-price-in-march-2027-above-7pt50,Will the average Ornn B200 rental price in March 2027 be above $7.50?,2027-04-01T03:59:00Z,0
 3027,0x01d53744d69828caedcae7160788f23e44000000000000000000000000000000,bitcoin-above-52k-on-december-8-2026,"Will the price of Bitcoin be above $52,000 on December 8?",2026-12-08T17:00:00Z,0
 3028,0x01f83a03993864995bd70cfad4d36b7a79000000000000000000000000000000,bitcoin-above-54k-on-december-8-2026,"Will the price of Bitcoin be above $54,000 on December 8?",2026-12-08T17:00:00Z,0
+3029,0x011670908c99f043c8b29cd3d11774f76a000000000000000000000000000000,atp-moriya-bax-2026-12-07,Nonthaburi 3: Hiroki Moriya vs Florent Bax,2026-12-15T03:00:00Z,0
+3030,0x01c22f7b1c1f8f6a41851fbc0d945f852b000000000000000000000000000000,atp-delaney-hong-2026-12-07,Nonthaburi 3: Jake Delaney vs Seong-Chan Hong,2026-12-15T03:00:00Z,0
+3031,0x2056e7b3347c8704715704d825ac892053756b71514f3de2c69891d5997a1eed,how-many-gta-vi-units-sold-reported-before-2027-9m-to-12m,Will Take-Two report between 9 million and 12 million GTA VI units sold before 2027?,2027-01-01T04:59:00Z,1
