@@ -1,16 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 92
+живых рынков: 2100 | дешёвых исходов: 84
 подтверждения собраны по 11 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 87 | сильных: 0 | средних: 2 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 10
-  средний  ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will The Blood of Dawnwalker win Best Narrative at the 2026 Game Award
-  средний  НЕТ  8.1¢ рынок  7.5% | ИИ 5.5% (low) -> оценка 7.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales | Will Zohran Mamdani be TIME Person of the Year 2026?
-  средний  ДА   4.6¢ рынок  4.5% | ИИ не оценивал | venue (ждёт оценки ИИ) | Will Trump pardon Jensen Huang before 2027?
-  слабый   НЕТ  6.9¢ рынок  6.7% | ИИ 95.0% (high) -> оценка 43.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико; прислан) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
-  слабый   ДА   7.4¢ рынок  7.2% | ИИ 8.0% (medium) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia military action against an EU country by December 31, 2026?
+оценено: 79 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 9
+  средний  ДА   3.0¢ рынок  2.6% | ИИ не оценивал | venue (ждёт оценки ИИ) | Ilhan Omar arrested by December 31, 2026?
   слабый   ДА   6.6¢ рынок  6.5% | ИИ 8.0% (low) -> оценка 6.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  -> новый средний: ДА 3.2¢ | venue | Will The Blood of Dawnwalker win Best Narrative at the 2026 
-  -> снят: Will Delcy Rodríguez be the leader of Venezuela end of 2026? — подтверждение пропало: оценка бота теперь 6.7%, Kalshi даёт 5.5%, рынок — 6.5%
-  -> снят: Will Jon Ossoff be TIME Person of the Year 2026? — цена упала ниже 3¢
-  -> снят: Will TIME’s 2026 Person of the Year fall under Other World L — цена упала ниже 3¢
+  слабый   НЕТ  6.8¢ рынок  6.7% | ИИ 95.0% (high) -> оценка 43.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико; прислан) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  слабый   ДА   7.4¢ рынок  7.2% | ИИ 8.0% (medium) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   3.6¢ рынок  3.6% | ИИ 4.7% (low) -> оценка 3.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
+  слабый   ДА   3.3¢ рынок  3.1% | ИИ 4.0% (medium) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Marco Rubio leave the Trump administration before 2027?
+  -> снят: Will Nicolás Maduro be the leader of Venezuela end of 2026? — ИИ дал 95% — в разы выше рынка (6.7%), похоже, он неверно понял вопрос, а другие источники его не поддержали
 
-сигналов: новых и усилившихся 1, снятых 3 — отправлено | под наблюдением: 2 | запросов к Polymarket: 44
+сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 1 | запросов к Polymarket: 39
