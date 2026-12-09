@@ -1,17 +1,16 @@
-живых рынков: 2100 | дешёвых исходов: 87
-подтверждения собраны по 10 исходам
-  ИИ: 5.5% (low) при цене 6.1¢ — Will Zohran Mamdani be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок Polymarket и Kalshi оценивают шансы Мамдани в ~94.5%, объявление назначено на завтра 10 декабря, большой объём торгов подтверждает кон
-  ИИ: 3.2% (low) при цене 3.8¢ — Will The Blood of Dawnwalker win Best Narrative at the 2026  [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок Polymarket даёт 3.2% на победу The Blood of Dawnwalker, Kalshi — 6.5%; основной фаворит GTA VI (85% на Polymarket). Свежих новостей, м
+живых рынков: 2100 | дешёвых исходов: 92
+подтверждения собраны по 11 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 82 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 2 | с оценкой ИИ: 13
-  сильный  НЕТ  7.4¢ рынок  7.3% | ИИ 95.0% (high) -> оценка 44.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales (прислан) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
-  средний  ДА   3.8¢ рынок  3.2% | ИИ 3.2% (low) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will The Blood of Dawnwalker win Best Narrative at the 2026 Game Award
-  средний  НЕТ  6.1¢ рынок  5.5% | ИИ 5.5% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (ждёт повтора) | Will Zohran Mamdani be TIME Person of the Year 2026?
-  слабый   ДА   7.5¢ рынок  7.3% | ИИ 8.0% (low) -> оценка 7.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА   3.7¢ рынок  3.6% | ИИ 4.7% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
-  слабый   ДА   7.7¢ рынок  7.4% | ИИ 8.0% (medium) -> оценка 7.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia military action against an EU country by December 31, 2026?
-закрылось прошлых сигналов: 8
+оценено: 87 | сильных: 0 | средних: 2 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 10
+  средний  ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will The Blood of Dawnwalker win Best Narrative at the 2026 Game Award
+  средний  НЕТ  8.1¢ рынок  7.5% | ИИ 5.5% (low) -> оценка 7.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales | Will Zohran Mamdani be TIME Person of the Year 2026?
+  средний  ДА   4.6¢ рынок  4.5% | ИИ не оценивал | venue (ждёт оценки ИИ) | Will Trump pardon Jensen Huang before 2027?
+  слабый   НЕТ  6.9¢ рынок  6.7% | ИИ 95.0% (high) -> оценка 43.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико; прислан) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  слабый   ДА   7.4¢ рынок  7.2% | ИИ 8.0% (medium) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   6.6¢ рынок  6.5% | ИИ 8.0% (low) -> оценка 6.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  -> новый средний: ДА 3.2¢ | venue | Will The Blood of Dawnwalker win Best Narrative at the 2026 
+  -> снят: Will Delcy Rodríguez be the leader of Venezuela end of 2026? — подтверждение пропало: оценка бота теперь 6.7%, Kalshi даёт 5.5%, рынок — 6.5%
+  -> снят: Will Jon Ossoff be TIME Person of the Year 2026? — цена упала ниже 3¢
+  -> снят: Will TIME’s 2026 Person of the Year fall under Other World L — цена упала ниже 3¢
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 4 | запросов к Polymarket: 41
+сигналов: новых и усилившихся 1, снятых 3 — отправлено | под наблюдением: 2 | запросов к Polymarket: 44
