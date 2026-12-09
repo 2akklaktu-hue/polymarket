@@ -3085,3 +3085,4 @@ id,cid,slug,question,end,neg
 3084,0x0182a3ecec8418a5036fe53eb41b0dfc4a000000000000000000000000000000,atp-gomez-cigarra-2026-12-07,Rio de Janeiro: Federico Agustin Gomez vs Thiago Cigarran,2026-12-14T13:00:00Z,0
 3085,0x7a52ef1bd5ce0fe0654da824f7d835ac9e8eb7666619c4617c20cacf3d651db3,ucl-psv-atm-2026-12-09-atm,Will Club Atlético de Madrid win on 2026-12-09?,2026-12-09T20:00:00Z,1
 3086,0xe64905095b5c1ff9bc61e746d95c5e16fa7208d3a7199a62a77ac05c9aabfb29,will-sara-nelson-win-the-2028-democratic-presidential-nomination,Will Sara Nelson win the 2028 Democratic presidential nomination?,2028-11-07T00:00:00Z,1
+3087,0x0153f932813f67d70b339b4b972cfc046f000000000000000000000000000000,bitcoin-above-52k-on-december-9-2026,"Will the price of Bitcoin be above $52,000 on December 9?",2026-12-09T17:00:00Z,0
