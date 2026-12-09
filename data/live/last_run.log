@@ -1,13 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 116
-подтверждения собраны по 12 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 111 | сильных: 1 | средних: 5 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 22
-  сильный  НЕТ  8.3¢ рынок  8.1% | ИИ 95.0% (high) -> оценка 44.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales (прислан) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+живых рынков: 2100 | дешёвых исходов: 107
+подтверждения собраны по 6 исходам
+  ИИ: 6.0% (medium) при цене 5.7¢ — Will Dario Amodei be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket даёт 5.5%, Kalshi — 7.5%; лидируют политики (Таларико 25.6%), новостей о выборе Амодеи нет.
+ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
+оценено: 105 | сильных: 1 | средних: 5 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 21
+  сильный  НЕТ  8.2¢ рынок  7.9% | ИИ 95.0% (high) -> оценка 44.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales (прислан) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   средний  ДА   8.1¢ рынок  7.5% | ИИ 7.0% (low) -> оценка 7.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Mark Carney be TIME Person of the Year 2026?
   средний  ДА  13.1¢ рынок 12.5% | ИИ 14.5% (low) -> оценка 12.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales | Will Gina Hinojosa be TIME Person of the Year 2026?
   средний  ДА  12.1¢ рынок 11.5% | ИИ 10.5% (low) -> оценка 11.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will TIME’s 2026 Person of the Year fall under Other World Leaders?
   средний  ДА   9.1¢ рынок  8.5% | ИИ 10.5% (low) -> оценка 8.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Jon Ossoff be TIME Person of the Year 2026?
   средний  ДА   8.1¢ рынок  7.5% | ИИ 7.5% (low) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-закрылось прошлых сигналов: 1
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 4 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 4 | запросов к Polymarket: 31
