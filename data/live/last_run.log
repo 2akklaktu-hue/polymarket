@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 84
-подтверждения собраны по 9 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 82 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
-  слабый   ДА   3.0¢ рынок  2.7% | ИИ 3.0% (medium) -> оценка 2.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Ilhan Omar arrested by December 31, 2026?
-  слабый   НЕТ  6.1¢ рынок  6.0% | ИИ 95.0% (high) -> оценка 43.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+живых рынков: 2100 | дешёвых исходов: 89
+подтверждения собраны по 10 исходам
+  ИИ: 8.0% (low) при цене 8.9¢ — Will Alexandria Ocasio-Cortez be TIME Person of the Year 202 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket оценивает шанс AOC в 8%, Kalshi — в 13.5%; на Polymarket фаворит Мамдани (85.5%), что делает совместное назначение маловеро
+ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
+оценено: 85 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 12
+  средний  ДА   8.9¢ рынок  8.0% | ИИ 8.0% (low) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Alexandria Ocasio-Cortez be TIME Person of the Year 2026?
+  слабый   ДА   3.0¢ рынок  2.8% | ИИ 3.0% (medium) -> оценка 2.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Ilhan Omar arrested by December 31, 2026?
+  слабый   НЕТ  6.3¢ рынок  6.2% | ИИ 95.0% (high) -> оценка 43.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   слабый   ДА   6.4¢ рынок  6.2% | ИИ 8.0% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   НЕТ 11.1¢ рынок 10.5% | ИИ 5.5% (low) -> оценка 9.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Zohran Mamdani be TIME Person of the Year 2026?
+  слабый   НЕТ  3.7¢ рынок  3.5% | ИИ 3.3% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Nothing Ever Happens: 2026
   слабый   ДА   3.3¢ рынок  3.1% | ИИ 4.0% (medium) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Marco Rubio leave the Trump administration before 2027?
-  слабый   ДА   3.2¢ рынок  3.0% | ИИ 4.7% (low) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jensen Huang be arrested by December 31, 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 42
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 41
