@@ -1,14 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 83
-подтверждения собраны по 6 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 83 | сильных: 0 | средних: 3 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
-  средний  ДА   3.9¢ рынок  3.5% | ИИ 3.4% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Trump meet with Flávio Bolsonaro in 2026?
-  средний  ДА   9.3¢ рынок  8.7% | ИИ 10.0% (low) -> оценка 8.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Mary Peltola be TIME Person of the Year 2026?
-  средний  ДА   7.2¢ рынок  6.6% | ИИ 3.1% (low) -> оценка 6.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Troy Jackson be TIME Person of the Year 2026?
-  слабый   ДА   3.2¢ рынок  3.0% | ИИ 2.5% (medium) -> оценка 2.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Control Resonant win Best Game Direction at the 2026 Game Awards?
+живых рынков: 2100 | дешёвых исходов: 77
+подтверждения собраны по 9 исходам
+  ИИ: 6.0% (low) при цене 6.7¢ — Will Adam Hamilton be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс в 6.2%, на Kalshi — 9.5%; крупные игроки ставят против (нет покупок на ДА, $13k на НЕТ); Адам Хэмилтон — только что изб
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 77 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 15
+  средний  ДА   3.8¢ рынок  3.4% | ИИ 3.4% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Trump meet with Flávio Bolsonaro in 2026?
+  средний  ДА   6.7¢ рынок  6.2% | ИИ 6.0% (low) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Adam Hamilton be TIME Person of the Year 2026?
   слабый   ДА   3.0¢ рынок  2.7% | ИИ 3.0% (medium) -> оценка 2.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Ilhan Omar arrested by December 31, 2026?
-  слабый   ДА   6.0¢ рынок  5.9% | ИИ 8.0% (low) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  -> новый средний: ДА 3.9¢ | venue | Will Trump meet with Flávio Bolsonaro in 2026?
-  -> снят: Will Joshua Turek be TIME Person of the Year 2026? — подтверждение пропало: оценка бота теперь 5.7%, Kalshi даёт 6%, рынок — 6%
+  слабый   ДА   6.3¢ рынок  6.2% | ИИ 8.0% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  слабый   ДА   9.3¢ рынок  9.1% | ИИ 10.0% (low) -> оценка 9.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Mary Peltola be TIME Person of the Year 2026?
+  слабый   НЕТ  5.5¢ рынок  5.2% | ИИ 95.0% (high) -> оценка 42.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
 
-сигналов: новых и усилившихся 1, снятых 1 — отправлено | под наблюдением: 1 | запросов к Polymarket: 33
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 37
