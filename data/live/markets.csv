@@ -3200,3 +3200,8 @@ id,cid,slug,question,end,neg
 3199,0x01487ddc980d46a3a55fb8389aa299f93e000000000000000000000000000000,bitcoin-above-42k-on-december-11-2026,"Will the price of Bitcoin be above $42,000 on December 11?",2026-12-11T17:00:00Z,0
 3200,0x01a3079d5f04218ac871ceaa22a2aab8d5000000000000000000000000000000,itf-segger1-hashim1-2026-12-10,"M15 San Diego, CA: Ryan Seggerman vs Hugo Hashimoto",2026-12-17T19:00:00Z,0
 3201,0x45a03faa62bba14f1e5b5149787fc314264c88a66263a0f6d8875f06f4718f15,will-the-ecb-announce-no-change-at-the-december-2026-meeting,Will the ECB announce no change at the December 2026 meeting?,2026-12-17T11:59:00Z,1
+3202,0x012bb2d6788f56355960486c5c4be09d3c000000000000000000000000000000,itf-nishim1-beck1-2026-12-09,W15 Hamilton: Kayo Nishimura vs Ava Beck,2026-12-16T23:30:00Z,0
+3203,0x01d1e7bb86f96fd575248361e44965b7a4000000000000000000000000000000,will-ethereum-dip-to-1000-in-december-2026,"Will Ethereum dip to $1,000 in December?",2027-01-01T05:00:00Z,0
+3204,0x30f0732734e61902d81cf2d3e37e531de8883b6a2c4cabd8ba3e4035977de1ed,will-gavin-newsom-be-arrested-before-2027-676,Will Gavin Newsom be arrested before 2027?,2027-01-01T04:59:00Z,0
+3205,0x71640c9bcf4ce0442a6d443864660e7dde23e3952387a1234aaf895726b2c755,will-john-malkovich-win-best-actor-at-the-99th-academy-awards-20260727174302922,Will John Malkovich win Best Actor at the 99th Academy Awards?,2027-07-01T03:59:00Z,1
+3206,0x4f330fc689830668acf7d6e6e24dcd7450dc0387855f63aecbfac64b6d458650,will-the-feds-upper-bound-reach-4pt5-or-higher-before-2027-835-459,Will the Fed’s upper bound reach 4.5% or higher before 2027?,2026-12-31T00:00:00Z,0

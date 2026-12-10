@@ -76,7 +76,7 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-04T09:42:37Z,digest,средний,0x1d64e87444a527dc7363c4c4f9b1ba3d4096944d4e15f98ebb0c6ec065efc63b,NO,0.0485,0.0440,0.0500,0.0449,venue,Will Trump meet with Mohammed bin Salman in 2026?,
 2026-12-04T11:35:55Z,strong,сильный,0xb7e58bb8beb863161f6e85c1ee06f1f912125bbab0f0eddf2c40f6967aecbef6,YES,0.0707,0.0675,0.1300,0.0863,news+venue,Will Trump pardon Jensen Huang before 2027?,
 2026-12-04T22:34:05Z,alert,средний,0x011a5f499130e994cb8af4b20f4e9ad107000000000000000000000000000000,YES,0.0513,0.0480,0.0700,0.0513,venue,"Will a polynomial-time classical factoring algorithm be found by December 31, 2026?",
-2026-12-06T21:42:57Z,alert,средний,0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd,NO,0.1200,0.1150,0.1400,0.1187,whales,"Next Israeli government formed by December 15, 2026?",
+2026-12-06T21:42:57Z,alert,средний,0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd,NO,0.1200,0.1150,0.1400,0.1187,whales,"Next Israeli government formed by December 15, 2026?",lose
 2026-12-06T22:39:45Z,alert,средний,0x91bd58125570f213325ac0545ca70d11ae44762fba1405856a82dd51af2010f9,YES,0.1481,0.1405,0.1410,0.1406,whales,Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?,
 2026-12-07T04:00:22Z,alert,средний,0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7,YES,0.0606,0.0500,0.0500,0.0500,whales,Will Delcy Rodríguez be the leader of Venezuela end of 2026?,
 2026-12-07T07:53:39Z,alert,средний,0x54701be7ec2f8ae91308ef7ca1e28720f74664e3d3dc446ceef76e86a785e579,YES,0.0363,0.0335,0.0340,0.0336,venue,Will Trump pardon Keonne Rodriguez before 2027?,

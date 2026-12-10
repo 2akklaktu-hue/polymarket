@@ -1,12 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 83
-подтверждения собраны по 7 исходам
+живых рынков: 2100 | дешёвых исходов: 84
+подтверждения собраны по 8 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 80 | сильных: 0 | средних: 0 | ждут ИИ: 2 | ждут повтора: 0 | с оценкой ИИ: 9
-  сильный  НЕТ  4.0¢ рынок  4.0% | ИИ 95.0% (high) -> оценка 42.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+оценено: 82 | сильных: 0 | средних: 0 | ждут ИИ: 2 | ждут повтора: 0 | с оценкой ИИ: 8
+  сильный  НЕТ  3.9¢ рынок  3.8% | ИИ 95.0% (high) -> оценка 42.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   средний  ДА   8.1¢ рынок  7.5% | ИИ не оценивал | venue (ждёт оценки ИИ) | Government shutdown by December 12?
-  слабый   ДА   3.0¢ рынок  2.8% | ИИ 3.0% (medium) -> оценка 2.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Ilhan Omar arrested by December 31, 2026?
-  слабый   ДА   4.4¢ рынок  4.3% | ИИ 8.0% (low) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА   3.9¢ рынок  3.8% | ИИ 7.5% (low) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА   4.8¢ рынок  4.5% | ИИ 8.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | AI lab announces Collatz conjecture solution in 2026?
+  слабый   ДА   3.8¢ рынок  3.8% | ИИ 7.5% (low) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  слабый   ДА   5.1¢ рынок  4.9% | ИИ 8.0% (low) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  слабый   ДА   4.7¢ рынок  4.5% | ИИ 8.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | AI lab announces Collatz conjecture solution in 2026?
+  слабый   ДА  13.5¢ рынок 12.6% | ИИ 3.4% (low) -> оценка 11.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump meet with Flávio Bolsonaro in 2026?
+закрылось прошлых сигналов: 1
 
 сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
