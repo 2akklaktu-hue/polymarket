@@ -1,12 +1,19 @@
-живых рынков: 2100 | дешёвых исходов: 86
-подтверждения собраны по 7 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
-оценено: 85 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
-  средний  ДА  12.8¢ рынок 11.8% | ИИ 12.0% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales | Will Keisha Lance Bottoms be TIME Person of the Year 2026?
-  слабый   ДА   3.4¢ рынок  3.0% | ИИ 2.5% (medium) -> оценка 2.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Control Resonant win Best Game Direction at the 2026 Game Awards?
-  слабый   НЕТ  5.5¢ рынок  5.4% | ИИ 95.0% (high) -> оценка 43.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
-  слабый   ДА   6.4¢ рынок  6.2% | ИИ 8.0% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   НЕТ  3.6¢ рынок  3.4% | ИИ 3.3% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Nothing Ever Happens: 2026
-  слабый   ДА   8.0¢ рынок  7.5% | ИИ 9.0% (low) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (прислан) | Will Roy Cooper be TIME Person of the Year 2026?
+живых рынков: 2100 | дешёвых исходов: 83
+подтверждения собраны по 10 исходам
+  ИИ: 3.0% (medium) при цене 13.0¢ — Will Scott Colom be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Объявление TIME Person of the Year 2026 ожидается сегодня 10 декабря. Новости 9 декабря сообщают, что на Kalshi Зохран Мамдани скакнул до 90
+  ИИ: 5.3% (low) при цене 6.1¢ — Will Jon Ossoff be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Polymarket prices Ossoff at 5.3% and heavily favors Zohran Mamdani at 85.5% for the same event; Kalshi shows 11.5% for Ossoff. No news direc
+  ИИ: 13.0% (low) при цене 13.6¢ — Will Abdul El-Sayed be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket даёт 12.8%, Kalshi — 18.5%; новости упоминают Эль-Саида как одного из претендентов, но фаворит — Мамдани (85.5% на Polymark
+ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
+оценено: 82 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 3 | с оценкой ИИ: 14
+  средний  ДА   3.8¢ рынок  3.2% | ИИ 8.0% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Joshua Turek be TIME Person of the Year 2026?
+  средний  ДА   6.1¢ рынок  5.3% | ИИ 5.3% (low) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Jon Ossoff be TIME Person of the Year 2026?
+  средний  ДА  13.6¢ рынок 12.8% | ИИ 13.0% (low) -> оценка 12.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Abdul El-Sayed be TIME Person of the Year 2026?
+  слабый   ДА   3.4¢ рынок  3.1% | ИИ 2.5% (medium) -> оценка 3.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Control Resonant win Best Game Direction at the 2026 Game Awards?
+  слабый   ДА   3.0¢ рынок  2.6% | ИИ 3.0% (medium) -> оценка 2.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Ilhan Omar arrested by December 31, 2026?
+  слабый   ДА  13.0¢ рынок 12.5% | ИИ 3.0% (medium) -> оценка 9.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Scott Colom be TIME Person of the Year 2026?
+  -> снят: Will Roy Cooper be TIME Person of the Year 2026? — рынок перестал проходить отбор: мал оборот или широк спред
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 0 | запросов к Polymarket: 42
