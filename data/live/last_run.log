@@ -1,16 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 90
-подтверждения собраны по 12 исходам
-  ИИ: 9.0% (low) при цене 9.2¢ — Will Roy Cooper be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рыночная цена 8.9% согласуется с Kalshi (12%); свежих новостей о выборе TIME Person of the Year 2026 нет, а высокие шансы других кандидатов 
-  ИИ: 8.0% (low) при цене 8.7¢ — Will Joshua Turek be TIME Person of the Year 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Polymarket даёт 7.7%, Kalshi — 14%; крупные покупатели ставят на НЕТ, свежих новостей о Тереке нет.
+живых рынков: 2100 | дешёвых исходов: 89
+подтверждения собраны по 8 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 90 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 3 | с оценкой ИИ: 14
-  средний  ДА   8.7¢ рынок  7.7% | ИИ 8.0% (low) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Joshua Turek be TIME Person of the Year 2026?
-  средний  ДА   9.2¢ рынок  8.9% | ИИ 9.0% (low) -> оценка 9.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Roy Cooper be TIME Person of the Year 2026?
-  средний  ДА  13.2¢ рынок 12.9% | ИИ 12.0% (low) -> оценка 12.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (ждёт повтора) | Will Keisha Lance Bottoms be TIME Person of the Year 2026?
-  слабый   ДА   4.0¢ рынок  3.6% | ИИ 2.5% (medium) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Control Resonant win Best Game Direction at the 2026 Game Awards?
+оценено: 89 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+  средний  ДА   8.3¢ рынок  7.6% | ИИ 9.0% (low) -> оценка 7.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Roy Cooper be TIME Person of the Year 2026?
+  средний  ДА  13.1¢ рынок 12.8% | ИИ 12.0% (low) -> оценка 12.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales | Will Keisha Lance Bottoms be TIME Person of the Year 2026?
+  слабый   ДА   3.7¢ рынок  3.4% | ИИ 2.5% (medium) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Control Resonant win Best Game Direction at the 2026 Game Awards?
+  слабый   ДА   6.2¢ рынок  6.1% | ИИ 8.0% (low) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
   слабый   НЕТ  6.3¢ рынок  6.2% | ИИ 95.0% (high) -> оценка 43.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
-  слабый   ДА   6.3¢ рынок  6.2% | ИИ 8.0% (low) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  слабый   НЕТ  3.6¢ рынок  3.4% | ИИ 3.3% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Nothing Ever Happens: 2026
+  -> новый средний: ДА 8.3¢ | venue | Will Roy Cooper be TIME Person of the Year 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 41
+сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 40
