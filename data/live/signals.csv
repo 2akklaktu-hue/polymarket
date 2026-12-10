@@ -54,25 +54,25 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-11-28T00:31:02Z,alert,средний,0x4f45b9afc02517d9e859cb11e4cdd1e27e19a083778f970fd1d8ca48e6d08ffb,NO,0.0505,0.0450,0.0450,0.0450,venue,"Will ""Steps"" be the top global Netflix movie this week?",lose
 2026-11-28T18:42:51Z,alert,средний,0x29c56e4a6b8cc8d889f3c0f928312f18ed79300b863c88dab941e7bd68946d19,YES,0.1300,0.1250,0.2800,0.1715,news,Will Sheikh Hasina return to Bangladesh by December 17?,
 2026-11-28T19:48:34Z,alert,средний,0x47079ff0b0a0701beb088614467a0f1bcd272ac024bb6f649d6e0c28f92bae09,YES,0.1211,0.1150,0.1400,0.1187,venue,"Putin visits US by December 31, 2026?",
-2026-11-29T01:26:38Z,alert,средний,0x2ec3186c25af8ca0e431db6fee3513489f6eddd7242c42eee59931b483d766ce,YES,0.0535,0.0525,0.0520,0.0524,venue,Will Dario Amodei be TIME Person of the Year 2026?,
+2026-11-29T01:26:38Z,alert,средний,0x2ec3186c25af8ca0e431db6fee3513489f6eddd7242c42eee59931b483d766ce,YES,0.0535,0.0525,0.0520,0.0524,venue,Will Dario Amodei be TIME Person of the Year 2026?,win
 2026-11-29T07:59:26Z,alert,средний,0xabaf40d6e9bcca34ca7875acd6ad4c6579bb6bdeab7d709e85ce09c9af7b4655,NO,0.0343,0.0335,0.0450,0.0352,venue,"Will ""Guarding Stars"" be the #2 global Netflix movie this week?",lose
 2026-11-29T09:36:12Z,digest,средний,0xe0949290a68e692c5e617610dd19ff42c31b8878bf1bca244727aa91c527cbc6,YES,0.1357,0.1250,0.1400,0.1273,venue,Will AI solve the Birch and Swinnerton-Dyer Conjecture in 2026?,
 2026-11-29T09:36:12Z,digest,средний,0x714e151eb0978a38ea32673a3cbfaedcf2c34057b9ac819e25bc65a317a69b83,YES,0.0700,0.0600,0.0500,0.0585,venue,Will Trump meet with Flávio Bolsonaro in 2026?,
 2026-11-29T09:36:12Z,digest,средний,0x29c56e4a6b8cc8d889f3c0f928312f18ed79300b863c88dab941e7bd68946d19,YES,0.0980,0.0885,0.2800,0.1459,news,Will Sheikh Hasina return to Bangladesh by December 17?,
-2026-11-30T20:16:04Z,alert,средний,0x78dec188011aa0e913ad017a4e377f2f832ca63e14d2adefa5011c3dd3f78cb2,YES,0.0343,0.0300,0.0300,0.0300,venue,Will Mojtaba Khamenei be TIME Person of the Year 2026?,
-2026-12-01T01:59:41Z,alert,средний,0x528c9e678b30a590d2d408e250a69a31503c57dc0a14756146109485be61bcb1,YES,0.1211,0.1150,0.1150,0.1150,venue,Will Joshua Turek be TIME Person of the Year 2026?,
-2026-12-01T07:38:34Z,alert,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,
+2026-11-30T20:16:04Z,alert,средний,0x78dec188011aa0e913ad017a4e377f2f832ca63e14d2adefa5011c3dd3f78cb2,YES,0.0343,0.0300,0.0300,0.0300,venue,Will Mojtaba Khamenei be TIME Person of the Year 2026?,lose
+2026-12-01T01:59:41Z,alert,средний,0x528c9e678b30a590d2d408e250a69a31503c57dc0a14756146109485be61bcb1,YES,0.1211,0.1150,0.1150,0.1150,venue,Will Joshua Turek be TIME Person of the Year 2026?,lose
+2026-12-01T07:38:34Z,alert,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,lose
 2026-12-01T09:33:09Z,alert,средний,0x182c4ed2f471ae9281f292aa88abac70c0b94c38442261d4a6edf8271e913290,YES,0.0390,0.0345,0.0350,0.0346,venue,US imports Russian diesel by December 31?,
 2026-12-01T09:33:09Z,digest,средний,0x182c4ed2f471ae9281f292aa88abac70c0b94c38442261d4a6edf8271e913290,YES,0.0390,0.0345,0.0350,0.0346,venue,US imports Russian diesel by December 31?,
-2026-12-01T09:33:09Z,digest,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,
+2026-12-01T09:33:09Z,digest,средний,0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4,YES,0.1412,0.1350,0.1350,0.1350,venue,Will Gina Hinojosa be TIME Person of the Year 2026?,lose
 2026-12-01T13:36:25Z,alert,средний,0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168,YES,0.1118,0.1065,0.1070,0.1066,whales,AI bubble burst in 2026?,
-2026-12-02T04:46:58Z,alert,средний,0x44bec47228dbab8e0a04621bb46311ca732cabb461979bad372c7ad6e87ac667,YES,0.0474,0.0450,0.0450,0.0450,venue,Will Jensen Huang be TIME Person of the Year 2026?,
+2026-12-02T04:46:58Z,alert,средний,0x44bec47228dbab8e0a04621bb46311ca732cabb461979bad372c7ad6e87ac667,YES,0.0474,0.0450,0.0450,0.0450,venue,Will Jensen Huang be TIME Person of the Year 2026?,lose
 2026-12-02T09:48:34Z,digest,средний,0xa5773c68b749cfb85b05d58d32816096d72b6b3da65f10a9e9f8c1c29dc5f852,YES,0.0394,0.0330,0.0400,0.0341,venue,Will Donald Trump rank in Google’s Top 5 Most Searched People of 2026?,lose
 2026-12-02T09:48:34Z,digest,средний,0x48a3e95c0bc1b9305e56445a7affcb857fd61e0ae0d78a4778310a1108ceb08a,YES,0.0474,0.0450,0.0500,0.0457,venue,Will Marco Rubio leave the Trump administration before 2027?,
 2026-12-02T09:48:34Z,digest,средний,0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168,YES,0.1191,0.1100,0.1070,0.1095,whales,AI bubble burst in 2026?,
-2026-12-02T12:39:28Z,alert,средний,0x22215d1b4337eb3bf7dc9778e934e8b81622ee452eec229ecaa00c8f7d2b209c,YES,0.0343,0.0330,0.0330,0.0330,venue,Will Victor Glover be TIME Person of the Year 2026?,
+2026-12-02T12:39:28Z,alert,средний,0x22215d1b4337eb3bf7dc9778e934e8b81622ee452eec229ecaa00c8f7d2b209c,YES,0.0343,0.0330,0.0330,0.0330,venue,Will Victor Glover be TIME Person of the Year 2026?,lose
 2026-12-02T23:55:09Z,alert,средний,0x6eb86679303704bfc4dc014b21914063124bdd26702a77f5bc1d6d1aa6178483,YES,0.1110,0.1050,0.1100,0.1058,venue,Will Howard Lutnick leave the Trump administration before 2027?,
-2026-12-03T09:20:21Z,digest,средний,0x528c9e678b30a590d2d408e250a69a31503c57dc0a14756146109485be61bcb1,YES,0.1110,0.1050,0.1150,0.1065,venue,Will Joshua Turek be TIME Person of the Year 2026?,
+2026-12-03T09:20:21Z,digest,средний,0x528c9e678b30a590d2d408e250a69a31503c57dc0a14756146109485be61bcb1,YES,0.1110,0.1050,0.1150,0.1065,venue,Will Joshua Turek be TIME Person of the Year 2026?,lose
 2026-12-04T09:42:37Z,digest,средний,0x1d64e87444a527dc7363c4c4f9b1ba3d4096944d4e15f98ebb0c6ec065efc63b,NO,0.0485,0.0440,0.0500,0.0449,venue,Will Trump meet with Mohammed bin Salman in 2026?,
 2026-12-04T11:35:55Z,strong,сильный,0xb7e58bb8beb863161f6e85c1ee06f1f912125bbab0f0eddf2c40f6967aecbef6,YES,0.0707,0.0675,0.1300,0.0863,news+venue,Will Trump pardon Jensen Huang before 2027?,
 2026-12-04T22:34:05Z,alert,средний,0x011a5f499130e994cb8af4b20f4e9ad107000000000000000000000000000000,YES,0.0513,0.0480,0.0700,0.0513,venue,"Will a polynomial-time classical factoring algorithm be found by December 31, 2026?",
@@ -83,13 +83,13 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-07T09:46:57Z,digest,средний,0x54701be7ec2f8ae91308ef7ca1e28720f74664e3d3dc446ceef76e86a785e579,YES,0.0363,0.0335,0.0340,0.0336,venue,Will Trump pardon Keonne Rodriguez before 2027?,
 2026-12-07T09:46:57Z,digest,средний,0x91bd58125570f213325ac0545ca70d11ae44762fba1405856a82dd51af2010f9,YES,0.1408,0.1345,0.1410,0.1355,whales,Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?,
 2026-12-07T09:46:57Z,digest,средний,0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7,YES,0.0606,0.0550,0.0500,0.0542,whales,Will Delcy Rodríguez be the leader of Venezuela end of 2026?,
-2026-12-07T13:34:22Z,alert,средний,0x9a4ed5081c440aa7e04172506e68e2755c27d32f8b2abd81f48739db34e40b92,YES,0.0606,0.0550,0.0650,0.0565,venue,Will Roy Cooper be TIME Person of the Year 2026?,
+2026-12-07T13:34:22Z,alert,средний,0x9a4ed5081c440aa7e04172506e68e2755c27d32f8b2abd81f48739db34e40b92,YES,0.0606,0.0550,0.0650,0.0565,venue,Will Roy Cooper be TIME Person of the Year 2026?,lose
 2026-12-07T15:30:58Z,alert,средний,0x8ccb9977b0134a3805e9a8b0520753dabea61215b5d8494ee78a1331eed1bc15,YES,0.0434,0.0425,0.0470,0.0432,venue,"Will Jensen Huang be arrested by December 31, 2026?",
-2026-12-07T17:27:15Z,alert,средний,0xba0808fbb35d07e14ecf98e22ca74bc4b5613947f614029432337298af267e4d,YES,0.0565,0.0550,0.0600,0.0558,venue,Will Donald Trump be TIME Person of the Year 2026?,
-2026-12-07T23:40:16Z,alert,средний,0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca,YES,0.1211,0.1150,0.1450,0.1195,whales,Will Jon Ossoff be TIME Person of the Year 2026?,
-2026-12-08T09:30:53Z,digest,средний,0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca,YES,0.1211,0.1150,0.1450,0.1195,whales,Will Jon Ossoff be TIME Person of the Year 2026?,
+2026-12-07T17:27:15Z,alert,средний,0xba0808fbb35d07e14ecf98e22ca74bc4b5613947f614029432337298af267e4d,YES,0.0565,0.0550,0.0600,0.0558,venue,Will Donald Trump be TIME Person of the Year 2026?,lose
+2026-12-07T23:40:16Z,alert,средний,0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca,YES,0.1211,0.1150,0.1450,0.1195,whales,Will Jon Ossoff be TIME Person of the Year 2026?,lose
+2026-12-08T09:30:53Z,digest,средний,0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca,YES,0.1211,0.1150,0.1450,0.1195,whales,Will Jon Ossoff be TIME Person of the Year 2026?,lose
 2026-12-08T17:08:54Z,strong,сильный,0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f,NO,0.0807,0.0780,0.9500,0.4442,news+whales,Will Nicolás Maduro be the leader of Venezuela end of 2026?,
-2026-12-09T01:00:11Z,alert,средний,0x9c3e94694012dc800a102ac1dbb7ad83ce5b99b6bf6d5f7af81b86e4643162f3,YES,0.1110,0.1050,0.1050,0.1050,whales,Will TIME’s 2026 Person of the Year fall under Other World Leaders?,
+2026-12-09T01:00:11Z,alert,средний,0x9c3e94694012dc800a102ac1dbb7ad83ce5b99b6bf6d5f7af81b86e4643162f3,YES,0.1110,0.1050,0.1050,0.1050,whales,Will TIME’s 2026 Person of the Year fall under Other World Leaders?,lose
 2026-12-09T09:26:19Z,digest,сильный,0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f,NO,0.0747,0.0730,0.9500,0.4413,news+whales,Will Nicolás Maduro be the leader of Venezuela end of 2026?,
-2026-12-09T09:26:19Z,digest,средний,0x9c3e94694012dc800a102ac1dbb7ad83ce5b99b6bf6d5f7af81b86e4643162f3,YES,0.1211,0.1150,0.1050,0.1135,whales,Will TIME’s 2026 Person of the Year fall under Other World Leaders?,
+2026-12-09T09:26:19Z,digest,средний,0x9c3e94694012dc800a102ac1dbb7ad83ce5b99b6bf6d5f7af81b86e4643162f3,YES,0.1211,0.1150,0.1050,0.1135,whales,Will TIME’s 2026 Person of the Year fall under Other World Leaders?,lose
 2026-12-09T22:35:30Z,alert,средний,0x52e5f9f3e98e29393118cd57ad39c9688d61b97d84c6c37935252c0622148cb7,YES,0.0323,0.0310,0.0320,0.0312,venue,Will The Blood of Dawnwalker win Best Narrative at the 2026 Game Awards?,

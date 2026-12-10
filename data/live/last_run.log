@@ -1,12 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 78
-подтверждения собраны по 11 исходам
+живых рынков: 2100 | дешёвых исходов: 75
+подтверждения собраны по 8 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 78 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 9
-  средний  ДА   3.7¢ рынок  3.4% | ИИ 3.4% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Trump meet with Flávio Bolsonaro in 2026?
-  слабый   ДА   3.0¢ рынок  2.7% | ИИ 3.0% (medium) -> оценка 2.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Ilhan Omar arrested by December 31, 2026?
-  слабый   ДА   6.2¢ рынок  6.2% | ИИ 8.0% (low) -> оценка 6.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   НЕТ  5.2¢ рынок  5.0% | ИИ 95.0% (high) -> оценка 42.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ: расхождение подозрительно велико) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+оценено: 75 | сильных: 0 | средних: 1 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 9
+  сильный  НЕТ  4.5¢ рынок  4.4% | ИИ 95.0% (high) -> оценка 42.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  средний  ДА   3.6¢ рынок  3.3% | ИИ 3.4% (low) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Trump meet with Flávio Bolsonaro in 2026?
+  слабый   ДА   6.0¢ рынок  5.9% | ИИ 8.0% (low) -> оценка 6.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  слабый   ДА   4.3¢ рынок  4.2% | ИИ 7.5% (low) -> оценка 4.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  слабый   ДА   7.1¢ рынок  6.5% | ИИ 8.5% (low) -> оценка 6.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Pete Hegseth leave the Trump administration before 2027?
   слабый   ДА   6.0¢ рынок  5.5% | ИИ 2.0% (medium) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | US-Iran Nuclear Deal by January 31, 2027?
-  слабый   ДА   3.2¢ рынок  2.9% | ИИ 4.0% (medium) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Marco Rubio leave the Trump administration before 2027?
+закрылось прошлых сигналов: 14
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 39
