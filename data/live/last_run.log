@@ -1,12 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 74
+живых рынков: 2100 | дешёвых исходов: 80
 подтверждения собраны по 8 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 74 | сильных: 0 | средних: 0 | ждут ИИ: 2 | ждут повтора: 0 | с оценкой ИИ: 7
+оценено: 80 | сильных: 0 | средних: 0 | ждут ИИ: 3 | ждут повтора: 0 | с оценкой ИИ: 10
   сильный  НЕТ  4.0¢ рынок  4.0% | ИИ 95.0% (high) -> оценка 42.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+venue (ждёт оценки ИИ) | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   средний  ДА   3.7¢ рынок  3.6% | ИИ 7.5% (low) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  средний  ДА   9.1¢ рынок  8.5% | ИИ не оценивал | venue (ждёт оценки ИИ) | Government shutdown by December 12?
   слабый   ДА   3.0¢ рынок  2.7% | ИИ 3.0% (medium) -> оценка 2.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Ilhan Omar arrested by December 31, 2026?
-  слабый   ДА   4.8¢ рынок  4.7% | ИИ 8.0% (low) -> оценка 5.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА   7.1¢ рынок  6.5% | ИИ 8.5% (low) -> оценка 6.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Pete Hegseth leave the Trump administration before 2027?
-  слабый   ДА   3.1¢ рынок  2.8% | ИИ 4.0% (medium) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Marco Rubio leave the Trump administration before 2027?
+  слабый   ДА   4.1¢ рынок  3.8% | ИИ 2.5% (medium) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Control Resonant win Best Game Direction at the 2026 Game Awards?
+  слабый   ДА   4.6¢ рынок  4.5% | ИИ 8.0% (low) -> оценка 5.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  -> снят: Will Trump meet with Flávio Bolsonaro in 2026? — цена выросла выше 15¢ — дешёвым этот исход бот больше не считает
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 34
+сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 0 | запросов к Polymarket: 36
