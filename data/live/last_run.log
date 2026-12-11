@@ -1,14 +1,16 @@
-живых рынков: 2100 | дешёвых исходов: 83
-подтверждения собраны по 9 исходам
-  ИИ: 3.6% (low) при цене 4.3¢ — Russia x Ukraine ceasefire agreement by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок уже среагировал на новости о праздничном перемирии, цена НЕТ упала до 3.6%. Manifold даёт 10% на НЕТ. Нет данных, которые цена не учла
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 83 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 10
-  средний  ДА   4.8¢ рынок  4.6% | ИИ 9.6% (low) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Trump meet with Flávio Bolsonaro in 2026?
-  средний  НЕТ  4.3¢ рынок  3.6% | ИИ 3.6% (low) -> оценка 3.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Russia x Ukraine ceasefire agreement by December 31, 2026?
+присланных вне общего списка: 1, из них открыты: 0, не проверены: 0
+живых рынков: 2100 | дешёвых исходов: 93
+подтверждения собраны по 11 исходам
+  ИИ: 7.0% (low) при цене 8.1¢ — Miguel Díaz-Canel out as leader of Cuba by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рыночная цена 7.4% согласуется с Kalshi (7%) и Manifold (~9-10%); крупные игроки покупают NO ($3.4к), новости о предложении экзиля не подтве
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 93 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 11
+  средний  ДА   4.9¢ рынок  4.7% | ИИ 9.6% (low) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Trump meet with Flávio Bolsonaro in 2026?
   слабый   НЕТ  3.6¢ рынок  3.6% | ИИ 3.8% (low) -> оценка 3.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
-  слабый   НЕТ  5.4¢ рынок  5.2% | ИИ 6.0% (low) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran Effective Ceasefire by December 31?
-  слабый   ДА  12.2¢ рынок 11.6% | ИИ 9.0% (medium) -> оценка 10.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Government shutdown by December 12?
-  слабый   ДА  10.1¢ рынок  9.5% | ИИ 14.0% (low) -> оценка 10.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 460m a
+  слабый   ДА  11.1¢ рынок 10.5% | ИИ 14.0% (low) -> оценка 11.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 460m a
+  слабый   ДА  10.1¢ рынок  9.5% | ИИ 11.5% (low) -> оценка 9.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Alice Huang be federally charged by December 31, 2026?
+  слабый   ДА   3.1¢ рынок  2.9% | ИИ 3.0% (low) -> оценка 2.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Strait of Hormuz traffic returns to normal by January 31, 2027?
+  слабый   ДА   8.1¢ рынок  7.4% | ИИ 7.0% (low) -> оценка 7.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+закрылось прошлых сигналов: 1
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 42
