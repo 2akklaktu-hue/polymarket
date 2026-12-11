@@ -1,16 +1,12 @@
 живых рынков: 2100 | дешёвых исходов: 82
-подтверждения собраны по 9 исходам
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (0: ReadTimeout)
-  ИИ: 5.0% (low) при цене 6.3¢ — Will Trump meet with Mohammed bin Salman in 2026? [nvidia/nemotron-3.5-super-vl:free]
-      Рынок оценивает шанс в 5,2%, крупные покупки идут на сторону Нет, прямых новостей о встрече нет, а похожий рынок Kalshi даёт всего 12%. Оста
+подтверждения собраны по 7 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
-оценено: 82 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 8
-  средний  ДА   6.3¢ рынок  5.2% | ИИ 5.0% (low) -> оценка 5.2% [nvidia/nemotron-3.5-super-vl:free] | venue (ждёт повтора) | Will Trump meet with Mohammed bin Salman in 2026?
+оценено: 82 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 6
   слабый   НЕТ  3.9¢ рынок  3.8% | ИИ 3.8% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
-  слабый   ДА  11.1¢ рынок 10.5% | ИИ 11.5% (low) -> оценка 10.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Alice Huang be federally charged by December 31, 2026?
+  слабый   ДА  10.6¢ рынок 10.1% | ИИ 3.4% (low) -> оценка 9.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump meet with Flávio Bolsonaro in 2026?
   слабый   ДА   4.7¢ рынок  4.5% | ИИ 8.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | AI lab announces Collatz conjecture solution in 2026?
-  слабый   ДА   7.1¢ рынок  6.5% | ИИ 8.5% (low) -> оценка 6.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Pete Hegseth leave the Trump administration before 2027?
-  слабый   ДА   6.8¢ рынок  6.1% | ИИ 4.5% (medium) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Jensen Huang be TIME's CEO of the Year for 2026?
-закрылось прошлых сигналов: 1
+  слабый   ДА   9.1¢ рынок  8.5% | ИИ 9.0% (medium) -> оценка 8.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Government shutdown by December 12?
+  слабый   ДА   4.9¢ рынок  4.2% | ИИ 3.0% (medium) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Ilhan Omar arrested by December 31, 2026?
+  слабый   ДА   5.6¢ рынок  4.7% | ИИ 4.0% (low) -> оценка 4.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Viktor Orbán arrested by...?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
