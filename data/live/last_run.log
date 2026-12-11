@@ -1,14 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 87
+живых рынков: 2100 | дешёвых исходов: 81
 подтверждения собраны по 9 исходам
-  ИИ: 9.5% (low) при цене 10.0¢ — Russia x Ukraine ceasefire agreement by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Цена NO 9.5% соответствует оценке Polymarket и Manifold (~90% YES), новости о праздничном перемирии уже отражены в цене.
 ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 87 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 2 | с оценкой ИИ: 10
-  средний  ДА   5.7¢ рынок  5.0% | ИИ 9.6% (low) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Trump meet with Flávio Bolsonaro in 2026?
-  средний  НЕТ 10.0¢ рынок  9.5% | ИИ 9.5% (low) -> оценка 9.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (ждёт повтора) | Russia x Ukraine ceasefire agreement by December 31, 2026?
+оценено: 81 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 8
   слабый   НЕТ  5.7¢ рынок  5.6% | ИИ 6.0% (low) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran Effective Ceasefire by December 31?
-  слабый   ДА   8.8¢ рынок  8.5% | ИИ 9.0% (medium) -> оценка 8.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Government shutdown by December 12?
-  слабый   НЕТ  3.5¢ рынок  3.4% | ИИ 3.8% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  слабый   НЕТ  3.4¢ рынок  3.3% | ИИ 3.8% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   слабый   ДА  13.1¢ рынок 12.5% | ИИ 14.0% (low) -> оценка 12.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 460m a
+  слабый   ДА  13.3¢ рынок 12.7% | ИИ 9.0% (medium) -> оценка 11.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Government shutdown by December 12?
+  слабый   ДА  10.1¢ рынок  9.5% | ИИ 11.5% (low) -> оценка 9.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Alice Huang be federally charged by December 31, 2026?
+  слабый   ДА   3.1¢ рынок  2.9% | ИИ 3.0% (low) -> оценка 2.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Strait of Hormuz traffic returns to normal by January 31, 2027?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
