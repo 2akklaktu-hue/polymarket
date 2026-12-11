@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 86
-подтверждения собраны по 12 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 86 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 8
-  средний  ДА   5.8¢ рынок  5.1% | ИИ 5.0% (low) -> оценка 5.1% [nvidia/nemotron-3.5-super-vl:free] | venue (ждёт повтора) | Will Trump meet with Mohammed bin Salman in 2026?
-  слабый   ДА  10.0¢ рынок  9.8% | ИИ 3.4% (low) -> оценка 8.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump meet with Flávio Bolsonaro in 2026?
-  слабый   НЕТ  3.8¢ рынок  3.7% | ИИ 3.8% (low) -> оценка 3.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+живых рынков: 2100 | дешёвых исходов: 77
+подтверждения собраны по 8 исходам
+  ИИ: 3.0% (low) при цене 3.1¢ — Strait of Hormuz traffic returns to normal by January 31, 20 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket (2.9%) и аналог на Manifold (4.5%) с тем же дедлайном 31 января 2027 года дают близкие низкие оценки. Свежие новости единог
+ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
+оценено: 77 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 7
+  слабый   НЕТ  3.8¢ рынок  3.8% | ИИ 3.8% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  слабый   ДА  10.0¢ рынок  9.6% | ИИ 3.4% (low) -> оценка 8.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump meet with Flávio Bolsonaro in 2026?
   слабый   ДА   4.7¢ рынок  4.5% | ИИ 8.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | AI lab announces Collatz conjecture solution in 2026?
   слабый   ДА  10.1¢ рынок  9.5% | ИИ 9.0% (medium) -> оценка 9.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Government shutdown by December 12?
   слабый   ДА   8.1¢ рынок  7.5% | ИИ 8.5% (low) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Pete Hegseth leave the Trump administration before 2027?
+  слабый   ДА   3.1¢ рынок  2.9% | ИИ 3.0% (low) -> оценка 2.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Strait of Hormuz traffic returns to normal by January 31, 2027?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 37
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 38
