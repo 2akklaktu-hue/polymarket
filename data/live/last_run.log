@@ -1,12 +1,14 @@
 живых рынков: 2100 | дешёвых исходов: 78
-подтверждения собраны по 13 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 78 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 5
-  слабый   НЕТ  4.0¢ рынок  4.0% | ИИ 3.8% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+подтверждения собраны по 6 исходам
+  ИИ: 9.0% (medium) при цене 9.1¢ — Government shutdown by December 12? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      House passed stopgap funding bill extending to March; Senate must pass it by Dec 12 midnight. Polymarket price fell from ~18.5% to 8.5% over
+ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
+оценено: 78 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 8
+  слабый   ДА   9.1¢ рынок  8.5% | ИИ 9.0% (medium) -> оценка 8.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Government shutdown by December 12?
+  слабый   ДА  10.7¢ рынок 10.5% | ИИ 3.4% (low) -> оценка 9.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump meet with Flávio Bolsonaro in 2026?
+  слабый   НЕТ  3.9¢ рынок  3.8% | ИИ 3.8% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   слабый   ДА   5.3¢ рынок  5.1% | ИИ 8.0% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
   слабый   ДА   4.7¢ рынок  4.5% | ИИ 8.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | AI lab announces Collatz conjecture solution in 2026?
-  слабый   ДА   8.1¢ рынок  7.5% | ИИ 8.5% (low) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Pete Hegseth leave the Trump administration before 2027?
-  слабый   ДА   5.6¢ рынок  4.7% | ИИ 4.0% (low) -> оценка 4.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Viktor Orbán arrested by...?
-  слабый   ДА   4.4¢ рынок  4.3% | ИИ не оценивал | без подтверждений | Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for C
+  слабый   ДА  12.1¢ рынок 11.0% | ИИ 11.5% (low) -> оценка 11.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Alice Huang be federally charged by December 31, 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 40
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 32
