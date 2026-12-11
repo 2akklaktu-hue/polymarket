@@ -3232,3 +3232,12 @@ id,cid,slug,question,end,neg
 3231,0x31377dfc28f477c6f1ce5f6badec3edd66fc27c8fa67af6c5f8a37e94fb113e9,anthropic-acquired-before-2027,Anthropic acquired before 2027?,2027-01-01T04:59:00Z,0
 3232,0xcadbdb7e594cb571b4cb303c509b89484517b1d1230b32fef42183053ab337f4,felix-protocol-fdv-above-100m-one-day-after-launch-274-973,Felix Protocol FDV above $100M one day after launch?,2027-01-01T05:00:00Z,0
 3233,0x7dec9c618309c76d9772c3205ecf688828189c00d0485222be618e0a0011f00a,will-russia-capture-prymorske-by-december-31-2026,"Will Russia capture Prymorske by December 31, 2026?",2027-01-01T04:59:00Z,0
+3234,0x01769d8897b1901d35c7e68928429e864e000000000000000000000000000000,atp-dellave-milic-2026-12-10,Nonthaburi 3: Matthew Dellavedova vs Ognjen Milic,2026-12-18T03:00:00Z,0
+3235,0x01e69b5daef26e4e999603eb3fb3449323000000000000000000000000000000,will-ethereum-dip-to-1100-december-7-13-2026,"Will Ethereum dip to $1,100 December 7-13?",2026-12-14T05:00:00Z,0
+3236,0x01b50906ecb51cf2cf93a58ba3d3d75f28000000000000000000000000000000,atp-hoole-cui-2026-12-10,Nonthaburi 3: Casey Hoole vs Jie Cui,2026-12-18T03:00:00Z,0
+3237,0x018ae231aed3f7043d461c9971412bc5d4000000000000000000000000000000,nba-sas-bos-2026-12-11,Spurs vs. Celtics,2026-12-12T01:00:00Z,0
+3238,0x38ac73f816df84dd9d3d284f8ba14ff55c7ed0954081b811c2af27332f5347b1,will-i-play-rocky-win-best-picture-at-the-99th-academy-awards,"Will ""I Play Rocky"" win Best Picture at the 99th Academy Awards?",2027-03-14T23:59:00Z,1
+3239,0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d,will-david-sacks-leave-the-trump-administration-before-2027,Will David Sacks leave the Trump administration before 2027?,2027-01-01T04:59:00Z,0
+3240,0xa55e6d0a127dc7f882b95cc8aa3027dc4846ba8a08a06a358f637cc03a6002ac,will-there-be-no-change-in-fed-interest-rates-after-the-april-2027-meeting,Will there be no change in Fed interest rates after the April 2027 meeting?,2027-04-28T23:59:00Z,1
+3241,0x6f3c4a19afe0621f5bfd39a18625ec392dcd695c34a708f02a52c96ed3436773,will-openai-have-a-1-ai-model-by-december-31-2026,"Will OpenAI have a #1 AI model by December 31, 2026?",2027-01-01T04:59:00Z,0
+3242,0x58d51d6783dd935fd17e3d7f8a658edf39d8b59e1adee861158e24095f070a1a,h100-average-rental-price-in-december-2026-above-2pt60,Will the average Ornn H100 rental price in December 2026 be above $2.60?,2027-01-01T04:59:00Z,0

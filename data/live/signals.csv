@@ -92,4 +92,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-09T01:00:11Z,alert,средний,0x9c3e94694012dc800a102ac1dbb7ad83ce5b99b6bf6d5f7af81b86e4643162f3,YES,0.1110,0.1050,0.1050,0.1050,whales,Will TIME’s 2026 Person of the Year fall under Other World Leaders?,lose
 2026-12-09T09:26:19Z,digest,сильный,0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f,NO,0.0747,0.0730,0.9500,0.4413,news+whales,Will Nicolás Maduro be the leader of Venezuela end of 2026?,
 2026-12-09T09:26:19Z,digest,средний,0x9c3e94694012dc800a102ac1dbb7ad83ce5b99b6bf6d5f7af81b86e4643162f3,YES,0.1211,0.1150,0.1050,0.1135,whales,Will TIME’s 2026 Person of the Year fall under Other World Leaders?,lose
-2026-12-09T22:35:30Z,alert,средний,0x52e5f9f3e98e29393118cd57ad39c9688d61b97d84c6c37935252c0622148cb7,YES,0.0323,0.0310,0.0320,0.0312,venue,Will The Blood of Dawnwalker win Best Narrative at the 2026 Game Awards?,
+2026-12-09T22:35:30Z,alert,средний,0x52e5f9f3e98e29393118cd57ad39c9688d61b97d84c6c37935252c0622148cb7,YES,0.0323,0.0310,0.0320,0.0312,venue,Will The Blood of Dawnwalker win Best Narrative at the 2026 Game Awards?,lose
