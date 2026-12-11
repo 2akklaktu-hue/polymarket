@@ -1,16 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 86
-подтверждения собраны по 9 исходам
-  ИИ: 1.0% (medium) при цене 5.5¢ — Will Control Resonant win Best Narrative at the 2026 Game Aw [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Церемония Game Awards прошла 10 декабря, но в новостях нет данных о победителе Best Narrative; цена Control Resonant упала на 5 п.п. за сутк
-  ИИ: 3.8% (low) при цене 3.9¢ — Will Nicolás Maduro be the leader of Venezuela end of 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рыночная цена NO 3.8% согласуется с Kalshi (6.5%) и суммой других исходов на Polymarket (≈4.0%). Новости о задержании Мадуро не подняли цену
+живых рынков: 2100 | дешёвых исходов: 78
+подтверждения собраны по 13 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 86 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 6
-  средний  НЕТ  3.9¢ рынок  3.8% | ИИ 3.8% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Nicolás Maduro be the leader of Venezuela end of 2026?
-  слабый   ДА   5.5¢ рынок  4.6% | ИИ 1.0% (medium) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Control Resonant win Best Narrative at the 2026 Game Awards?
-  слабый   ДА   5.4¢ рынок  5.1% | ИИ 8.0% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+оценено: 78 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 5
+  слабый   НЕТ  4.0¢ рынок  4.0% | ИИ 3.8% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  слабый   ДА   5.3¢ рынок  5.1% | ИИ 8.0% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
   слабый   ДА   4.7¢ рынок  4.5% | ИИ 8.0% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | AI lab announces Collatz conjecture solution in 2026?
   слабый   ДА   8.1¢ рынок  7.5% | ИИ 8.5% (low) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Pete Hegseth leave the Trump administration before 2027?
-  слабый   ДА   5.7¢ рынок  4.7% | ИИ 4.0% (low) -> оценка 4.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Viktor Orbán arrested by...?
+  слабый   ДА   5.6¢ рынок  4.7% | ИИ 4.0% (low) -> оценка 4.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Viktor Orbán arrested by...?
+  слабый   ДА   4.4¢ рынок  4.3% | ИИ не оценивал | без подтверждений | Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for C
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 40
