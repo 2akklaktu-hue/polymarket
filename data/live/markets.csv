@@ -3300,3 +3300,6 @@ id,cid,slug,question,end,neg
 3299,0x01f179f6bda94656bf455ba08878551aab000000000000000000000000000000,bitcoin-above-46k-on-december-12-2026,"Will the price of Bitcoin be above $46,000 on December 12?",2026-12-12T17:00:00Z,0
 3300,0x02d63d997997d948db04c1b10b458e09dd000a00000000000000000000000600,elon-musk-of-tweets-december-10-december-12-2026-165-189,"Will Elon Musk post 165-189 tweets from December 10 to December 12, 2026?",2026-12-12T17:00:00Z,1
 3301,0x01b6199093acc0839eefcf807b3be06837000000000000000000000000000000,bitcoin-above-44k-on-december-13-2026,"Will the price of Bitcoin be above $44,000 on December 13?",2026-12-13T17:00:00Z,0
+3302,0x012c53a10881f0b15c6785fa3a5033c6cc000000000000000000000000000000,atp-dellave-hoole-2026-12-11,Nonthaburi 3: Matthew Dellavedova vs Casey Hoole,2026-12-19T03:00:00Z,0
+3303,0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643,will-bitcoin-dip-to-45000-by-december-31-2026-from-december-9,"Will Bitcoin dip to $45,000 by December 31, 2026?",2027-01-01T05:00:00Z,0
+3304,0xc98928904d91c44bdc4af3d70d0e08f1199aa8aae3e879e197ae38f0e93eab44,will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027,Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?,2027-03-17T23:59:00Z,1
