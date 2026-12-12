@@ -3303,3 +3303,6 @@ id,cid,slug,question,end,neg
 3302,0x012c53a10881f0b15c6785fa3a5033c6cc000000000000000000000000000000,atp-dellave-hoole-2026-12-11,Nonthaburi 3: Matthew Dellavedova vs Casey Hoole,2026-12-19T03:00:00Z,0
 3303,0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643,will-bitcoin-dip-to-45000-by-december-31-2026-from-december-9,"Will Bitcoin dip to $45,000 by December 31, 2026?",2027-01-01T05:00:00Z,0
 3304,0xc98928904d91c44bdc4af3d70d0e08f1199aa8aae3e879e197ae38f0e93eab44,will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027,Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?,2027-03-17T23:59:00Z,1
+3305,0x01709aa026cb20c65bfeb4ee43b4adf432000000000000000000000000000000,ethereum-above-1500-on-december-13-2026,"Will the price of Ethereum be above $1,500 on December 13?",2026-12-13T17:00:00Z,0
+3306,0x02e6179c3c8ac0a4b5a98b1f535c773b00000300000000000000000000000200,epl-ars-bou-2026-12-13-bou,Will AFC Bournemouth win on 2026-12-13?,2026-12-13T14:00:00Z,1
+3307,0x016178abf8c70f8b98108eeec4cbb70a7f000000000000000000000000000000,will-ethereum-reach-1500-december-7-13-2026-from-december-10,"Will Ethereum reach $1,500 December 7-13?",2026-12-14T05:00:00Z,0
