@@ -1,14 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 84
-подтверждения собраны по 9 исходам
-  ИИ: 2.0% (medium) при цене 3.4¢ — Government shutdown by December 12? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Kalshi рынок с идентичным условием (shutdown завтра 12 декабря) даёт 1.5% на ДА. Новости вчерашнего дня сообщали, что Сенат голосовал за вре
+живых рынков: 2100 | дешёвых исходов: 86
+подтверждения собраны по 10 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 84 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 9
-  средний  ДА   4.6¢ рынок  4.5% | ИИ 9.6% (low) -> оценка 5.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Trump meet with Flávio Bolsonaro in 2026?
-  слабый   НЕТ  3.5¢ рынок  3.4% | ИИ 3.8% (low) -> оценка 3.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
-  слабый   ДА   3.4¢ рынок  3.2% | ИИ 2.0% (medium) -> оценка 2.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против; прислан) | Government shutdown by December 12?
-  слабый   ДА  10.3¢ рынок  9.8% | ИИ 7.0% (low) -> оценка 9.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+оценено: 86 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 6
+  средний  ДА   4.6¢ рынок  4.5% | ИИ 9.6% (low) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Trump meet with Flávio Bolsonaro in 2026?
+  слабый   ДА  10.8¢ рынок 10.5% | ИИ 7.0% (low) -> оценка 9.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   НЕТ  3.4¢ рынок  3.3% | ИИ 3.8% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   слабый   ДА   3.0¢ рынок  2.8% | ИИ 3.0% (low) -> оценка 2.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Strait of Hormuz traffic returns to normal by January 31, 2027?
-  слабый   ДА  11.5¢ рынок 10.8% | ИИ 12.0% (low) -> оценка 10.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
+  слабый   ДА  11.6¢ рынок 10.9% | ИИ 12.0% (low) -> оценка 11.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
+  слабый   ДА   8.4¢ рынок  7.5% | ИИ 8.5% (low) -> оценка 7.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Anthropic have the best AI model at the end of December 2026?
+  -> снят: Government shutdown by December 12? — цена упала ниже 3¢
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 0 | запросов к Polymarket: 36
