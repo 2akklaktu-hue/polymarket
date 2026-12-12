@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 68
+живых рынков: 2095 | дешёвых исходов: 65
 подтверждения собраны по 5 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 68 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
-  средний  ДА   5.8¢ рынок  5.5% | ИИ 9.6% (low) -> оценка 6.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Trump meet with Flávio Bolsonaro in 2026?
+  ИИ: 4.5% (medium) при цене 5.8¢ — Will Trump meet with Flávio Bolsonaro in 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Осталось 20 дней до конца окна встречи, нет ни одного надежного сообщения о запланированной или состоявшейся встрече; отношения Бразилии и С
+ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
+оценено: 65 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
+  слабый   ДА   5.8¢ рынок  5.5% | ИИ 4.5% (medium) -> оценка 5.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Trump meet with Flávio Bolsonaro in 2026?
+  слабый   ДА   8.0¢ рынок  8.0% | ИИ 5.5% (medium) -> оценка 7.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
   слабый   ДА   5.1¢ рынок  5.1% | ИИ 5.0% (low) -> оценка 5.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Greek snap election scheduled in 2026?
-  слабый   ДА  11.5¢ рынок 11.2% | ИИ 7.0% (low) -> оценка 10.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   НЕТ  4.4¢ рынок  4.3% | ИИ 6.0% (low) -> оценка 4.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran Effective Ceasefire by December 31?
-  слабый   ДА   9.5¢ рынок  9.2% | ИИ 5.5% (medium) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
-  слабый   НЕТ  4.6¢ рынок  4.5% | ИИ 3.8% (low) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  слабый   НЕТ  4.4¢ рынок  4.2% | ИИ 6.0% (low) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran Effective Ceasefire by December 31?
+  слабый   НЕТ  3.9¢ рынок  3.8% | ИИ 3.8% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  слабый   ДА  12.0¢ рынок 11.3% | ИИ 12.0% (low) -> оценка 11.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Cuba military clash in 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
