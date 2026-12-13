@@ -3340,3 +3340,5 @@ id,cid,slug,question,end,neg
 3339,0x9764651521eafb42f51cbfa18f5a5b8c382767becb9d2d7b051833e20b0deb12,will-the-bank-of-russia-announce-no-change-at-the-december-2026-meeting,Will the Bank of Russia announce no change at the December 2026 meeting?,2026-12-18T23:59:00Z,1
 3340,0x01c5637c9401bfa049d8bf6d3f9ba3db05398d5c9875d92b990973c3ba1e8b5b,nfl-chi-mia-2026-12-13,Bears vs. Dolphins,2026-12-13T18:00:00Z,0
 3341,0xbc336057f84b4c6c9f586698d03285eb963d059afc83e6fbe78934245cb1fcf6,nfl-chi-mia-2026-12-13-spread-away-16pt5,Spread: Bears (-16.5),2026-12-13T18:00:00Z,0
+3342,0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15,nba-lac-sas-2026-12-13,Clippers vs. Spurs,2026-12-14T00:00:00Z,0
+3343,0x01182e19c4d4480bfa749c1017b6044039000000000000000000000000000000,bitcoin-above-50k-on-december-13-2026,"Will the price of Bitcoin be above $50,000 on December 13?",2026-12-13T17:00:00Z,0
