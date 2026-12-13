@@ -1,14 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 73
-подтверждения собраны по 8 исходам
-  ИИ: 7.0% (low) при цене 8.1¢ — Will Trump say "Tariff" 3+ times during his G20 press confer [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс NO в 7%, что согласуется с новостями о тарифной повестке G20 (сталь, авто, Вьетнам, Китай) и высокими ценами на смежные
+живых рынков: 2100 | дешёвых исходов: 72
+подтверждения собраны по 12 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 73 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 17
-  средний  ДА   5.7¢ рынок  5.4% | ИИ 7.0% (low) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   9.7¢ рынок  9.7% | ИИ 12.0% (low) -> оценка 10.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
-  слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.0% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
+оценено: 72 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 18
+  средний  ДА   6.4¢ рынок  5.8% | ИИ 7.0% (low) -> оценка 6.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   НЕТ  5.0¢ рынок  5.0% | ИИ 3.8% (low) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   слабый   ДА   9.9¢ рынок  9.7% | ИИ 10.2% (low) -> оценка 9.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 475m a
-  слабый   ДА   3.4¢ рынок  3.2% | ИИ 3.0% (medium) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia x Ukraine ceasefire by December 31, 2026?
-  слабый   НЕТ  4.9¢ рынок  4.7% | ИИ 3.8% (low) -> оценка 4.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
+  слабый   ДА  15.1¢ рынок 14.5% | ИИ 14.0% (low) -> оценка 14.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 460m a
+  слабый   ДА   3.4¢ рынок  3.2% | ИИ 3.0% (low) -> оценка 3.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
+  слабый   ДА   4.7¢ рынок  4.5% | ИИ 5.0% (low) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 32
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 38
