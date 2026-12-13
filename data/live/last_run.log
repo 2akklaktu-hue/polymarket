@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 68
-подтверждения собраны по 7 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 68 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 16
-  средний  ДА   5.5¢ рынок  5.3% | ИИ 7.0% (low) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+живых рынков: 2100 | дешёвых исходов: 75
+подтверждения собраны по 6 исходам
+  ИИ: 9.0% (low) при цене 12.0¢ — Will "Avengers: Doomsday" score at least 95 on the Rotten To [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Polymarket's 11.1% fits its own threshold curve (90+ at 21%), but Kalshi prices the same ≥95 outcome at 3.5%; no Avengers film has reached 9
+ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
+оценено: 75 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 16
+  средний  ДА   5.5¢ рынок  5.3% | ИИ 7.0% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   9.7¢ рынок  9.6% | ИИ 10.2% (low) -> оценка 9.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 475m a
-  слабый   НЕТ  4.5¢ рынок  4.4% | ИИ 3.8% (low) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
   слабый   ДА   5.5¢ рынок  5.3% | ИИ 5.5% (medium) -> оценка 5.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
   слабый   ДА   3.5¢ рынок  3.4% | ИИ 2.0% (medium) -> оценка 3.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Cuban regime falls by December 31, 2026?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.0% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Ukraine signs peace deal with Russia by December 31, 2026?
+  слабый   НЕТ  4.3¢ рынок  4.2% | ИИ 3.8% (low) -> оценка 4.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Nicolás Maduro be the leader of Venezuela end of 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 32
