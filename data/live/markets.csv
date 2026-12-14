@@ -3437,3 +3437,6 @@ id,cid,slug,question,end,neg
 3436,0xfb0b73b8b75b7a5b16c8ef33527db8419eff97e0f886cbd16a8a2d22af350178,gwyneth-paltrow-as-pepper-potts,Gwyneth Paltrow as Pepper Potts?,2027-07-01T03:59:00Z,0
 3437,0x010954e0ee4a28ebcf28f212d4a2429692000000000000000000000000000000,wta-lim-stefani-2026-12-14,Limoges: Jenny Lim vs Lucrezia Stefanini,2026-12-21T09:00:00Z,0
 3438,0x01a86a2aca553081c9f3100c426cea73b2000000000000000000000000000000,atp-rossi-massard-2026-12-14,Guanzate: Leonardo Rossi vs Loann Massard,2026-12-21T10:10:00Z,0
+3439,0x013cfdf27324e72d77bf2e7bb20360ad9a000000000000000000000000000000,atp-dios-perez-2026-12-14,La Paz 2: Felipe de Dios vs Brandon Perez,2026-12-21T15:00:00Z,0
+3440,0x0127e3b30c63f887770339ac4b20b75d22000000000000000000000000000000,atp-bobicho-hurrion-2026-12-14,Guanzate: Matisse Bobichon vs Millen Hurrion,2026-12-21T09:00:00Z,0
+3441,0x02fe78d67baa3ba0288f333ab8e0efaba6001e00000000000000000000000f00,elon-musk-of-tweets-december-8-december-15-2026-300-319,"Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?",2026-12-15T17:00:00Z,1
