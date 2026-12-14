@@ -1,14 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 75
+живых рынков: 2100 | дешёвых исходов: 74
 подтверждения собраны по 9 исходам
-  ИИ: 8.0% (medium) при цене 15.1¢ — Will "Avengers: Doomsday" Opening Weekend Box Office be betw [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Новости прогнозируют $300 млн в США, что далеко ниже диапазона 460-475 млн; рынок ожидает 430-460 млн, но отраслевые прогнозы более консерва
 ИИ (OpenRouter, бесплатные модели): за сутки 12 оценок из 16, бесплатно
-оценено: 75 | сильных: 0 | средних: 1 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 24
-  средний  НЕТ 10.1¢ рынок  9.5% | ИИ 9.5% (low) -> оценка 9.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will "Avengers: Doomsday" score at least 65 on the Rotten Tomatoes Tom
+оценено: 74 | сильных: 0 | средних: 1 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 21
+  средний  НЕТ 11.1¢ рынок 10.5% | ИИ 9.5% (low) -> оценка 10.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will "Avengers: Doomsday" score at least 65 on the Rotten Tomatoes Tom
   средний  ДА   5.9¢ рынок  5.5% | ИИ 7.0% (low) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   НЕТ  8.3¢ рынок  8.1% | ИИ 10.0% (low) -> оценка 8.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
-  слабый   ДА   9.8¢ рынок  9.6% | ИИ 12.0% (low) -> оценка 10.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
+  слабый   ДА   9.9¢ рынок  9.7% | ИИ 12.0% (low) -> оценка 10.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
+  слабый   ДА   4.9¢ рынок  4.8% | ИИ 5.7% (low) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
   слабый   ДА   7.8¢ рынок  7.6% | ИИ 13.3% (low) -> оценка 8.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
-  слабый   ДА   3.6¢ рынок  3.5% | ИИ 5.5% (medium) -> оценка 4.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 40
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 34
