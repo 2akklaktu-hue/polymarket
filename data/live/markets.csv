@@ -3408,3 +3408,6 @@ id,cid,slug,question,end,neg
 3407,0xf9bca72722283ce24659c7d9071173f26c022114d4cc438218f3d2be27731c3d,remote-ipo-before-2027,Remote IPO before 2027?,2027-01-01T04:59:00Z,0
 3408,0x60a67df5abd1ec4bd9fca28bd4cc0771640675d336462a860fb21e3882e10d47,b200-average-rental-price-in-january-2027-above-10pt50,Will the average Ornn B200 rental price in January 2027 be above $10.50?,2027-02-01T04:59:00Z,0
 3409,0xe24ac0c9c63826720feb3bd4c42fe4f13c114122dcceaea0d681c4f3220214cb,skin-cancer-vaccine-bla-submitted-by-march-31-2027,"Skin cancer vaccine BLA submitted by March 31, 2027?",2027-04-01T03:59:00Z,0
+3410,0x02fe78d67baa3ba0288f333ab8e0efaba6001e00000000000000000000001300,elon-musk-of-tweets-december-8-december-15-2026-380-399,"Will Elon Musk post 380-399 tweets from December 8 to December 15, 2026?",2026-12-15T17:00:00Z,1
+3411,0x768004749d67197574950fbc09ab06b921198b51af21e0609f66e63c0b976358,jd-vance-republican-nomination-odds-leader-on-march-31,JD Vance Republican nomination odds leader on March 31?,2027-03-31T16:00:00Z,1
+3412,0x7e8b1c9922e61b7b34f4b196e4ba00681c13c8c8f511acaad69e220795e603f0,b300-average-rental-price-in-february-2027-above-14pt00,Will the average Ornn B300 rental price in February 2027 be above $14.00?,2027-03-01T04:59:00Z,0
