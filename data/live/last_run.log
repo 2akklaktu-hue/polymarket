@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 71
-подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
-оценено: 71 | сильных: 0 | средних: 1 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 20
-  средний  НЕТ 11.1¢ рынок 10.0% | ИИ 9.5% (low) -> оценка 9.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will "Avengers: Doomsday" score at least 65 on the Rotten Tomatoes Tom
+живых рынков: 2100 | дешёвых исходов: 70
+подтверждения собраны по 6 исходам
+  ИИ: 5.0% (low) при цене 5.7¢ — Will "Avengers: Doomsday" Opening Weekend Box Office be less [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс <$400M в 5.1%, рынок бракетов того же события даёт ~1% на остаток (<400M); новости касаются глобальной/индийской кассов
+ИИ (OpenRouter, бесплатные модели): за сутки 11 оценок из 16, бесплатно
+оценено: 70 | сильных: 0 | средних: 1 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 22
+  средний  НЕТ 11.1¢ рынок 10.5% | ИИ 9.5% (low) -> оценка 10.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will "Avengers: Doomsday" score at least 65 on the Rotten Tomatoes Tom
   средний  ДА   5.9¢ рынок  5.5% | ИИ 7.0% (low) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   9.7¢ рынок  9.6% | ИИ 14.0% (low) -> оценка 10.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 475m a
-  слабый   ДА   3.5¢ рынок  3.5% | ИИ 5.5% (medium) -> оценка 4.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
-  слабый   ДА   5.2¢ рынок  5.1% | ИИ 5.7% (low) -> оценка 5.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА   8.1¢ рынок  7.9% | ИИ 4.0% (medium) -> оценка 6.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  слабый   ДА   9.8¢ рынок  9.6% | ИИ 12.0% (low) -> оценка 10.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
+  слабый   ДА   4.9¢ рынок  4.8% | ИИ 5.7% (low) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  слабый   ДА   8.1¢ рынок  7.8% | ИИ 4.0% (medium) -> оценка 6.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  слабый   ДА   3.6¢ рынок  3.5% | ИИ 5.5% (medium) -> оценка 4.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 32
