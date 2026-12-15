@@ -98,3 +98,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-12T00:32:01Z,alert,средний,0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e,YES,0.0384,0.0360,0.0900,0.0522,news,Government shutdown by December 12?,lose
 2026-12-14T22:01:13Z,strong,сильный,0x7d92053237630a392bf96791e0eca094e9ca7c3a4fd869766829bc1f7a2a404b,YES,0.1211,0.1150,0.9000,0.4447,news+whales,James Comey charges dropped by December 31?,
 2026-12-15T09:42:23Z,digest,сильный,0x7d92053237630a392bf96791e0eca094e9ca7c3a4fd869766829bc1f7a2a404b,YES,0.1009,0.0900,0.9000,0.4302,news+whales,James Comey charges dropped by December 31?,
+2026-12-15T22:00:05Z,strong,сильный,0x115374e9cb26f7c375f35cdfec08167024dbfc5a20f339806d81236ed25ab781,YES,0.0580,0.0555,0.1040,0.0701,news+venue,Miguel Díaz-Canel out as leader of Cuba by December 31?,
