@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 76
-подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 76 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 22
+живых рынков: 2100 | дешёвых исходов: 73
+подтверждения собраны по 9 исходам
+  ИИ: 8.1% (high) при цене 8.3¢ — Will Spider-Man: Brand New Day have the best domestic openin [nvidia/nemotron-3-ultra-550b-a55b:free]
+      На том же событии на Polymarket «Avengers: Doomsday» стоит 95.1% на лучшее стартовое окно 2026 года, что делает «Spider-Man: Brand New Day» 
+ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
+оценено: 73 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 21
   сильный  ДА  10.1¢ рынок  9.0% | ИИ 90.0% (high) -> оценка 43.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales (прислан) | James Comey charges dropped by December 31?
   слабый   ДА   9.1¢ рынок  8.0% | ИИ 8.0% (medium) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Howard Lutnick leave the Trump administration before 2027?
   слабый   ДА   4.0¢ рынок  4.0% | ИИ 5.7% (low) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА   9.8¢ рынок  9.7% | ИИ 4.0% (medium) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА  13.5¢ рынок 13.0% | ИИ 13.3% (low) -> оценка 13.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
-  слабый   ДА   3.0¢ рынок  2.9% | ИИ 1.5% (high) -> оценка 2.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | U.S. agrees to a new trade deal with "Vietnam" before 2027?
+  слабый   ДА   8.3¢ рынок  8.1% | ИИ 8.1% (high) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Spider-Man: Brand New Day have the best domestic opening week in 
+  слабый   ДА  14.8¢ рынок 14.4% | ИИ 5.0% (low) -> оценка 13.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m
+  слабый   НЕТ 14.9¢ рынок 14.5% | ИИ 11.0% (low) -> оценка 13.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 38
