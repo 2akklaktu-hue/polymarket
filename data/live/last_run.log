@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 80
-подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 80 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
+живых рынков: 2100 | дешёвых исходов: 77
+подтверждения собраны по 6 исходам
+  ИИ: 10.4% (medium) при цене 10.7¢ — Miguel Díaz-Canel out as leader of Cuba by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Все внешние площадки (Kalshi 9.5%, Manifold ~10.6% имплицированно) сходятся с Polymarket 10.4%. Новости показывают эскалацию риторики, но Дь
+ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
+оценено: 77 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
   сильный  ДА  10.1¢ рынок  9.0% | ИИ 90.0% (high) -> оценка 43.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales (прислан) | James Comey charges dropped by December 31?
-  слабый   ДА   4.0¢ рынок  4.0% | ИИ 5.7% (low) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА  10.8¢ рынок 10.7% | ИИ 4.0% (medium) -> оценка 8.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА  11.9¢ рынок 11.5% | ИИ 13.3% (low) -> оценка 11.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
-  слабый   НЕТ 12.4¢ рынок 11.9% | ИИ 10.0% (low) -> оценка 11.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
-  слабый   ДА  13.7¢ рынок 13.1% | ИИ 8.8% (low) -> оценка 12.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m a
+  слабый   ДА   4.1¢ рынок  4.0% | ИИ 5.7% (low) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  слабый   ДА  11.7¢ рынок 11.4% | ИИ 13.3% (low) -> оценка 11.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
+  слабый   ДА  10.7¢ рынок 10.4% | ИИ 10.4% (medium) -> оценка 10.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА  13.1¢ рынок 12.7% | ИИ 4.0% (medium) -> оценка 10.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  слабый   ДА  12.5¢ рынок 11.8% | ИИ 8.8% (low) -> оценка 11.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m a
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 33
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 30
