@@ -1,14 +1,14 @@
 живых рынков: 2100 | дешёвых исходов: 74
-подтверждения собраны по 9 исходам
-  ИИ: 1.5% (high) при цене 3.0¢ — U.S. agrees to a new trade deal with "Vietnam" before 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Сделка подписана на G20, но по правилам должна стать законом в США до 31 декабря — осталось 17 дней, а процедура ратификации или принятия ко
-ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
-оценено: 74 | сильных: 1 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 20
+подтверждения собраны по 7 исходам
+  ИИ: 7.5% (low) при цене 8.0¢ — Will Iran target the United Arab Emirates by December 31, 20 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рыночная цена 7.5% отражает низкую вероятность; недавняя атака Ирана на базу в Кувейте показывает напряжение в регионе, но нет свежих новост
+ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
+оценено: 74 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
   сильный  ДА  10.1¢ рынок  9.5% | ИИ 90.0% (high) -> оценка 43.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales (прислан) | James Comey charges dropped by December 31?
-  средний  НЕТ 10.1¢ рынок  9.5% | ИИ 9.5% (low) -> оценка 9.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will "Avengers: Doomsday" score at least 65 on the Rotten Tomatoes Tom
-  слабый   ДА   9.1¢ рынок  8.0% | ИИ 8.0% (medium) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Howard Lutnick leave the Trump administration before 2027?
   слабый   ДА   4.0¢ рынок  4.0% | ИИ 5.7% (low) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
   слабый   ДА   3.9¢ рынок  3.9% | ИИ 5.5% (medium) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
   слабый   НЕТ  4.1¢ рынок  4.0% | ИИ 4.8% (low) -> оценка 4.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israel x Iran ceasefire continues through December 23?
+  слабый   ДА   3.0¢ рынок  2.9% | ИИ 1.5% (high) -> оценка 2.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | U.S. agrees to a new trade deal with "Vietnam" before 2027?
+  слабый   ДА  13.3¢ рынок 12.7% | ИИ 5.0% (low) -> оценка 11.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 34
