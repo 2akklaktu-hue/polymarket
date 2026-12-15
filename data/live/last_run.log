@@ -1,14 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 77
+живых рынков: 2100 | дешёвых исходов: 80
 подтверждения собраны по 10 исходам
-  ИИ: 8.0% (low) при цене 9.1¢ — Will Hamas agree to disarm by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс в 8.5%, но свежие новости за 14 декабря сообщают, что Хамас отказался уничтожать арсенал и согласен только на его хране
-ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
-оценено: 77 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+  ИИ: 10.9% (low) при цене 11.9¢ — Will "Avengers: Doomsday" score at least 80 on the Rotten To [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс NO в 10.9%; другой исход того же события (75+ за 96.4%) подтверждает высокую вероятность высокого Popcornmeter, а рынки
+ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
+оценено: 80 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
   сильный  ДА  10.1¢ рынок  9.0% | ИИ 90.0% (high) -> оценка 43.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales (прислан) | James Comey charges dropped by December 31?
   слабый   ДА   9.1¢ рынок  8.0% | ИИ 8.0% (medium) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Howard Lutnick leave the Trump administration before 2027?
   слабый   ДА   4.0¢ рынок  4.0% | ИИ 5.7% (low) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА  10.5¢ рынок 10.2% | ИИ 4.0% (medium) -> оценка 8.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА   6.0¢ рынок  5.6% | ИИ 11.0% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Saudi-Houthi ceasefire agreement announced by December 31?
-  слабый   ДА   9.1¢ рынок  8.5% | ИИ 8.0% (low) -> оценка 8.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+  слабый   ДА  11.9¢ рынок 11.5% | ИИ 13.3% (low) -> оценка 11.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
+  слабый   ДА  11.8¢ рынок 11.3% | ИИ 4.0% (medium) -> оценка 9.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  слабый   НЕТ 12.4¢ рынок 11.9% | ИИ 10.0% (low) -> оценка 11.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 37
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 35
