@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 75
-подтверждения собраны по 7 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 74 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+живых рынков: 2100 | дешёвых исходов: 77
+подтверждения собраны по 10 исходам
+  ИИ: 8.0% (low) при цене 9.1¢ — Will Hamas agree to disarm by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс в 8.5%, но свежие новости за 14 декабря сообщают, что Хамас отказался уничтожать арсенал и согласен только на его хране
+ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
+оценено: 77 | сильных: 1 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
   сильный  ДА  10.1¢ рынок  9.0% | ИИ 90.0% (high) -> оценка 43.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | news+whales (прислан) | James Comey charges dropped by December 31?
   слабый   ДА   9.1¢ рынок  8.0% | ИИ 8.0% (medium) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Howard Lutnick leave the Trump administration before 2027?
   слабый   ДА   4.0¢ рынок  4.0% | ИИ 5.7% (low) -> оценка 4.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА  10.9¢ рынок 10.7% | ИИ 4.0% (medium) -> оценка 8.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА  10.1¢ рынок  9.5% | ИИ 14.5% (medium) -> оценка 11.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Marco Rubio out as Secretary of State by January 31, 2027?
-  слабый   ДА  11.9¢ рынок 11.0% | ИИ 13.3% (low) -> оценка 11.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the total domestic gross for "The Hunger Games: Sunrise on the Re
+  слабый   ДА  10.5¢ рынок 10.2% | ИИ 4.0% (medium) -> оценка 8.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  слабый   ДА   6.0¢ рынок  5.6% | ИИ 11.0% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Saudi-Houthi ceasefire agreement announced by December 31?
+  слабый   ДА   9.1¢ рынок  8.5% | ИИ 8.0% (low) -> оценка 8.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 37
