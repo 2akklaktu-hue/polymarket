@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 68
+живых рынков: 2096 | дешёвых исходов: 68
 подтверждения собраны по 7 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 12 оценок из 16, бесплатно
-оценено: 68 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 11
+  ИИ: 8.5% (medium) при цене 9.1¢ — Will "Dune: Part Three" score at least 75 on the Rotten Toma [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс NO в 8.5%, новости подтверждают, что фильм уже получил статус Certified Fresh (рейтинг ≥75%), а другие исходы на Polyma
+ИИ (OpenRouter, бесплатные модели): за сутки 13 оценок из 16, бесплатно
+оценено: 68 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 10
   средний  ДА   3.4¢ рынок  3.2% | ИИ 3.4% (low) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | James Comey charges dropped by December 31?
-  слабый   НЕТ  8.8¢ рынок  8.7% | ИИ 3.6% (high) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Avengers: Doomsday have the best domestic opening weekend in 2026
   слабый   ДА   3.7¢ рынок  3.6% | ИИ 5.5% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
-  слабый   ДА  11.0¢ рынок 10.6% | ИИ 8.8% (low) -> оценка 10.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will 7 or more Jensen Huang affairs be reported by December 31?
-  слабый   ДА   3.7¢ рынок  3.6% | ИИ 5.0% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m a
-  слабый   ДА  10.1¢ рынок  9.5% | ИИ 8.0% (medium) -> оценка 9.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Howard Lutnick leave the Trump administration before 2027?
+  слабый   ДА  14.0¢ рынок 13.5% | ИИ 8.0% (low) -> оценка 12.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+  слабый   ДА  11.0¢ рынок 10.5% | ИИ 8.8% (low) -> оценка 10.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will 7 or more Jensen Huang affairs be reported by December 31?
+  слабый   НЕТ  9.1¢ рынок  8.5% | ИИ 8.5% (medium) -> оценка 8.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will "Dune: Part Three" score at least 75 on the Rotten Tomatoes Tomat
+  слабый   ДА   7.5¢ рынок  7.0% | ИИ 8.5% (medium) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 40
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 32
