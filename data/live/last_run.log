@@ -1,14 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 76
-подтверждения собраны по 6 исходам
-  ИИ: 5.0% (low) при цене 5.4¢ — Will "Avengers: Doomsday" Opening Weekend Box Office be betw [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рыночная цена 5.2% согласуется с распределением по остальным скобкам: 86% вероятность на >360 млн, новости предсказывают $425–500 млн, крупн
-ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
-оценено: 76 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
+живых рынков: 2100 | дешёвых исходов: 78
+подтверждения собраны по 10 исходам
+  ИИ: 4.0% (low) при цене 4.6¢ — Will "Avengers: Doomsday" Opening Weekend Box Office be betw [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket даёт 4% на диапазон 300–340 млн, при этом 95.7% вероятности сосредоточены на 340 млн и выше. Новости говорят о рекордных пр
+ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
+оценено: 78 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
   средний  ДА   3.1¢ рынок  3.0% | ИИ 3.4% (low) -> оценка 3.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | James Comey charges dropped by December 31?
   слабый   ДА   6.9¢ рынок  6.8% | ИИ 8.5% (medium) -> оценка 7.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   5.4¢ рынок  5.2% | ИИ 5.0% (low) -> оценка 5.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m a
-  слабый   ДА  14.5¢ рынок 14.1% | ИИ 4.0% (medium) -> оценка 11.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+  слабый   ДА  14.4¢ рынок 14.1% | ИИ 4.0% (medium) -> оценка 11.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
   слабый   ДА   3.8¢ рынок  3.7% | ИИ 5.5% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
   слабый   ДА   4.5¢ рынок  4.3% | ИИ 5.7% (low) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
+  слабый   НЕТ 10.2¢ рынок  9.6% | ИИ 3.6% (high) -> оценка 7.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Avengers: Doomsday have the best domestic opening weekend in 2026
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 39
