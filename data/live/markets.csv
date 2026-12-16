@@ -3558,3 +3558,8 @@ id,cid,slug,question,end,neg
 3557,0x01331861bc31f7fe7fd3a6915b2f3a3b73000000000000000000000000000000,wta-tormo-jacquem-2026-12-14,Limoges: Sara Sorribes Tormo vs Elsa Jacquemot,2026-12-21T09:00:00Z,0
 3558,0x010c73251478854203c48686466e55d477000000000000000000000000000000,itf-popa3-cirpan1-2026-12-16,W15 Antalya: Maria Sara Popa vs Defne Cirpanli,2026-12-23T12:19:32.584Z,0
 3559,0xd6696b1f8f76b02c28b1ad2288da9080cdb5f12a90fc6330cd1f4bd06a2ddd35,mark-ruffalo-as-hulk,Mark Ruffalo as Hulk?,2027-07-01T03:59:00Z,0
+3560,0x0134406f2281bd3904e3412648329f3a06000000000000000000000000000000,atp-massard-tabacco-2026-12-16,Guanzate: Loann Massard vs Giorgio Tabacco,2026-12-23T09:00:00Z,0
+3561,0x0161ebf558fce7a7b01d73173e8f9cc1a4000000000000000000000000000000,atp-cigarra-won-2026-12-15,Blumenau: Thiago Cigarran vs Tsz Fu Wong,2026-12-22T19:30:00Z,0
+3562,0x01470210616c8bfb5e8e320d67d2460e02000000000000000000000000000000,atp-ortenbl-damorim-2026-12-15,Blumenau: Henrique Ortenblad vs Francisco Fontes,2026-12-22T19:30:00Z,0
+3563,0xb073e7e3bcbb21a2a149478f0e5cb38ece94a02ffd19b0073b8d465fafe93145,will-ethereum-dip-to-1250-by-december-31-2026-from-december-9,"Will Ethereum dip to $1,250 by December 31, 2026?",2027-01-01T05:00:00Z,0
+3564,0x01f1235ded078d5181aca0738ee4be9395000000000000000000000000000000,bitcoin-above-38k-on-december-17-2026,"Will the price of Bitcoin be above $38,000 on December 17?",2026-12-17T17:00:00Z,0
