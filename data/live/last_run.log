@@ -1,15 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 79
-подтверждения собраны по 7 исходам
-  ИИ: 15.0% (low) при цене 14.7¢ — Will Ukraine re-enter Terny by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рыночная цена 14,6 % уже учитывает доступную информацию; в новостях нет упоминаний Тернов, на других площадках нет аналогичного рынка, крупн
+живых рынков: 2100 | дешёвых исходов: 73
+подтверждения собраны по 9 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 79 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
-  средний  ДА   4.3¢ рынок  3.9% | ИИ 4.0% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | James Comey charges dropped by December 31?
+оценено: 73 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
+  средний  ДА   4.0¢ рынок  3.7% | ИИ 4.0% (low) -> оценка 3.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | James Comey charges dropped by December 31?
+  слабый   ДА   6.4¢ рынок  6.3% | ИИ 8.5% (medium) -> оценка 7.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА  14.7¢ рынок 14.6% | ИИ 15.0% (low) -> оценка 14.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Ukraine re-enter Terny by December 31, 2026?
   слабый   ДА   4.7¢ рынок  4.7% | ИИ 5.7% (low) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by December 31, 2026?
-  слабый   ДА  14.6¢ рынок 14.4% | ИИ 8.0% (low) -> оценка 13.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА  13.0¢ рынок 12.4% | ИИ 4.0% (medium) -> оценка 9.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
-  слабый   ДА   3.8¢ рынок  3.6% | ИИ 5.5% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
-  -> снят: Miguel Díaz-Canel out as leader of Cuba by December 31? — ИИ не видит запаса: его оценка 8%, рынок — 7.8%
+  слабый   ДА   3.8¢ рынок  3.7% | ИИ 5.5% (low) -> оценка 4.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
+  слабый   ДА  12.9¢ рынок 12.3% | ИИ 4.0% (medium) -> оценка 9.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Delcy Rodríguez be the leader of Venezuela end of 2026?
+закрылось прошлых сигналов: 2
 
-сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 1 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 36
