@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 62
-подтверждения собраны по 11 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 62 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 5
-  слабый   ДА   8.0¢ рынок  7.9% | ИИ 8.5% (medium) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   3.8¢ рынок  3.7% | ИИ 5.5% (low) -> оценка 3.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
-  слабый   НЕТ 13.8¢ рынок 12.8% | ИИ 13.1% (low) -> оценка 12.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Avengers: Doomsday have the best domestic opening weekend in 2026
-  слабый   ДА   6.2¢ рынок  5.6% | ИИ 7.0% (low) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | AI lab announces strong Goldbach solution in 2026?
-  слабый   ДА   8.9¢ рынок  7.8% | ИИ 10.0% (low) -> оценка 8.2% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | AI lab announces twin prime conjecture solution in 2026?
-  слабый   ДА  11.7¢ рынок 11.5% | ИИ не оценивал | без подтверждений | Will the US economy be overheating at the end of 2026?
+живых рынков: 2100 | дешёвых исходов: 65
+подтверждения собраны по 7 исходам
+  ИИ: 20.0% (medium) при цене 13.8¢ — Moscow air traffic suspended by January 31, 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Цена НЕТ 12,9% противоречит рынку на 31 декабря (НЕТ 62,5%): при экстраполяции риска получается ~20%. Новости о дроновых атаках не подтвержд
+ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
+оценено: 65 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 8
+  слабый   ДА   7.9¢ рынок  7.7% | ИИ 8.5% (medium) -> оценка 7.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   НЕТ 13.7¢ рынок 13.1% | ИИ 13.1% (low) -> оценка 13.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Avengers: Doomsday have the best domestic opening weekend in 2026
+  слабый   НЕТ 13.8¢ рынок 12.9% | ИИ 20.0% (medium) -> оценка 15.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Moscow air traffic suspended by January 31, 2027?
+  слабый   ДА  14.5¢ рынок 13.5% | ИИ 11.0% (low) -> оценка 13.1% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will 6 Jensen Huang affairs be reported by December 31?
+  слабый   ДА  14.3¢ рынок 13.2% | ИИ 8.8% (low) -> оценка 12.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will 7 or more Jensen Huang affairs be reported by December 31?
+  слабый   ДА   5.9¢ рынок  5.3% | ИИ 7.0% (low) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | AI lab announces strong Goldbach solution in 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
