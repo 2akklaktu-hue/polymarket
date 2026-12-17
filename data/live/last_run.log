@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 69
-подтверждения собраны по 9 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 69 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 8
-  слабый   НЕТ 12.6¢ рынок 12.5% | ИИ 20.0% (medium) -> оценка 14.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Moscow air traffic suspended by January 31, 2027?
-  слабый   ДА   7.7¢ рынок  7.6% | ИИ 8.5% (medium) -> оценка 7.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   9.4¢ рынок  9.1% | ИИ 5.0% (low) -> оценка 8.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m a
-  слабый   ДА  14.3¢ рынок 13.7% | ИИ 11.0% (low) -> оценка 13.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will 6 Jensen Huang affairs be reported by December 31?
+живых рынков: 2100 | дешёвых исходов: 64
+подтверждения собраны по 8 исходам
+  ИИ: 6.0% (high) при цене 5.9¢ — Claude 6 released by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Другие площадки (Kalshi 6.5%, Manifold 11.7%) оценивают шанс релиза к 31 декабря так же низко; новостей об анонсе Claude 6 нет, до дедлайна 
+ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
+оценено: 64 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 8
+  слабый   ДА   7.4¢ рынок  7.2% | ИИ 8.5% (medium) -> оценка 7.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   НЕТ 11.3¢ рынок 10.7% | ИИ 13.1% (low) -> оценка 11.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Avengers: Doomsday have the best domestic opening weekend in 2026
+  слабый   ДА  14.3¢ рынок 13.6% | ИИ 11.0% (low) -> оценка 13.2% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will 6 Jensen Huang affairs be reported by December 31?
   слабый   ДА   5.6¢ рынок  5.2% | ИИ 7.0% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | AI lab announces strong Goldbach solution in 2026?
-  слабый   ДА  13.4¢ рынок 12.4% | ИИ 8.8% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will 7 or more Jensen Huang affairs be reported by December 31?
+  слабый   ДА  10.3¢ рынок  9.5% | ИИ 5.0% (low) -> оценка 8.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m a
+  слабый   ДА  12.1¢ рынок 11.0% | ИИ 8.0% (medium) -> оценка 10.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will Howard Lutnick leave the Trump administration before 2027?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 39
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 37
