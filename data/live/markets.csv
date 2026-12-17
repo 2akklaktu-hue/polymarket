@@ -3598,3 +3598,8 @@ id,cid,slug,question,end,neg
 3597,0x0149e87baa42f409d7c91b425f1f0aae46000000000000000000000000000000,bitcoin-above-42k-on-december-18-2026,"Will the price of Bitcoin be above $42,000 on December 18?",2026-12-18T17:00:00Z,0
 3598,0x01f73c7f2de33514ace0e2d35ed9f21cf6000000000000000000000000000000,atp-harris-milic-2026-12-16,Nonthaburi 4: Billy Harris vs Ognjen Milic,2026-12-24T04:00:00Z,0
 3599,0x017b78622ab779e0d67751fa86932638c8000000000000000000000000000000,cs2-fnc-mgc-2026-12-17,Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe Finals Playoffs,2026-12-17T20:00:00Z,0
+3600,0x011d54650d57cf11311f85b4e20506aa45000000000000000000000000000000,atp-sornlak-cui-2026-12-16,Nonthaburi 4: Pawit Sornlaksup vs Jie Cui,2026-12-24T04:00:00Z,0
+3601,0x0116ba6ac2f5a22545f1c5fa5165653b31000000000000000000000000000000,crint-ita-kwt-2026-12-16,ICC Cricket World Cup Qualifiers Playoff: Italy vs Kuwait,2026-12-24T03:15:00Z,0
+3602,0x01a6f6d4b0002915ed77f29f81356c4548000000000000000000000000000000,cs2-fnc-mgc-2026-12-17-map-handicap-away-1pt5,Map Handicap: FNC (-1.5) vs magic (+1.5),2026-12-17T20:00:00Z,0
+3603,0x028c8d317fe04dfbb9a8e9b512b21f67ef001e00000000000000000000000e00,elon-musk-of-tweets-december-11-december-18-2026-280-299,"Will Elon Musk post 280-299 tweets from December 11 to December 18, 2026?",2026-12-18T17:00:00Z,1
+3604,0x028c8d317fe04dfbb9a8e9b512b21f67ef001e00000000000000000000001400,elon-musk-of-tweets-december-11-december-18-2026-400-419,"Will Elon Musk post 400-419 tweets from December 11 to December 18, 2026?",2026-12-18T17:00:00Z,1
