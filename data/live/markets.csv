@@ -3612,3 +3612,5 @@ id,cid,slug,question,end,neg
 3611,0x0132e9053bdd91ff73988bf176b1c86711000000000000000000000000000000,wta-garland-gorgodz-2026-12-16,Limoges: Joanna Garland vs Ekaterine Gorgodze,2026-12-23T09:00:00Z,0
 3612,0x01e0bb4623436556f6efb13532a27153ad000000000000000000000000000000,bitcoin-cryptography-broken-by-june-30-2027,"Will Bitcoin's cryptography be broken by June 30, 2027?",2027-07-01T03:59:00Z,0
 3613,0x0140ec9b4340bb08b35226c981ede86045000000000000000000000000000000,bitcoin-cryptography-broken-by-december-31-2027,"Will Bitcoin's cryptography be broken by December 31, 2027?",2028-01-01T04:59:00Z,0
+3614,0x01a831bdcf3ad9657d86d8c0b8ad9bcad9000000000000000000000000000000,wta-zhang-valdman-2026-12-17,Limoges: Shuai Zhang vs Vendula Valdmannova,2026-12-24T09:00:00Z,0
+3615,0xe9f21f3752e963d62932423d02def8a1dbb8039304582047258620e11755da34,teyonah-parris-as-monica-rambeau,Teyonah Parris as Monica Rambeau?,2027-07-01T03:59:00Z,0
