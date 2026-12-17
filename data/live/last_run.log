@@ -1,14 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 65
-подтверждения собраны по 8 исходам
-  ИИ: 12.0% (low) при цене 12.1¢ — Will the US federal government take a stake in NVIDIA Corpor [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс в 11.9%, что соответствует маловероятному событию за оставшиеся 14 дней. Есть прецедент: Washington Monthly сообщает, ч
+живых рынков: 2100 | дешёвых исходов: 69
+подтверждения собраны по 9 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 65 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 8
-  слабый   ДА  12.1¢ рынок 11.9% | ИИ 12.0% (low) -> оценка 12.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US federal government take a stake in NVIDIA Corporation?
-  слабый   ДА   7.8¢ рынок  7.6% | ИИ 8.5% (medium) -> оценка 7.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   9.7¢ рынок  9.2% | ИИ 5.0% (low) -> оценка 8.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m a
-  слабый   ДА  14.5¢ рынок 13.7% | ИИ 11.0% (low) -> оценка 13.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will 6 Jensen Huang affairs be reported by December 31?
-  слабый   НЕТ 13.8¢ рынок 12.9% | ИИ 20.0% (medium) -> оценка 15.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Moscow air traffic suspended by January 31, 2027?
+оценено: 69 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 8
+  слабый   НЕТ 12.6¢ рынок 12.5% | ИИ 20.0% (medium) -> оценка 14.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Moscow air traffic suspended by January 31, 2027?
+  слабый   ДА   7.7¢ рынок  7.6% | ИИ 8.5% (medium) -> оценка 7.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   9.4¢ рынок  9.1% | ИИ 5.0% (low) -> оценка 8.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will "Avengers: Doomsday" Opening Weekend Box Office be between 340m a
+  слабый   ДА  14.3¢ рынок 13.7% | ИИ 11.0% (low) -> оценка 13.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will 6 Jensen Huang affairs be reported by December 31?
   слабый   ДА   5.6¢ рынок  5.2% | ИИ 7.0% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | AI lab announces strong Goldbach solution in 2026?
+  слабый   ДА  13.4¢ рынок 12.4% | ИИ 8.8% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will 7 or more Jensen Huang affairs be reported by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 39
