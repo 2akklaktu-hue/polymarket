@@ -3608,3 +3608,7 @@ id,cid,slug,question,end,neg
 3607,0x8de626ceac669817677f32ce7e4150e025181a484a7b1b203e3cb8741392f9d7,felix-protocol-fdv-above-50m-one-day-after-launch-488,Felix Protocol FDV above $50M one day after launch?,,0
 3608,0x01cb4d089a1fa2514fea3e6ee970f68c6b000000000000000000000000000000,nba-atl-den-2026-12-17,Hawks vs. Nuggets,2026-12-18T02:00:00Z,0
 3609,0x01a2a8ab8220c2b225ef4ed87e0c991bee000000000000000000000000000000,crint-jer-can-2026-12-16,ICC Cricket World Cup Qualifiers Playoff: Jersey vs Canada,2026-12-24T03:15:00Z,0
+3610,0x019dcb6b739fb94e22ac6d3dbf1710fd27000000000000000000000000000000,atp-iannacc-quilez-2026-12-17,Guanzate: Federico Iannaccone vs Alejo Sanchez Quilez,2026-12-24T09:00:00Z,0
+3611,0x0132e9053bdd91ff73988bf176b1c86711000000000000000000000000000000,wta-garland-gorgodz-2026-12-16,Limoges: Joanna Garland vs Ekaterine Gorgodze,2026-12-23T09:00:00Z,0
+3612,0x01e0bb4623436556f6efb13532a27153ad000000000000000000000000000000,bitcoin-cryptography-broken-by-june-30-2027,"Will Bitcoin's cryptography be broken by June 30, 2027?",2027-07-01T03:59:00Z,0
+3613,0x0140ec9b4340bb08b35226c981ede86045000000000000000000000000000000,bitcoin-cryptography-broken-by-december-31-2027,"Will Bitcoin's cryptography be broken by December 31, 2027?",2028-01-01T04:59:00Z,0
