@@ -1,14 +1,15 @@
-живых рынков: 2100 | дешёвых исходов: 50
-подтверждения собраны по 9 исходам
-  ИИ: 5.5% (low) при цене 6.1¢ — Will Howard Lutnick leave the Trump administration before 20 [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рыночная цена 5.5% уже учитывает слушания в Сенате по скандалу Nvidia; новостей об объявлении отставки нет, крупные ставки идут на НЕТ.
-ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
-оценено: 50 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 11
-  средний  ДА   6.1¢ рынок  5.5% | ИИ 5.5% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Howard Lutnick leave the Trump administration before 2027?
-  слабый   ДА   3.8¢ рынок  3.2% | ИИ 6.0% (high) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Claude 6 released by December 31, 2026?
+живых рынков: 2100 | дешёвых исходов: 51
+подтверждения собраны по 7 исходам
+  ИИ: 10.0% (low) при цене 10.8¢ — US strike on Cuba by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс удара в 9.9%, новости о сигналах администрации Трампа и перелётах спецназа на Гуантанамо уже отражены в цене, крупные п
+ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
+оценено: 51 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
+  средний  ДА   6.1¢ рынок  5.5% | ИИ 5.5% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Howard Lutnick leave the Trump administration before 2027?
   слабый   ДА  14.6¢ рынок 14.3% | ИИ 8.0% (low) -> оценка 13.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА   4.8¢ рынок  4.7% | ИИ 8.5% (medium) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 11.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
+  слабый   ДА   5.0¢ рынок  4.8% | ИИ 8.5% (medium) -> оценка 5.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   3.5¢ рынок  3.2% | ИИ 8.0% (low) -> оценка 4.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | AI lab announces Hadamard conjecture solution in 2026?
+  слабый   ДА   8.0¢ рынок  7.5% | ИИ 13.5% (medium) -> оценка 9.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?
+  -> новый средний: ДА 6.1¢ | venue | Will Howard Lutnick leave the Trump administration before 20
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 36
+сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 35
