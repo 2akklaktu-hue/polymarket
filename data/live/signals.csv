@@ -100,3 +100,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result
 2026-12-15T09:42:23Z,digest,сильный,0x7d92053237630a392bf96791e0eca094e9ca7c3a4fd869766829bc1f7a2a404b,YES,0.1009,0.0900,0.9000,0.4302,news+whales,James Comey charges dropped by December 31?,
 2026-12-15T22:00:05Z,strong,сильный,0x115374e9cb26f7c375f35cdfec08167024dbfc5a20f339806d81236ed25ab781,YES,0.0580,0.0555,0.1040,0.0701,news+venue,Miguel Díaz-Canel out as leader of Cuba by December 31?,
 2026-12-17T19:19:43Z,alert,средний,0x007d3bd8db2b3572738aaab118114c506dffa5468fc54eef9a3ab9c0326820f6,NO,0.0696,0.0645,0.0420,0.0611,venue,"Will ""Dune: Part Three"" score at least 75 on the Rotten Tomatoes Tomatometer?",
+2026-12-18T17:50:35Z,alert,средний,0xa04c16368ee3288419caf5e8609da3933a5a617f2ef7d8fcf5354f11f8267e25,YES,0.0908,0.0850,0.1400,0.0932,venue,"Will Alice Huang be federally charged by December 31, 2026?",
