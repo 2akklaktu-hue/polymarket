@@ -1,14 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 59
-подтверждения собраны по 8 исходам
-  ИИ: 14.5% (low) при цене 15.1¢ — Magdalena Andersson announced resignation or removal by Dece [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает YES в 14.5% за 14 дней до дедлайна; на Kalshi рынок с тем же дедлайном (до 1 января 2027) даёт YES 8.5%; новостей об отставк
+живых рынков: 2100 | дешёвых исходов: 66
+подтверждения собраны по 11 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 59 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 0 | с оценкой ИИ: 13
-  средний  ДА   4.5¢ рынок  4.3% | ИИ 8.5% (medium) -> оценка 5.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+оценено: 66 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 1 | с оценкой ИИ: 15
+  средний  ДА   3.8¢ рынок  3.6% | ИИ 5.5% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Howard Lutnick leave the Trump administration before 2027?
+  средний  ДА   4.2¢ рынок  4.2% | ИИ 8.5% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА  14.6¢ рынок 14.3% | ИИ 8.0% (low) -> оценка 13.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+  слабый   ДА   4.5¢ рынок  4.3% | ИИ 5.5% (low) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 11.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
-  слабый   ДА  15.1¢ рынок 14.5% | ИИ 14.5% (low) -> оценка 14.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Magdalena Andersson announced resignation or removal by December 31, 2
-  слабый   ДА   3.5¢ рынок  3.2% | ИИ 8.0% (low) -> оценка 4.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | AI lab announces Hadamard conjecture solution in 2026?
-  слабый   ДА   8.0¢ рынок  7.5% | ИИ 13.5% (medium) -> оценка 9.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?
+  слабый   ДА  10.0¢ рынок  9.5% | ИИ 12.0% (medium) -> оценка 10.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will 7 or more Jensen Huang affairs be reported by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 41
