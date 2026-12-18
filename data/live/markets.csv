@@ -3700,3 +3700,5 @@ id,cid,slug,question,end,neg
 3699,0x017eb645ed025e450309e3192d787413dd000000000000000000000000000000,atp-ficovic-alvare-2026-12-18,La Paz 2: Juan Pablo Ficovich vs Luis Carlos Alvarez,2026-12-25T15:00:00Z,0
 3700,0x013ef6b7b530c155f357c146b65cfb22b5000000000000000000000000000000,bitcoin-above-44k-on-december-19-2026,"Will the price of Bitcoin be above $44,000 on December 19?",2026-12-19T17:00:00Z,0
 3701,0x01056fbc29cf42441cef298ce137329309000000000000000000000000000000,atp-batalla-ribeiro-2026-12-18,Blumenau: Oriol Roca Batalla vs Eduardo Ribeiro,2026-12-25T13:00:00Z,0
+3702,0x015fe3a99e8052cbcc8504db8f9a8bcc89000000000000000000000000000000,ethereum-above-1500-on-december-19-2026,"Will the price of Ethereum be above $1,500 on December 19?",2026-12-19T17:00:00Z,0
+3703,0x014199c480afc8a2951ea3b183d7b51bf5000000000000000000000000000000,will-ethereum-reach-1600-december-14-20-2026,"Will Ethereum reach $1,600 December 14-20?",2026-12-21T05:00:00Z,0
