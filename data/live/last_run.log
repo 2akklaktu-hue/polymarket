@@ -1,15 +1,12 @@
-живых рынков: 2099 | дешёвых исходов: 66
-подтверждения собраны по 10 исходам
-  ИИ: 7.5% (medium) при цене 10.0¢ — Miguel Díaz-Canel out as President of Cuba by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Сравнимый рынок Kalshi даёт 6.5% на то же событие; Polymarket уже вырос с ~1.6% до 9% на новостях о давлении США, но Диас-Канель всё ещё упр
+живых рынков: 2100 | дешёвых исходов: 70
+подтверждения собраны по 11 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 66 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
-  слабый   ДА  10.1¢ рынок  9.0% | ИИ 9.0% (medium) -> оценка 9.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против; прислан) | Will Alice Huang be federally charged by December 31, 2026?
+оценено: 70 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 11
+  слабый   ДА   9.2¢ рынок  8.9% | ИИ 8.5% (medium) -> оценка 8.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 11.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
+  слабый   ДА   4.9¢ рынок  4.8% | ИИ 5.0% (medium) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
   слабый   ДА  11.0¢ рынок 10.5% | ИИ 13.5% (medium) -> оценка 11.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?
-  слабый   ДА   9.5¢ рынок  9.0% | ИИ 8.5% (medium) -> оценка 8.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   5.1¢ рынок  4.8% | ИИ 4.0% (low) -> оценка 4.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US imports Russian diesel by January 31?
-  слабый   ДА   5.9¢ рынок  5.5% | ИИ 5.0% (medium) -> оценка 5.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
-  -> снят: Will Alice Huang be federally charged by December 31, 2026? — ИИ не видит запаса: его оценка 9%, рынок — 9%
+  слабый   ДА   6.7¢ рынок  6.2% | ИИ 6.8% (low) -> оценка 6.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Bank of Russia increase the key rate by 50+ bps at the Februa
+  слабый   ДА  10.2¢ рынок  9.6% | ИИ 9.0% (low) -> оценка 9.5% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
 
-сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 40
