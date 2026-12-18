@@ -3702,3 +3702,4 @@ id,cid,slug,question,end,neg
 3701,0x01056fbc29cf42441cef298ce137329309000000000000000000000000000000,atp-batalla-ribeiro-2026-12-18,Blumenau: Oriol Roca Batalla vs Eduardo Ribeiro,2026-12-25T13:00:00Z,0
 3702,0x015fe3a99e8052cbcc8504db8f9a8bcc89000000000000000000000000000000,ethereum-above-1500-on-december-19-2026,"Will the price of Ethereum be above $1,500 on December 19?",2026-12-19T17:00:00Z,0
 3703,0x014199c480afc8a2951ea3b183d7b51bf5000000000000000000000000000000,will-ethereum-reach-1600-december-14-20-2026,"Will Ethereum reach $1,600 December 14-20?",2026-12-21T05:00:00Z,0
+3704,0x019dce34ad2e64947f8b709ea0ef6471a0000000000000000000000000000000,bitcoin-above-48k-on-december-19-2026,"Will the price of Bitcoin be above $48,000 on December 19?",2026-12-19T17:00:00Z,0
