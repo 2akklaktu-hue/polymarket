@@ -3676,3 +3676,6 @@ id,cid,slug,question,end,neg
 3675,0x01ce282013016c851c45eda9330ab0a61b000000000000000000000000000000,itf-boussa1-lukosi1-2026-12-18,W15 Monastir: Sarah Boussaffir vs Andre Lukosiute,2026-12-25T08:30:00Z,0
 3676,0x0119da97c61b72b45ebda6112aae9b1efb000000000000000000000000000000,will-recursion-default-before-2028,Will Recursion default before 2028?,2028-01-31T04:59:00Z,0
 3677,0x010a9ee3dcca9cc662ea9ff9f7f43b6cc8000000000000000000000000000000,cs2-wbta-saw2-2026-12-18,Counter-Strike: WBT Academy vs SAW (BO3) - Roman Imperium Cup Playoffs,2026-12-18T23:00:00Z,0
+3678,0x0199f61a2b694eb69e266c53ad8e4ec186000000000000000000000000000000,atp-gulin-gadamau-2026-12-18,Guanzate: Svyatoslav Gulin vs Buvaysar Gadamauri,2026-12-25T09:00:00Z,0
+3679,0x01864c54ecbf951f523d6c77877b2db4f0000000000000000000000000000000,wta-pigato-minnen-2026-12-18,Limoges: Lisa Pigato vs Greet Minnen,2026-12-25T09:00:00Z,0
+3680,0x02854b697d77f0932dda16dc90645197e3008000000000000000000000000500,will-santa-deliver-between-8400000000-and-8500000000-gifts-for-christmas-2026,"Will Santa deliver between 8,400,000,000 and 8,500,000,000 gifts for Christmas 2026?",2026-12-26T04:59:00Z,1
