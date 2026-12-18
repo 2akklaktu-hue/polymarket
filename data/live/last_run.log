@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 70
-подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 70 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
-  слабый   ДА  15.0¢ рынок 14.9% | ИИ 4.0% (low) -> оценка 13.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Russia announce a new forced mobilization by December 31, 2026?
-  слабый   ДА   7.1¢ рынок  7.1% | ИИ 8.5% (medium) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+живых рынков: 2096 | дешёвых исходов: 69
+подтверждения собраны по 9 исходам
+  ИИ: 6.0% (medium) при цене 6.3¢ — Will "Dune: Part Three" Opening Weekend Box Office be less t [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Превью в четверг дали $17–19 млн; при типичном множителе 4–6× это даёт $68–114 млн на 3‑дневные выходные, что делает порог $70 млн достижимы
+ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
+оценено: 69 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
   слабый   ДА  14.4¢ рынок 14.2% | ИИ 8.0% (low) -> оценка 13.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА  11.0¢ рынок 10.6% | ИИ 10.0% (low) -> оценка 10.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
+  слабый   ДА   7.0¢ рынок  6.9% | ИИ 8.5% (medium) -> оценка 7.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 11.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
-  слабый   ДА   5.1¢ рынок  4.9% | ИИ 5.0% (medium) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
+  слабый   ДА  11.1¢ рынок 10.5% | ИИ 14.5% (low) -> оценка 11.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Magdalena Andersson announced resignation or removal by December 31, 2
+  слабый   ДА   5.5¢ рынок  5.2% | ИИ 5.0% (medium) -> оценка 5.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
+  слабый   НЕТ  9.0¢ рынок  8.5% | ИИ 0.0% (high) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia x Ukraine prisoner exchange by January 31, 2027?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 39
