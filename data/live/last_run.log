@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 66
-подтверждения собраны по 11 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 66 | сильных: 0 | средних: 0 | ждут ИИ: 1 | ждут повтора: 1 | с оценкой ИИ: 15
-  средний  ДА   3.8¢ рынок  3.6% | ИИ 5.5% (low) -> оценка 3.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Howard Lutnick leave the Trump administration before 2027?
-  средний  ДА   4.2¢ рынок  4.2% | ИИ 8.5% (medium) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт оценки ИИ) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА  14.6¢ рынок 14.3% | ИИ 8.0% (low) -> оценка 13.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА   4.5¢ рынок  4.3% | ИИ 5.5% (low) -> оценка 4.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
+живых рынков: 2100 | дешёвых исходов: 60
+подтверждения собраны по 8 исходам
+  ИИ: 5.0% (medium) при цене 5.9¢ — Pete Hegseth out as Secretary of Defense by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок Polymarket даёт 5,5% на уход к 31 декабря; Манifold по тому же сроку оценивает шанс ухода в 3% (97% что останется); крупные покупатели
+ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
+оценено: 60 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
+  слабый   ДА   7.1¢ рынок  7.1% | ИИ 8.5% (medium) -> оценка 7.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА  14.4¢ рынок 14.2% | ИИ 8.0% (low) -> оценка 13.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Hamas agree to disarm by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 11.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
-  слабый   ДА  10.0¢ рынок  9.5% | ИИ 12.0% (medium) -> оценка 10.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will 7 or more Jensen Huang affairs be reported by December 31?
+  слабый   ДА   5.8¢ рынок  5.5% | ИИ 5.5% (low) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
+  слабый   ДА  11.1¢ рынок 10.5% | ИИ 14.5% (low) -> оценка 11.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Magdalena Andersson announced resignation or removal by December 31, 2
+  слабый   НЕТ  9.0¢ рынок  8.5% | ИИ 0.0% (high) -> оценка 4.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia x Ukraine prisoner exchange by January 31, 2027?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 41
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
