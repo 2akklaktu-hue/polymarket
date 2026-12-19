@@ -3705,3 +3705,7 @@ id,cid,slug,question,end,neg
 3704,0x019dce34ad2e64947f8b709ea0ef6471a0000000000000000000000000000000,bitcoin-above-48k-on-december-19-2026,"Will the price of Bitcoin be above $48,000 on December 19?",2026-12-19T17:00:00Z,0
 3705,0x0d6b14929d0fff23fa6ce1882379346fac06480c27aef9f16b22565428ba20a8,will-fjord-win-best-picture-at-the-99th-academy-awards-20260727174029849,Will Fjord win Best Picture at the 99th Academy Awards?,2027-03-14T23:59:00Z,1
 3706,0x02fd4076a5e774d7272181da7e12538d61000300000000000000000000000000,lal-bar-rso-2026-12-19-bar,Will FC Barcelona win on 2026-12-19?,2026-12-19T20:00:00Z,1
+3707,0x0153480d6a3000b3a2475d69d4d969b729000000000000000000000000000000,bitcoin-above-46k-on-december-20-2026,"Will the price of Bitcoin be above $46,000 on December 20?",2026-12-20T17:00:00Z,0
+3708,0x01432e50df9c1fe210c9325e8607669244000000000000000000000000000000,bitcoin-above-48k-on-december-20-2026,"Will the price of Bitcoin be above $48,000 on December 20?",2026-12-20T17:00:00Z,0
+3709,0x01f30ad94dcecb6c59be98321f69f56302000000000000000000000000000000,ethereum-above-1600-on-december-19-2026,"Will the price of Ethereum be above $1,600 on December 19?",2026-12-19T17:00:00Z,0
+3710,0x029e890a4239d078a2dcf6e479201bfafd000a00000000000000000000000500,elon-musk-of-tweets-december-17-december-19-2026-140-164,"Will Elon Musk post 140-164 tweets from December 17 to December 19, 2026?",2026-12-19T17:00:00Z,1
