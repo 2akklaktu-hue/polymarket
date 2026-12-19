@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 65
-подтверждения собраны по 5 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 65 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
-  слабый   ДА   8.1¢ рынок  8.1% | ИИ 8.0% (low) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
-  слабый   ДА   8.3¢ рынок  8.2% | ИИ 11.0% (medium) -> оценка 9.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+живых рынков: 2100 | дешёвых исходов: 56
+подтверждения собраны по 10 исходам
+  ИИ: 8.5% (low) при цене 9.1¢ — Marco Rubio out as Secretary of State by January 31, 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рыночная цена 8.5% согласуется с другими площадками: к 31 декабря Manifold даёт 1.1% на уход, Polymarket — 1.9%; к 15 апреля Kalshi — 36.5%.
+ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
+оценено: 56 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+  слабый   ДА   8.5¢ рынок  8.3% | ИИ 11.0% (medium) -> оценка 9.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   4.7¢ рынок  4.7% | ИИ 12.0% (low) -> оценка 5.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US federal government take a stake in NVIDIA Corporation?
+  слабый   ДА   9.0¢ рынок  8.8% | ИИ 7.5% (medium) -> оценка 8.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 11.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
   слабый   ДА   4.6¢ рынок  4.5% | ИИ 5.0% (medium) -> оценка 4.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
-  слабый   ДА   9.0¢ рынок  8.5% | ИИ 7.5% (medium) -> оценка 8.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
+  слабый   НЕТ 10.0¢ рынок  9.5% | ИИ 0.0% (high) -> оценка 5.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Russia x Ukraine prisoner exchange by January 31, 2027?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 30
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 37
