@@ -3714,3 +3714,5 @@ id,cid,slug,question,end,neg
 3713,0x01c873132712f84066a8658a0af15f2630000000000000000000000000000000,cricbbl-sth-sys-2026-12-19,Big Bash League: Sydney Thunder vs Sydney Sixers,2026-12-26T08:15:00Z,0
 3714,0x0164fa295cd761c18006338ff5d6b76992000000000000000000000000000000,will-reflection-default-before-2028-1,Will Reflection default before 2028?,2028-01-31T04:59:00Z,0
 3715,0x029e890a4239d078a2dcf6e479201bfafd000a00000000000000000000000600,elon-musk-of-tweets-december-17-december-19-2026-165-189,"Will Elon Musk post 165-189 tweets from December 17 to December 19, 2026?",2026-12-19T17:00:00Z,1
+3716,0x016ed4a22c0dbe0c78472f7b6e49ed53dc000000000000000000000000000000,will-core-scientific-default-before-2028-1,Will Core Scientific default before 2028?,2028-01-31T04:59:00Z,0
+3717,0xaf4dde07022a866ad90b46c6bbaadd65eb1bca0e29f6c10f9e34440357c49d5c,will-grok-5-be-released-by-december-31-2026-20260710195520922-353-996,"Will Grok 5 be released by December 31, 2026?",2027-01-01T04:59:00Z,0
