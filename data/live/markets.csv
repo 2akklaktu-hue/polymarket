@@ -3724,3 +3724,5 @@ id,cid,slug,question,end,neg
 3723,0x014e0e416e90a2f85af1ebfdbf4f70c094000000000000000000000000000000,will-cohere-default-before-2028,Will Cohere default before 2028?,2028-01-31T04:59:00Z,0
 3724,0x98b3d7fd5143e99c1d4f598725ddd8ee99b34c128177419b24387abfbeab4969,will-anthropic-ant-q4-revenue-be-above-23b,Will Anthropic (ANT) Q4 revenue be above $23B?,2027-02-26T23:00:00Z,0
 3725,0x01b8eff0134dfde13db96a9ac505017a84000000000000000000000000000000,ethereum-above-1500-on-december-20-2026,"Will the price of Ethereum be above $1,500 on December 20?",2026-12-20T17:00:00Z,0
+3726,0x02854b697d77f0932dda16dc90645197e3008000000000000000000000000000,will-santa-deliver-fewer-than-8000000000-gifts-for-christmas-2026,"Will Santa deliver fewer than 8,000,000,000 gifts for Christmas 2026?",2026-12-26T04:59:00Z,1
+3727,0x017ad8b78fe972b9228ace9b30b8abfeb5000000000000000000000000000000,crint-ind-lka-2026-12-19,Sri Lanka Tour of India ODIs: India vs Sri Lanka,2026-12-26T08:30:00Z,0
