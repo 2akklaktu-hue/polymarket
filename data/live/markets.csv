@@ -3720,3 +3720,6 @@ id,cid,slug,question,end,neg
 3719,0x02536cc93c0a469d51ae434c4f4b2082f8000300000000000000000000000000,sea-rom-juv-2026-12-19-rom,Will AS Roma win on 2026-12-19?,2026-12-19T19:45:00Z,1
 3720,0x01d747c439a6f6576c96dacc88ec149e41000000000000000000000000000000,will-bitcoin-dip-to-30k-in-december-2026,"Will Bitcoin dip to $30,000 in December?",2027-01-01T05:00:00Z,0
 3721,0x01bb6acd178044e68d28d0babfbb85a9cf000000000000000000000000000000,will-together-ai-default-before-2028-1,Will Together AI default before 2028?,2028-01-31T04:59:00Z,0
+3722,0x01b14a7ac5d78dd4f374caedb3125b7927000000000000000000000000000000,atp-sharipo-trotter-2026-12-19,Nonthaburi 4: Marat Sharipov vs James Kent Trotter,2026-12-26T06:30:00Z,0
+3723,0x014e0e416e90a2f85af1ebfdbf4f70c094000000000000000000000000000000,will-cohere-default-before-2028,Will Cohere default before 2028?,2028-01-31T04:59:00Z,0
+3724,0x98b3d7fd5143e99c1d4f598725ddd8ee99b34c128177419b24387abfbeab4969,will-anthropic-ant-q4-revenue-be-above-23b,Will Anthropic (ANT) Q4 revenue be above $23B?,2027-02-26T23:00:00Z,0
