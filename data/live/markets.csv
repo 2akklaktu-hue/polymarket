@@ -3732,3 +3732,9 @@ id,cid,slug,question,end,neg
 3731,0x4c7fbc4b5a4b1d772fccbe22d108e5e57461e326014554ef5f8e63b743ad3698,h100-average-rental-price-in-january-2027-above-2pt50,Will the average Ornn H100 rental price in January 2027 be above $2.50?,2027-02-01T04:59:00Z,0
 3732,0x01ffe8d04e7f00a7900fe0a23bef297ea0000000000000000000000000000000,bkcba-gua-bei2-2026-12-19,Guangdong Southern Tigers vs. Beijing Royal Fighters,2026-12-26T11:35:00Z,0
 3733,0x01c232b1284ab3267db4868b690ba696a9000000000000000000000000000000,atp-travagl-gulin-2026-12-19,Guanzate: Stefano Travaglia vs Svyatoslav Gulin,2026-12-26T10:00:00Z,0
+3734,0x4cdf253f75bb475e60c6188733fcf09efc13619462367c757b430dfb571cd4c2,will-chicago-bulls-win-the-2027-nba-finals,Will Chicago Bulls win the 2027 NBA Finals?,2027-07-01T03:59:00Z,1
+3735,0x01058754a5ccaf8f44c3894790b7a49c9c000000000000000000000000000000,wta-alexand-zhang-2026-12-19,Limoges: Ekaterina Alexandrova vs Shuai Zhang,2026-12-26T15:30:00Z,0
+3736,0x0153f36bfa13719a279b99d3212b6d500f000000000000000000000000000000,will-coreweave-default-before-2028-1,Will CoreWeave default before 2028?,2028-01-31T04:59:00Z,0
+3737,0x016d19587c4e7b37cae0438d33e9a35ccd000000000000000000000000000000,will-applied-digital-default-before-2028-1,Will Applied Digital default before 2028?,2028-01-31T04:59:00Z,0
+3738,0x01f673ab999d9bf64e988dd85a37ccbe74000000000000000000000000000000,atp-kicker-fuente-2026-12-19,Blumenau: Nicolas Kicker vs Santiago De La Fuente,2026-12-26T16:00:00Z,0
+3739,0x0144369ddaf764662dd63f272585e1923b000000000000000000000000000000,will-mistral-ai-default-before-2028,Will Mistral AI default before 2028?,2028-01-31T04:59:00Z,0
