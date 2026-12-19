@@ -1,14 +1,12 @@
-живых рынков: 2100 | дешёвых исходов: 59
-подтверждения собраны по 8 исходам
-  ИИ: 3.4% (low) при цене 3.5¢ — Will Howard Lutnick leave the Trump administration before 20 [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс ухода Латника в 3,4%; новости показывают сенатское расследование, но поддержку Трампа, а крупные игроки ставят на его о
+живых рынков: 2099 | дешёвых исходов: 60
+подтверждения собраны по 4 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 59 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 18
-  средний  ДА   3.5¢ рынок  3.4% | ИИ 3.4% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Howard Lutnick leave the Trump administration before 2027?
+оценено: 60 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+  средний  ДА   3.5¢ рынок  3.4% | ИИ 3.4% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Howard Lutnick leave the Trump administration before 2027?
   слабый   ДА  10.1¢ рынок  9.5% | ИИ 9.0% (medium) -> оценка 9.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Alice Huang be federally charged by December 31, 2026?
-  слабый   ДА   5.7¢ рынок  5.5% | ИИ 12.0% (low) -> оценка 6.5% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US federal government take a stake in NVIDIA Corporation?
-  слабый   ДА   5.0¢ рынок  5.0% | ИИ 5.0% (medium) -> оценка 5.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
+  слабый   ДА   5.9¢ рынок  5.7% | ИИ 12.0% (low) -> оценка 6.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US federal government take a stake in NVIDIA Corporation?
+  слабый   ДА   5.4¢ рынок  5.2% | ИИ 5.0% (medium) -> оценка 5.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 11.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
   слабый   ДА   6.0¢ рынок  5.8% | ИИ 9.0% (low) -> оценка 6.2% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 35
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 30
