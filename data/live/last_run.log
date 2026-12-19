@@ -1,12 +1,14 @@
-живых рынков: 2100 | дешёвых исходов: 68
+живых рынков: 2099 | дешёвых исходов: 69
 подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 68 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+  ИИ: 2.0% (medium) при цене 5.4¢ — Will the U.S. invade Cuba in 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс в 5,2%, но новости говорят только о планировании и риторике, а не о начале вторжения; осталось 13 дней, а крупные игрок
+ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
+оценено: 69 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
   слабый   ДА   8.4¢ рынок  8.3% | ИИ 11.0% (medium) -> оценка 9.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   9.2¢ рынок  9.1% | ИИ 8.0% (low) -> оценка 8.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
   слабый   ДА   8.2¢ рынок  8.0% | ИИ 12.0% (medium) -> оценка 9.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will 7 or more Jensen Huang affairs be reported by December 31?
+  слабый   ДА   5.4¢ рынок  5.2% | ИИ 2.0% (medium) -> оценка 4.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
   слабый   ДА   9.5¢ рынок  9.2% | ИИ 7.5% (medium) -> оценка 8.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 11.0% (low) -> оценка 12.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
-  слабый   ДА   4.8¢ рынок  4.7% | ИИ 5.0% (medium) -> оценка 4.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
