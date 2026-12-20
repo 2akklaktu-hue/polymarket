@@ -1,12 +1,15 @@
-живых рынков: 2100 | дешёвых исходов: 59
-подтверждения собраны по 9 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 59 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
-  слабый   ДА  10.0¢ рынок  9.8% | ИИ 11.0% (medium) -> оценка 10.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   6.2¢ рынок  6.1% | ИИ 6.3% (low) -> оценка 6.1% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+живых рынков: 2100 | дешёвых исходов: 55
+подтверждения собраны по 6 исходам
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (400: Provider returned error)
+  ИИ: 5.0% (low) при цене 5.0¢ — Will Alice Huang be federally charged by December 31, 2026? [nvidia/nemotron-3.5-super-vl:free]
+      Цена рынка уже учитывает слухи о возможном indictment, но официального обвинения ещё нет, осталось всего 12 дней.
+ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
+оценено: 55 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 17
+  средний  ДА   5.0¢ рынок  4.5% | ИИ 5.0% (low) -> оценка 4.6% [nvidia/nemotron-3.5-super-vl:free] | venue (ждёт повтора) | Will Alice Huang be federally charged by December 31, 2026?
+  слабый   ДА   9.9¢ рынок  9.8% | ИИ 11.0% (medium) -> оценка 10.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   5.8¢ рынок  5.7% | ИИ 6.3% (low) -> оценка 5.7% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
   слабый   ДА  13.4¢ рынок 13.1% | ИИ 10.0% (low) -> оценка 12.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
   слабый   ДА  12.0¢ рынок 11.5% | ИИ 11.0% (low) -> оценка 11.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US announces end of Iranian blockade by January 31, 2027?
   слабый   ДА   5.5¢ рынок  5.3% | ИИ 9.0% (low) -> оценка 5.8% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
-  слабый   НЕТ  8.7¢ рынок  8.2% | ИИ 5.0% (medium) -> оценка 7.2% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (ИИ против) | Will Nvidia’s market capitalization be less than $4.00T at the end of 
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 32
