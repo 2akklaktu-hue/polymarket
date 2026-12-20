@@ -1,15 +1,13 @@
-живых рынков: 2100 | дешёвых исходов: 56
-подтверждения собраны по 7 исходам
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (400: Provider returned error)
-  ИИ: 9.0% (high) при цене 9.9¢ — Will Spider-Man: Brand New Day have the best domestic openin [nvidia/nemotron-3.5-super-vl:free]
-      Новости и ставка на том же событии показывают, что Avengers: Doomsday открылся выше Spider-Man: Brand New Day ($365–370 млн против $360 млн)
+живых рынков: 2098 | дешёвых исходов: 58
+подтверждения собраны по 9 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 56 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+оценено: 58 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 18
+  средний  ДА   4.2¢ рынок  3.8% | ИИ 3.4% (low) -> оценка 3.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Howard Lutnick leave the Trump administration before 2027?
   средний  ДА   5.0¢ рынок  4.5% | ИИ 5.0% (low) -> оценка 4.6% [nvidia/nemotron-3.5-super-vl:free] | venue | Will Alice Huang be federally charged by December 31, 2026?
   слабый   ДА   9.2¢ рынок  9.1% | ИИ 9.0% (medium) -> оценка 9.1% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   НЕТ 10.2¢ рынок 10.1% | ИИ 10.0% (low) -> оценка 10.0% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Avengers: Doomsday have the best domestic opening weekend in 2026
   слабый   ДА   9.5¢ рынок  9.3% | ИИ 7.5% (medium) -> оценка 8.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
-  слабый   ДА   6.5¢ рынок  6.3% | ИИ 8.0% (low) -> оценка 6.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
-  слабый   ДА   5.3¢ рынок  5.1% | ИИ 9.0% (low) -> оценка 5.7% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
+  слабый   ДА   6.6¢ рынок  6.4% | ИИ 8.0% (low) -> оценка 6.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
+  слабый   ДА  13.3¢ рынок 12.8% | ИИ 10.0% (low) -> оценка 12.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
+  -> новый средний: ДА 5.0¢ | venue | Will Alice Huang be federally charged by December 31, 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
+сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 34
