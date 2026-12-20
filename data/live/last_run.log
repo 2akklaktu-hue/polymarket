@@ -1,16 +1,15 @@
-живых рынков: 2100 | дешёвых исходов: 63
-подтверждения собраны по 9 исходам
+живых рынков: 2100 | дешёвых исходов: 60
+подтверждения собраны по 10 исходам
   ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (400: Provider returned error)
-  ИИ: 10.0% (low) при цене 11.4¢ — Will Hamas agree to disarm by December 31? [nvidia/nemotron-3.5-super-vl:free]
-      Рыночная цена 10,5% уже отражает отсутствие официального заявления Хамаса о разоружении; новости описывают только израильский план с сроком 
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 63 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 22
-  средний  ДА   3.6¢ рынок  3.4% | ИИ 3.4% (low) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Howard Lutnick leave the Trump administration before 2027?
+  ИИ: 10.2% (low) при цене 11.4¢ — AI lab announces Hadamard conjecture solution in 2026? [nvidia/nemotron-3.5-super-vl:free]
+      Рыночная цена 10.2% близка к ценам на другие гипотезы того же события (3.2–12.2%); в новостях нет объявления о решении именно гипотезы Адама
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 60 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 21
   средний  ДА   5.0¢ рынок  4.5% | ИИ 5.0% (low) -> оценка 4.6% [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Alice Huang be federally charged by December 31, 2026?
-  слабый   ДА  12.3¢ рынок 12.2% | ИИ 10.0% (low) -> оценка 11.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
-  слабый   ДА   5.2¢ рынок  5.1% | ИИ 6.3% (low) -> оценка 5.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   НЕТ  9.9¢ рынок  9.7% | ИИ 10.0% (low) -> оценка 9.8% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Avengers: Doomsday have the best domestic opening weekend in 2026
+  слабый   ДА  11.8¢ рынок 11.6% | ИИ 10.0% (low) -> оценка 11.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
+  слабый   ДА   5.2¢ рынок  5.1% | ИИ 9.0% (low) -> оценка 5.7% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
   слабый   ДА   9.6¢ рынок  9.4% | ИИ 7.5% (medium) -> оценка 8.8% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
-  -> новый средний: ДА 3.6¢ | venue | Will Howard Lutnick leave the Trump administration before 20
+  слабый   ДА   6.6¢ рынок  6.5% | ИИ 6.3% (low) -> оценка 6.4% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   6.6¢ рынок  6.4% | ИИ 8.0% (low) -> оценка 6.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
 
-сигналов: новых и усилившихся 1, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 37
