@@ -3770,3 +3770,5 @@ id,cid,slug,question,end,neg
 3769,0x015d2a4f8a2fba021ec678bb0d99a4a732000000000000000000000000000000,cricbbl-psc-hhu-2026-12-20,Big Bash League: Perth Scorchers vs Hobart Hurricanes,2026-12-27T08:15:00Z,0
 3770,0xc6fb6a7be605f4342836b73676df8b64037c629453b7bc4fa0b9ec5294708dd8,israel-x-iran-ceasefire-continues-through-december-20,Israel x Iran ceasefire continues through December 20?,2026-12-21T04:59:00Z,0
 3771,0x01e316e5a56e02fa8d1e12a5c6e22005b3000000000000000000000000000000,atp-gulin-tabacco-2026-12-20,Guanzate: Svyatoslav Gulin vs Giorgio Tabacco,2026-12-27T13:00:00Z,0
+3772,0x0275ea08b2e5ec5f3fe7a58036a6b828a2000300000000000000000000000000,crint-zaf-gbr-2026-12-17-zaf,Will South Africa win?,2026-12-24T08:00:00Z,1
+3773,0x0275ea08b2e5ec5f3fe7a58036a6b828a2000300000000000000000000000200,crint-zaf-gbr-2026-12-17-gbr,Will England win?,2026-12-24T08:00:00Z,1
