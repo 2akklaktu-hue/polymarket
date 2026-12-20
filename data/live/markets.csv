@@ -3760,3 +3760,7 @@ id,cid,slug,question,end,neg
 3759,0x013b6636913a92d57034dc684839dd18bd000000000000000000000000000000,will-thinking-machines-default-before-2028-1,Will Thinking Machines default before 2028?,2028-01-31T04:59:00Z,0
 3760,0x015304c8d3922f300ccd0623c4cdea0ce6000000000000000000000000000000,nfl-ind-ten-2026-12-20,Colts vs. Titans,2026-12-20T18:00:00Z,0
 3761,0x01beaf87411972a319d2e8729c555a75b5000000000000000000000000000000,will-lambda-default-before-2028-1,Will Lambda default before 2028?,2028-01-31T04:59:00Z,0
+3762,0x01a02ddf5fc23174d55b89010ae4dd0f73000000000000000000000000000000,atp-moriya-sharipo-2026-12-19,Nonthaburi 4: Hiroki Moriya vs Marat Sharipov,2026-12-27T04:00:00Z,0
+3763,0x01e09f3336041a144a98233a6f571a30fa000000000000000000000000000000,bitcoin-above-48k-on-december-21-2026,"Will the price of Bitcoin be above $48,000 on December 21?",2026-12-21T17:00:00Z,0
+3764,0x5bfa38ded369d5a486eee25b8b31312bd53bc0b6dc6ab4dae7d3a4f98fb9e29a,will-anthropic-ant-q4-revenue-be-above-22b,Will Anthropic (ANT) Q4 revenue be above $22B?,2027-02-26T23:00:00Z,0
+3765,0x29bac54c808714e8cd14cb6f3624e7c37540709069cb942264b56b874ec3c0cc,will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2027-meeting,Will the Fed decrease interest rates by 50+ bps after the April 2027 meeting?,2027-04-28T23:59:00Z,1
