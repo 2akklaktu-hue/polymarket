@@ -1,12 +1,16 @@
-живых рынков: 2100 | дешёвых исходов: 57
-подтверждения собраны по 7 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 57 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 21
+живых рынков: 2100 | дешёвых исходов: 63
+подтверждения собраны по 10 исходам
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (400: Provider returned error)
+  ИИ: 4.3% (low) при цене 5.2¢ — AI labs announce 4 Millennium solutions in 2026? [nvidia/nemotron-3.5-super-vl:free]
+      Рынок уже отразил сообщение о одном решении от OpenAI; до 31 декабря осталось 12 дней, и объявление ещё трёх разных задач маловероятно.
+ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
+оценено: 63 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 22
   слабый   ДА   9.1¢ рынок  8.5% | ИИ 9.0% (medium) -> оценка 8.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ИИ против) | Will Alice Huang be federally charged by December 31, 2026?
-  слабый   ДА  10.0¢ рынок 10.0% | ИИ 11.0% (medium) -> оценка 10.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   5.8¢ рынок  5.7% | ИИ 6.0% (low) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade a Latin American country in 2026?
-  слабый   ДА   6.4¢ рынок  6.2% | ИИ 6.3% (low) -> оценка 6.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   6.1¢ рынок  6.0% | ИИ 6.3% (low) -> оценка 6.1% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   9.8¢ рынок  9.7% | ИИ 11.0% (medium) -> оценка 10.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА  12.0¢ рынок 11.7% | ИИ 10.0% (low) -> оценка 11.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
-  слабый   ДА   5.5¢ рынок  5.3% | ИИ 9.0% (low) -> оценка 5.9% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
+  слабый   ДА   5.8¢ рынок  5.7% | ИИ 6.0% (low) -> оценка 5.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade a Latin American country in 2026?
+  слабый   ДА  10.3¢ рынок 10.0% | ИИ 7.5% (medium) -> оценка 9.2% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
+закрылось прошлых сигналов: 2
 
 сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
