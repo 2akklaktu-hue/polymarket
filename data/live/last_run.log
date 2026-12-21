@@ -1,12 +1,15 @@
-живых рынков: 2100 | дешёвых исходов: 63
+живых рынков: 2100 | дешёвых исходов: 60
 подтверждения собраны по 8 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 63 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
-  слабый   ДА   8.0¢ рынок  7.8% | ИИ 9.0% (medium) -> оценка 8.2% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   3.9¢ рынок  3.8% | ИИ 2.0% (medium) -> оценка 3.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
-  слабый   ДА   8.5¢ рынок  8.2% | ИИ 7.5% (medium) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
-  слабый   ДА   4.9¢ рынок  4.8% | ИИ 6.3% (low) -> оценка 5.0% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   ДА   6.0¢ рынок  5.6% | ИИ 10.0% (low) -> оценка 6.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА   3.8¢ рынок  3.5% | ИИ 4.0% (low) -> оценка 3.6% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | AI lab announces P vs NP solution in 2026?
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (400: Provider returned error)
+  ИИ: 11.5% (low) при цене 12.5¢ — Next general-purpose Gemini model released by January 31, 20 [nvidia/nemotron-3.5-super-vl:free]
+      Цена Нет — 11,5%, а в новостях только специализированные модели (Decision 2, Titanium), а не новая универсальная Gemini, поэтому оснований н
+ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
+оценено: 60 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
+  слабый   ДА   4.7¢ рынок  4.7% | ИИ 6.3% (low) -> оценка 4.9% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   8.6¢ рынок  8.3% | ИИ 7.5% (medium) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
+  слабый   ДА   4.1¢ рынок  4.0% | ИИ 2.0% (medium) -> оценка 3.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Will the U.S. invade Cuba in 2026?
+  слабый   ДА   8.5¢ рынок  8.2% | ИИ 9.0% (medium) -> оценка 8.4% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   НЕТ  7.6¢ рынок  7.3% | ИИ 8.1% (low) -> оценка 7.4% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next Claude Opus (5.6+) released by January 31, 2027?
+  слабый   ДА   5.8¢ рынок  5.5% | ИИ 10.0% (low) -> оценка 6.2% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
