@@ -1,13 +1,15 @@
-живых рынков: 2100 | дешёвых исходов: 60
-подтверждения собраны по 12 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 60 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
-  средний  ДА   3.9¢ рынок  3.5% | ИИ 5.0% (low) -> оценка 3.7% [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Alice Huang be federally charged by December 31, 2026?
+живых рынков: 2097 | дешёвых исходов: 57
+подтверждения собраны по 10 исходам
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (400: Provider returned error)
+  ИИ: 3.0% (low) при цене 3.9¢ — Will Alice Huang be federally charged by December 31, 2026? [nvidia/nemotron-3.5-super-vl:free]
+      Рынок даёт «Да» 3%, цена за сутки упала на 5,5 п.п. после заявлений Бланша, что он не знает о ближайших обвинениях, в то время как Лутник ли
+ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
+оценено: 57 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
   слабый   ДА  11.1¢ рынок 11.1% | ИИ 10.0% (low) -> оценка 10.9% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US strike on Cuba by December 31?
-  слабый   ДА   7.4¢ рынок  7.3% | ИИ 10.0% (low) -> оценка 7.7% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА   6.1¢ рынок  6.0% | ИИ 6.3% (low) -> оценка 6.1% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   6.4¢ рынок  6.3% | ИИ 6.3% (low) -> оценка 6.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
   слабый   ДА   9.5¢ рынок  9.2% | ИИ 7.5% (medium) -> оценка 8.7% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
-  слабый   ДА   3.0¢ рынок  2.9% | ИИ 2.8% (low) -> оценка 2.9% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Trump declares election interference national emergency by December 31
-  -> снят: Will Howard Lutnick leave the Trump administration before 20 — подтверждение пропало: оценка бота теперь 3.6%, Kalshi даёт 3.5%, рынок — 3.6%
+  слабый   ДА   6.2¢ рынок  6.0% | ИИ 8.0% (low) -> оценка 6.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
+  слабый   ДА   7.6¢ рынок  7.3% | ИИ 9.0% (high) -> оценка 8.0% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (ИИ против) | Will Spider-Man: Brand New Day have the best domestic opening weekend 
+  слабый   ДА   4.3¢ рынок  4.1% | ИИ 5.0% (medium) -> оценка 4.4% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Pete Hegseth out as Secretary of Defense by December 31?
 
-сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 1 | запросов к Polymarket: 38
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 35
