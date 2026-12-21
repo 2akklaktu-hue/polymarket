@@ -1,16 +1,12 @@
-живых рынков: 2098 | дешёвых исходов: 57
-подтверждения собраны по 8 исходам
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (400: Provider returned error)
-  ИИ: 15.0% (low) при цене 14.0¢ — Will Sheikh Hasina return to Bangladesh by December 31? [nvidia/nemotron-3.5-super-vl:free]
-      Цена рынка уже выросла на новости о возможном возвращении (+5 п.п. за сутки), а схожий рынок на Manifold оценивает исход в 19%, но официальн
+живых рынков: 2100 | дешёвых исходов: 63
+подтверждения собраны по 11 исходам
 ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 57 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
-  слабый   ДА   7.4¢ рынок  7.3% | ИИ 10.0% (low) -> оценка 7.7% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА   8.3¢ рынок  8.2% | ИИ 7.5% (medium) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
+оценено: 63 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
   слабый   ДА   6.1¢ рынок  6.0% | ИИ 8.0% (low) -> оценка 6.3% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
-  слабый   ДА   4.6¢ рынок  4.5% | ИИ 6.3% (low) -> оценка 4.8% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   ДА  14.0¢ рынок 13.5% | ИИ 15.0% (low) -> оценка 13.7% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Sheikh Hasina return to Bangladesh by December 31?
+  слабый   ДА   8.5¢ рынок  8.3% | ИИ 7.5% (medium) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
+  слабый   ДА   6.0¢ рынок  5.8% | ИИ 6.3% (low) -> оценка 5.9% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   3.2¢ рынок  3.1% | ИИ 9.0% (low) -> оценка 4.0% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
+  слабый   ДА  13.0¢ рынок 12.5% | ИИ 15.0% (low) -> оценка 12.9% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Sheikh Hasina return to Bangladesh by December 31?
   слабый   ДА   3.9¢ рынок  3.8% | ИИ 3.0% (low) -> оценка 3.6% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump recognize Somaliland before 2027?
-  -> снят: Will Spider-Man: Brand New Day have the best domestic openin — ИИ не видит запаса: его оценка 4.6%, рынок — 4.7%
 
-сигналов: новых и усилившихся 0, снятых 1 — отправлено | под наблюдением: 0 | запросов к Polymarket: 34
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 38
