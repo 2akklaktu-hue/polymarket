@@ -3797,3 +3797,7 @@ id,cid,slug,question,end,neg
 3796,0xef2074fc235c10b914782a670fa92c04780beb2b0bb4788f359175358096aedc,h200-average-rental-price-in-january-2027-above-4pt50,Will the average Ornn H200 rental price in January 2027 be above $4.50?,2027-02-01T04:59:00Z,0
 3797,0x01312dd60d9b953ec120b08a934e18e389000000000000000000000000000000,bitcoin-above-46k-on-december-21-2026,"Will the price of Bitcoin be above $46,000 on December 21?",2026-12-21T17:00:00Z,0
 3798,0x01bff55fa51bf67bc0fd606c1aeba53ab3000000000000000000000000000000,bitcoin-above-52k-on-december-21-2026,"Will the price of Bitcoin be above $52,000 on December 21?",2026-12-21T17:00:00Z,0
+3799,0x02cdc1e00827e89e53fc1fc64ff3da3179000300000000000000000000000000,crint-aus-nzl-2026-12-16-aus,Will Australia win?,2026-12-24T00:30:00Z,1
+3800,0x02cdc1e00827e89e53fc1fc64ff3da3179000300000000000000000000000100,crint-aus-nzl-2026-12-16-draw,Will the match end in a draw?,2026-12-24T00:30:00Z,1
+3801,0x02cdc1e00827e89e53fc1fc64ff3da3179000300000000000000000000000200,crint-aus-nzl-2026-12-16-nzl,Will New Zealand win?,2026-12-24T00:30:00Z,1
+3802,0x6d7bc67b86b33cccdc92923d821de82f2289cb704abc5d0f7b56b7d67f0e9cbc,will-andy-beshear-announce-a-presidential-run-before-2027,Will Andy Beshear announce a Presidential run before 2027?,2027-01-01T04:59:00Z,0
