@@ -1,12 +1,15 @@
-живых рынков: 2100 | дешёвых исходов: 61
-подтверждения собраны по 4 исходам
-ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
-оценено: 61 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
-  слабый   ДА   4.4¢ рынок  4.3% | ИИ 6.3% (low) -> оценка 4.6% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   ДА   8.7¢ рынок  8.4% | ИИ 7.5% (medium) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
-  слабый   ДА   8.7¢ рынок  8.2% | ИИ 9.0% (medium) -> оценка 8.5% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   4.9¢ рынок  4.6% | ИИ 8.0% (low) -> оценка 5.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by December 31?
-  слабый   ДА   3.8¢ рынок  3.6% | ИИ 9.0% (low) -> оценка 4.4% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
-  слабый   ДА   9.4¢ рынок  8.8% | ИИ 3.5% (low) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
+живых рынков: 2100 | дешёвых исходов: 53
+подтверждения собраны по 9 исходам
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (400: Provider returned error)
+  ИИ: 5.3% (low) при цене 6.2¢ — Will Sebastian Stan be nominated for Best Actor at the 99th  [nvidia/nemotron-3.5-super-vl:free]
+      Рыночная цена 5,3% близка к оценке Kalshi (7,5%), а свежих новостей о реальном претендентстве Стена на номинацию нет, поэтому оценка остаётс
+ИИ (OpenRouter, бесплатные модели): за сутки 11 оценок из 16, бесплатно
+оценено: 53 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+  слабый   ДА   5.6¢ рынок  5.5% | ИИ 6.3% (low) -> оценка 5.7% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   8.7¢ рынок  8.3% | ИИ 7.5% (medium) -> оценка 8.1% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as President of Cuba by December 31?
+  слабый   ДА   3.7¢ рынок  3.6% | ИИ 9.0% (low) -> оценка 4.4% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia x Ukraine ceasefire by December 31, 2026?
+  слабый   ДА   8.6¢ рынок  8.2% | ИИ 9.0% (medium) -> оценка 8.4% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (ИИ против) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   9.3¢ рынок  8.8% | ИИ 3.5% (low) -> оценка 8.0% [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
+  слабый   ДА   3.4¢ рынок  3.1% | ИИ 4.0% (low) -> оценка 3.3% [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | AI lab announces P vs NP solution in 2026?
 
-сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 30
+сигналов: новых и усилившихся 0, снятых 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 33
