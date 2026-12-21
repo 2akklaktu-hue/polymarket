@@ -265,25 +265,60 @@ def _fnum(x) -> float:
         return float("nan")
 
 
-def kalshi(question: str, query: str, n: int = 4) -> list[dict]:
-    """Похожие рынки Kalshi. Вероятность — середина между бидом и аском ДА."""
-    r = _get("https://api.elections.kalshi.com/v1/search/series",
-             {"query": query, "order_by": "querymatch", "page_size": 6})
+KALSHI = "https://api.elections.kalshi.com"
+KALSHI_SPREAD = 0.10      # шире — середина стакана ничего не значит
+
+
+def _kalshi_prices(tickers: list[str]) -> dict[str, dict] | None:
+    """Точные цены рынков Kalshi прямым запросом: тикер -> bid, ask, open.
+
+    Поиск отдаёт цену, округлённую до цента, и местами отстаёт: 22.12 из 91
+    рынка разошлись 12 (Lutnick — 2¢/3¢ в поиске и 2.7¢/3.1¢ на самом рынке).
+    Для исхода по 3–5¢ это разница между сигналом и его отсутствием.
+    None — запрос не удался.
+    """
+    if not tickers:
+        return {}
+    r = _get(f"{KALSHI}/trade-api/v2/markets",
+             {"tickers": ",".join(tickers), "limit": 100})
     if r is None:
-        return []
+        return None
     try:
-        page = r.json().get("current_page") or []
+        rows = r.json().get("markets") or []
     except ValueError:
-        return []
+        return None
+    return {str(m.get("ticker")): {
+        "bid": _fnum(m.get("yes_bid_dollars")), "ask": _fnum(m.get("yes_ask_dollars")),
+        "open": str(m.get("status") or "active") in ("active", "open"),
+    } for m in rows}
+
+
+def kalshi(question: str, query: str, n: int = 4,
+           keep: list[dict] | None = None) -> list[dict] | None:
+    """Похожие рынки Kalshi. Вероятность — середина между бидом и аском ДА.
+
+    keep — уже опознанные рынки (их выбрал ИИ в прошлый раз): они остаются в
+    ответе, даже если поиск их сейчас не выдал, но цена у них всегда свежая.
+    None — Kalshi не ответил. Это не то же самое, что «похожих рынков нет»:
+    по сбою связи снимать сигнал не за что.
+    """
+    r = _get(f"{KALSHI}/v1/search/series",
+             {"query": query, "order_by": "querymatch", "page_size": 6})
+    page = None
+    if r is not None:
+        try:
+            page = r.json().get("current_page") or []
+        except ValueError:
+            page = None
     out = []
-    for ev in page:
+    for ev in page or []:
         title = str(ev.get("event_title") or ev.get("series_title") or "")
         sub = str(ev.get("event_subtitle") or "")
         series = str(ev.get("series_ticker") or "")
         for mk in ev.get("markets") or []:
             bid = _fnum(mk.get("yes_bid_dollars"))
             ask = _fnum(mk.get("yes_ask_dollars"))
-            if not (bid == bid and ask == ask) or ask <= 0 or (ask - bid) > 0.10:
+            if not (bid == bid and ask == ask) or ask <= 0 or (ask - bid) > KALSHI_SPREAD:
                 continue                 # пустой или слишком широкий стакан
             name = " — ".join(x for x in (title, str(mk.get("yes_subtitle") or ""),
                                            sub) if x)
@@ -292,10 +327,28 @@ def kalshi(question: str, query: str, n: int = 4) -> list[dict]:
                 "bid": bid, "ask": ask,
                 "close": str(mk.get("close_ts") or "")[:10],
                 "url": f"https://kalshi.com/markets/{series.lower()}",
+                "ticker": str(mk.get("ticker") or ""),
                 "sim": similarity(question, name),
             })
     out.sort(key=lambda x: -x["sim"])
-    return out[:n]
+    out = out[:n]
+    have = {x["ticker"] for x in out}
+    kept = [dict(x) for x in keep or [] if x.get("ticker") and x["ticker"] not in have]
+    prices = _kalshi_prices([x["ticker"] for x in out + kept if x["ticker"]])
+    if page is None and not (kept and prices):
+        return None
+    rows = []
+    for x in out + kept:
+        p = (prices or {}).get(x["ticker"])
+        if p is None:
+            if x["ticker"] in have:
+                rows.append(x)           # точной цены нет — остаётся цена из поиска
+            continue                     # а у сохранённого рынка она старая: не берём
+        if not p["open"] or not (p["bid"] == p["bid"] and p["ask"] == p["ask"]) \
+                or p["ask"] <= 0 or p["ask"] - p["bid"] > KALSHI_SPREAD:
+            continue
+        rows.append(dict(x, bid=p["bid"], ask=p["ask"], prob=(p["bid"] + p["ask"]) / 2.0))
+    return rows
 
 
 def manifold(question: str, query: str, n: int = 2) -> list[dict]:
@@ -327,17 +380,21 @@ def manifold(question: str, query: str, n: int = 2) -> list[dict]:
     return out[:n]
 
 
-def venues(question: str, query: str) -> list[dict]:
+def venues(question: str, query: str,
+           keep: list[dict] | None = None) -> tuple[list[dict], bool]:
     """Кандидаты на «тот же исход» с других площадок, от похожих к непохожим.
+
+    Возвращает (рынки, ответил ли Kalshi). keep — см. kalshi().
 
     Совпадение слов ещё не значит совпадения условий: срок и порог решают
     всё («до 30 ноября» и «до конца года» — разные ставки). Окончательно
     это проверяет ИИ; без него используется только грубый порог похожести.
     """
-    rows = kalshi(question, query) + manifold(question, query)
+    k = kalshi(question, query, keep=keep)
+    rows = (k or []) + manifold(question, query)
     rows = [r for r in rows if r["sim"] >= 0.25]
     rows.sort(key=lambda r: -r["sim"])
-    return rows[:6]
+    return rows[:8], k is not None
 
 
 # ------------------------------------------------------------ крупные игроки
@@ -384,12 +441,13 @@ def whales(api: Api, cid: str, cheap_is_yes: bool, cache: dict,
     и забрал цену из стакана, — это и есть «кто-то решил, что надо брать».
     """
     out = {"for_usd": 0.0, "against_usd": 0.0, "n_for": 0, "n_against": 0,
-           "smart_for": [], "smart_against": []}
+           "smart_for": [], "smart_against": [], "ok": True}
     try:
         j = api.get(f"{DATA}/v2/trades",
                     {"condition": cid, "limit": 200, "filter_type": "CASH",
                      "filter_amount": min_usd})
     except ApiError:
+        out["ok"] = False                # не «никто не покупал», а «не знаем»
         return out
     since = time.time() - hours * 3600.0
     by_wallet: dict[str, dict] = {}

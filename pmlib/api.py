@@ -147,6 +147,29 @@ class ApiError(RuntimeError):
     pass
 
 
+def fetch_open(api: Api, cids: list[str]) -> tuple[list[dict], set[str]]:
+    """Открытые рынки по conditionId: (рынки, cid, которые проверить не удалось).
+
+    Общий список gamma ограничен ~2100 рынками, и присланный сигнал, у
+    которого просел оборот, из него выпадал. Бот принимал это за закрытие:
+    26.11–04.12 четыре сообщения «рынок закрылся» из 37 снятий были ложными —
+    все четыре рынка торговались дальше. Без closed=true gamma отдаёт по
+    condition_ids только открытые рынки: чего нет в ответе, то закрыто.
+    """
+    out: list[dict] = []
+    unsure: set[str] = set()
+    for i in range(0, len(cids), 20):
+        part = cids[i:i + 20]
+        try:
+            got = api.get(f"{GAMMA}/markets",
+                          [("condition_ids", x) for x in part] + [("limit", 50)])
+        except ApiError:
+            unsure.update(part)          # не знаем — значит, и снимать не за что
+            continue
+        out += [m for m in got or [] if not m.get("closed")]
+    return out, unsure
+
+
 def jsonl_write(path: Path, rows: list[dict]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:

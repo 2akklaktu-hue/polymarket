@@ -6,8 +6,10 @@
 #   22_longshots.py — ищет исходы по 3-15 центов, про которые новости, другие
 #                     площадки или крупные игроки говорят, что шанс выше цены.
 #                     Сильный и средний сигнал шлёт сразу, как и поправку
-#                     к нему (усилился, снят); раз в сутки — сводку до трёх
-#                     действующих сигналов (нет таких — одна строка).
+#                     к нему (усилился, новых покупок не делать) и итог после
+#                     закрытия рынка; раз в сутки — сводку до трёх действующих
+#                     сигналов со счётом по прошлым.
+# Если прогон упал, 23_alarm.py пишет об этом в Telegram, не чаще раза в 12 часов.
 #
 # Раз в час прогон идёт не по расписанию ниже, а по будильнику — заданию next
 # в конце этого файла.
@@ -23,8 +25,9 @@
 #   вкладка Secrets:
 #     TELEGRAM_BOT_TOKEN  — токен от @BotFather
 #     TELEGRAM_CHAT_ID    — печатает scripts/setup_telegram.py
-#     OPENROUTER_API_KEY  — ключ openrouter.ai: новости оценивает бесплатная
-#                           модель (50 запросов в сутки без оплаты)
+#     OPENROUTER_API_KEY  — ключ openrouter.ai: бесплатная модель сверяет рынки
+#                           Kalshi и пересказывает новости (50 запросов в сутки
+#                           без оплаты)
 #     ANTHROPIC_API_KEY   — ключ Claude, платно; если задан, используется он
 #     Оба ключа необязательны: без них работают только площадки и игроки,
 #     а новости прикладываются заголовками без оценки.
@@ -103,6 +106,7 @@ jobs:
         run: python scripts/20_snapshot.py
 
       - name: Дешёвые исходы
+        if: ${{ !cancelled() }}   # сбой снимка — не повод пропускать сигналы
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -158,6 +162,15 @@ jobs:
             git reset --hard "origin/${{ github.ref_name }}"
             echo "! снимок пропущен: в origin уже есть более свежий коммит"
           fi
+
+      # До сохранения состояния: в нём отметка, когда о сбое уже сообщалось.
+      - name: Сообщить о сбое
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 scripts/23_alarm.py
 
       - name: Сохранить состояние
         if: always()

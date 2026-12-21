@@ -1,0 +1,404 @@
+"""Правила бота: что считается сигналом, что уходит в Telegram, что в журнал.
+
+Запуск: python -m unittest discover -s tests
+Сеть не нужна: Polymarket, Kalshi, ИИ и Telegram подменены.
+"""
+from __future__ import annotations
+
+import contextlib
+import csv
+import io
+import json
+import re
+import sys
+import tempfile
+import time
+import unittest
+from importlib import import_module
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
+from pmlib import sources  # noqa: E402
+
+L = import_module("22_longshots")
+SNAP = import_module("20_snapshot")
+ALARM = import_module("23_alarm")
+
+Q = "Will Howard Lutnick leave the Trump administration before 2027?"
+TITLE = "Who will leave the Trump administration before 2027? — Howard Lutnick"
+
+
+def iso(days: float) -> str:
+    return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() + days * 86400))
+
+
+def market(cid="0x1", q=Q, bid=0.045, ask=0.05, days=20.0, vol=5000.0, eid="e1", **k) -> dict:
+    return dict({"conditionId": cid, "question": q, "bestBid": bid, "bestAsk": ask,
+                 "enableOrderBook": True, "acceptingOrders": True,
+                 "outcomes": '["Yes", "No"]', "endDate": iso(days), "volume24hr": vol,
+                 "volume1wk": vol * 7, "feeSchedule": {"rate": 0.04}, "slug": "s",
+                 "orderMinSize": 5, "events": [{"id": eid, "slug": "ev"}]}, **k)
+
+
+def row(prob=0.09, title=TITLE, ticker="KX-HLUT", days=20.0, **k) -> dict:
+    return dict({"venue": "Kalshi", "title": title, "prob": prob, "bid": prob - 0.005,
+                 "ask": prob + 0.005, "close": iso(days)[:10], "url": "u",
+                 "ticker": ticker, "sim": 0.9}, **k)
+
+
+def whales(usd=0.0, against=0.0) -> dict:
+    who = lambda x: [{"who": "w", "pnl": 9000, "usd": x}] if x else []  # noqa: E731
+    return {"for_usd": usd, "against_usd": against, "n_for": int(usd > 0),
+            "n_against": int(against > 0), "smart_for": who(usd),
+            "smart_against": who(against), "ok": True}
+
+
+def evidence(venues=(), w=None, ok=True) -> dict:
+    return {"ts": time.time(), "news": [], "venues": list(venues),
+            "whales": w or whales(), "ok": ok}
+
+
+def opinion(p=0.05, venue=None, side_prob=-1.0, conf="medium", age_h=0.0, cost=0.0519) -> dict:
+    return {"p": p, "confidence": conf, "news_relevant": True, "venue": venue,
+            "venue_side_prob": side_prob, "reason": "Министр остаётся на посту.",
+            "risk": "Отставки может не быть.", "model": "m", "usd": 0.0,
+            "ts": time.time() - age_h * 3600, "cost": cost}
+
+
+def cand(**k) -> dict:
+    return L.select([market(**k)], time.time())[0]
+
+
+def plain(text: str) -> str:
+    return re.sub(r"<[^>]+>", "", text)
+
+
+class Rules(unittest.TestCase):
+    def test_ai_probability_never_votes(self):
+        """22.12: 95% от ИИ и один кошелёк давали «сильный, оценка 44%»."""
+        c = cand()
+        for p in (0.01, 0.95):
+            a = L.assess(c, evidence(w=whales(900)), opinion(p, conf="high"))
+            self.assertEqual((a["level"], a["sources"], a["guide"]), (1, "whales", None))
+        self.assertEqual(L.assess(c, evidence(), opinion(0.95, conf="high"))["level"], 0)
+
+    def test_kalshi_and_wallets_make_strong(self):
+        v = row(0.09)
+        a = L.assess(cand(), evidence([v], whales(900)), opinion(0.01, v, 0.09))
+        self.assertEqual((a["level"], a["sources"]), (2, "venue+whales"))
+        self.assertAlmostEqual(a["guide"], 0.09)
+
+    def test_kalshi_price_is_fresh_not_from_ai_record(self):
+        old, c = row(0.10), cand()
+        ai = opinion(0.05, old, 0.10)
+        self.assertEqual(L.assess(c, evidence([row(0.055)]), ai)["level"], 0)
+        self.assertEqual(L.assess(c, evidence([]), ai)["pv"], None)
+        # тот же тикер под другим названием — тот же рынок
+        self.assertEqual(L.assess(c, evidence([row(0.09, title="x")]), ai)["level"], 1)
+
+    def test_other_person_is_not_the_same_question(self):
+        v = row(0.09, title=TITLE.replace("Howard Lutnick", "Kash Patel"))
+        self.assertEqual(L.assess(cand(), evidence([v]), None)["level"], 0)
+        self.assertFalse(L.maybe_match(cand(), evidence([v])))
+        self.assertTrue(L.maybe_match(cand(), evidence([row(0.09)])))
+
+    def test_level_filter(self):
+        bad = ["Will Nvidia’s market capitalization be between $4.00T and $4.50T?",
+               "Will \"Avengers\" Opening Weekend Box Office be between $300m and $320m?",
+               "Nvidia market cap above 4T?", "Will CPI MoM be 0.3% or lower?",
+               "Will \"X\" be the #2 US Netflix movie this week?",
+               "Will the Ornn H200 Index be between $6.00 and $6.50 on December 31, 2026?",
+               "Will the Fear & Greed Index be between 66 and 75 on February 26?",
+               "Will the total domestic gross for \"X\" be between $300M and $320M by May 1?"]
+        good = [Q, "Will X resign between January 5 and January 10?",
+                "Will there be a deal between 5 January and 10 January?", "Will the Fed increase interest rates by 25 bps after the January meeting?",
+                "Russia x Ukraine ceasefire agreement by March 31?"]
+        for q in bad:
+            self.assertTrue(L._PRICE_LEVEL.search(q), q)
+        for q in good:
+            self.assertFalse(L._PRICE_LEVEL.search(q), q)
+
+    def test_term_up_to_120_days(self):
+        got = [bool(L.select([market(days=d)], time.time())) for d in (0.5, 5, 100, 130)]
+        self.assertEqual(got, [False, True, True, False])
+        self.assertEqual(L.WINDOWS[0][1], L.WINDOWS[1][0])
+        self.assertEqual(L.WINDOWS[-1][1], L.MAX_DAYS)
+
+
+class Texts(unittest.TestCase):
+    def test_signal_text(self):
+        c, v = cand(days=100.0), row(0.09)
+        ai = opinion(0.73, v, 0.09)
+        t = plain(L.signal_message(c, evidence([v]), ai, L.assess(c, evidence([v]), ai),
+                                   time.time()))
+        self.assertIn("на Kalshi этот исход стоит 9%", t)
+        self.assertIn("Министр остаётся на посту", t)
+        self.assertIn("5 долей, около $0.26", t)
+        self.assertIn("от $1", t)
+        self.assertIn("деньги будут заняты", t)
+        for word in ("73", "Келли", "оценка бота"):
+            self.assertNotIn(word, t)
+
+    def test_gone_is_not_advice_to_sell(self):
+        prev = {"q": Q, "side": "ДА", "yes": True, "cost": 0.05, "url": "u", "src": "venue"}
+        c = cand(bid=0.06, ask=0.07)
+        g = L.why_gone(prev, market(bid=0.06, ask=0.07), c,
+                       L.assess(c, evidence([row(0.07)]), None, keep=True))
+        self.assertEqual((g["px"], g["bid"], g["bad"]), (0.07, 0.06, False))
+        t = plain(L.gone_message([(prev, g)]))
+        self.assertIn("Новых покупок не делать", t)
+        self.assertIn("не совет продавать", t)
+        self.assertIn("сейчас купить — 7¢, продать — 6¢", t)
+
+    def test_gone_when_source_reversed(self):
+        prev = {"q": Q, "yes": True, "cost": 0.05, "src": "venue"}
+        c = cand()
+        for ev in (evidence([row(0.02)]), evidence(w=whales(300, 900))):
+            self.assertTrue(L.why_gone(prev, market(), c, L.assess(c, ev, None, True))["bad"])
+
+    def test_messages_fit_telegram(self):
+        prev = {"q": "Q" * 150, "side": "НЕТ", "cost": 0.05, "url": "https://x/" + "s" * 160}
+        g = {"why": "w" * 90, "px": 0.05, "bid": 0.04, "bad": True}
+        # Telegram считает 4096 знаков после разбора разметки: адреса ссылок не в счёт
+        self.assertLess(len(plain(L.gone_message([(prev, g)] * L.GONE_PER_MSG))), 4096)
+        r = {"question": "Q" * 150, "side": "NO", "cost": "0.05", "result": "win"}
+        self.assertLess(len(plain(L.results_message([r] * L.GONE_PER_MSG))), 4096)
+
+
+class Journal(unittest.TestCase):
+    def rows(self, n_win, n_lose, src="venue", cost="0.05"):
+        return [{"cid": f"{src}{i}", "side": "YES", "strength": "средний", "sources": src,
+                 "cost": cost, "mkt": "0.05", "kind": "alert",
+                 "result": "win" if i < n_win else "lose"} for i in range(n_win + n_lose)]
+
+    def test_repeats_are_logged_and_gone_price_kept(self):
+        rows, c = [], cand()
+        a = L.assess(c, evidence([row()]), None)
+        self.assertTrue(L.log_add(rows, "alert", c, a, 0))
+        self.assertTrue(L.log_add(rows, "alert", c, a, 0))
+        self.assertTrue(L.log_add(rows, "digest", c, a, 0))
+        self.assertFalse(L.log_add(rows, "digest", c, a, 0))
+        L.log_gone(rows, {"cid": "0x1", "yes": True}, {"bid": 0.04, "why": "x"}, 0)
+        self.assertEqual([r.get("gone_bid") for r in rows], [None, "0.0400", None])
+
+    def test_old_file_is_readable(self):
+        old = L.LOG_COLS[:12]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(L, "LOG", Path(d) / "s.csv"):
+            with L.LOG.open("w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, old)
+                w.writeheader()
+                w.writerow(dict.fromkeys(old, "1"))
+            L.log_save(L.log_load())
+            back = L.log_load()
+        self.assertEqual((back[0]["result"], back[0]["gone_ts"]), ("1", ""))
+
+    def test_resolve(self):
+        rows = [{"cid": c, "side": s, "result": ""} for c, s in
+                (("a", "YES"), ("a", "NO"), ("b", "YES"), ("c", "YES"))]
+        api = mock.Mock()
+        api.get.return_value = [
+            {"conditionId": "a", "closed": True, "outcomePrices": '["1", "0"]'},
+            {"conditionId": "b", "closed": True, "outcomePrices": '["0.5", "0.5"]'},
+            {"conditionId": "c", "closed": True, "outcomePrices": '["0.97", "0.03"]'}]
+        self.assertEqual(len(L.log_resolve(api, rows)), 3)
+        self.assertEqual([r["result"] for r in rows], ["win", "lose", "half", ""])
+
+    def test_scorecard_compares_with_price(self):
+        t = plain(L.scorecard(self.rows(3, 37) + self.rows(0, 5, "news")))
+        self.assertIn("Kalshi: закрылось 40, выиграло 3 (цена обещала 2.0), итог +$20", t)
+        self.assertIn("новости (больше не источник): закрылось 5, выиграло 0", t)
+        self.assertIn("Всего +$15, а без трёх лучших ставок −$42", t)
+        self.assertIn("не доказательство", t)
+
+    def test_weak_rows_are_not_signals(self):
+        weak = [dict(r, strength="слабый") for r in self.rows(3, 3)]
+        self.assertIn("ещё не было", L.scorecard(weak))
+
+
+class Kalshi(unittest.TestCase):
+    def ask(self, search, prices, **k):
+        def get(url, params=None, timeout=0):
+            body = search if "search" in url else prices
+            return None if body is None else mock.Mock(json=lambda: body)
+        with mock.patch.object(sources, "_get", get):
+            return sources.kalshi(Q, "q", **k)
+
+    SEARCH = {"current_page": [{"event_title": TITLE, "series_ticker": "KX", "markets": [
+        {"ticker": "T1", "yes_bid_dollars": "0.0200", "yes_ask_dollars": "0.0300"}]}]}
+
+    def exact(self, t="T1", status="active"):
+        return {"markets": [{"ticker": t, "yes_bid_dollars": "0.0270",
+                             "yes_ask_dollars": "0.0310", "status": status}]}
+
+    def test_exact_price_replaces_rounded(self):
+        self.assertAlmostEqual(self.ask(self.SEARCH, self.exact())[0]["prob"], 0.029)
+        self.assertAlmostEqual(self.ask(self.SEARCH, None)[0]["prob"], 0.025)
+        self.assertEqual(self.ask(self.SEARCH, self.exact(status="settled")), [])
+
+    def test_silence_is_not_absence(self):
+        self.assertIsNone(self.ask(None, self.exact()))
+        self.assertEqual(self.ask({"current_page": []}, None), [])
+
+    def test_known_market_survives_search(self):
+        keep = [row(0.5, ticker="T9")]
+        got = self.ask({"current_page": []}, self.exact("T9"), keep=keep)
+        self.assertAlmostEqual(got[0]["prob"], 0.029)
+        self.assertEqual(self.ask({"current_page": []}, None, keep=keep), [])
+
+
+class WholeRun(unittest.TestCase):
+    """main() целиком. Каждый вызов run() — один часовой прогон."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        d = Path(tmp.name)
+        self.markets, self.closed, self.sent = [market()], [], []
+        self.ev, self.tg_down, self.asked = evidence([row(0.09)]), False, 0
+
+        def send(_self, text, *a, **k):
+            if self.tg_down:
+                raise ValueError("нет связи")
+            self.sent.append(plain(text))
+
+        def estimate(c, ev):
+            self.asked += 1
+            vs = ev["venues"]
+            return dict(opinion(0.5), venue_index=0 if vs else -1,
+                        venue_side_prob=vs[0]["prob"] if vs else -1.0)
+
+        api = mock.Mock(n_calls=0)
+        api.get.side_effect = lambda *a: self.closed
+        for target, name, new in (
+                (L, "STATE", d / "st.json"), (L, "LOG", d / "s.csv"),
+                (L, "Api", lambda **k: api), (L, "AI_PER_DAY", 100),
+                (L, "DIGEST_HOUR_UTC", 99),
+                (L, "fetch_open", lambda api, cids: ([], set())),
+                (L, "gather", lambda *a: dict(self.ev, ts=time.time())),
+                (L.pulse, "fetch_markets", lambda api, extra: list(self.markets)),
+                (L.judge, "available", lambda: True), (L.judge, "is_free", lambda: True),
+                (L.judge, "estimate", estimate), (L.time, "sleep", lambda s: None),
+                (L, "Telegram", type("T", (), {"send": send}))):
+            p = mock.patch.object(target, name, new)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def run_bot(self) -> list[str]:
+        self.sent.clear()
+        with mock.patch.object(sys, "argv", ["x"]), \
+                contextlib.redirect_stdout(io.StringIO()) as buf:
+            self.assertEqual(L.main(), 0)
+        self.log = buf.getvalue()
+        return list(self.sent)
+
+    def age(self, hours: float) -> None:
+        """Состарить собранные данные, не трогая счётчик прогонов."""
+        st = json.loads(L.STATE.read_text(encoding="utf-8"))
+        for v in st["ev"].values():
+            v["ts"] -= hours * 3600
+        L.STATE.write_text(json.dumps(st), encoding="utf-8")
+
+    def test_signal_life(self):
+        self.assertEqual(self.run_bot(), [])                 # первый прогон — ждёт повтора
+        got = self.run_bot()
+        self.assertEqual(len(got), 1)
+        self.assertIn("Средний сигнал", got[0])
+        self.assertEqual(self.run_bot(), [])                 # держится — тишина
+        self.ev = evidence([row(0.05)])                      # цены сошлись
+        self.assertEqual(self.run_bot(), [])
+        got = self.run_bot()
+        self.assertIn("Новых покупок не делать", got[0])
+        self.assertEqual(L.log_load()[0]["gone_bid"], "0.0450")
+        self.markets = [market("0x2", "Will something else entirely happen?")]
+        self.ev = evidence()
+        self.closed = [{"conditionId": "0x1", "closed": True, "outcomePrices": '["1","0"]'}]
+        got = self.run_bot()
+        self.assertEqual(len(got), 1)
+        self.assertIn("Итог: ставка выиграла", got[0])
+        self.assertEqual(self.run_bot(), [])                 # итог — один раз
+        self.assertEqual(self.asked, 1)                      # ИИ спрошен один раз
+
+    def test_stale_kalshi_price_does_not_make_a_signal(self):
+        """Lutnick 18.12: сигнал ушёл по 9%, хотя Kalshi уже стоил 5.5%."""
+        self.run_bot()
+        self.age(2.0)                                        # моложе EV_TTL_H
+        self.ev = evidence([row(0.055)])
+        self.assertEqual(self.run_bot(), [])
+        self.assertEqual(self.run_bot(), [])
+
+    def test_old_records_get_a_ticker(self):
+        """Запись ИИ, сделанная до 22.12, без тикера: берётся по названию."""
+        old = {k: v for k, v in row(0.09).items() if k != "ticker"}
+        key = cand()["key"]
+        L.STATE.write_text(json.dumps({"ai": {key: opinion(0.05, old, 0.09)}}),
+                           encoding="utf-8")
+        self.run_bot()
+        self.assertEqual(len(self.run_bot()), 1)
+        st = json.loads(L.STATE.read_text(encoding="utf-8"))
+        self.assertEqual(st["ai"][key]["venue"]["ticker"], "KX-HLUT")
+        self.assertEqual(self.asked, 0)
+
+    def test_silent_kalshi_does_not_cancel(self):
+        self.run_bot()
+        self.run_bot()
+        self.ev = evidence(ok=False)
+        for _ in range(4):
+            self.assertEqual(self.run_bot(), [])
+        self.assertIn("источники не ответили", self.log)
+        self.ev = evidence([row(0.05)])
+        self.run_bot()
+        self.assertEqual(len(self.run_bot()), 1)
+
+    def test_undelivered_messages_repeat(self):
+        self.run_bot()
+        self.tg_down = True
+        self.run_bot()
+        self.assertEqual(L.log_load(), [])
+        self.tg_down = False
+        self.assertEqual(len(self.run_bot()), 1)
+        self.closed = [{"conditionId": "0x1", "closed": True, "outcomePrices": '["0","1"]'}]
+        self.tg_down = True
+        self.run_bot()
+        self.assertEqual(L.log_load()[0]["result"], "")
+        self.tg_down = False
+        self.assertIn("ставка проиграла", self.run_bot()[0])
+
+    def test_no_ai_calls_without_reason(self):
+        self.ev = evidence()
+        self.run_bot()
+        self.assertEqual(self.asked, 0)
+
+
+class Service(unittest.TestCase):
+    def test_alarm_not_more_than_twice_a_day(self):
+        self.assertTrue(ALARM.due({}, 1e9))
+        self.assertFalse(ALARM.due({"alarm_ts": 1e9 - 3600}, 1e9))
+        self.assertTrue(ALARM.due({"alarm_ts": 1e9 - 13 * 3600}, 1e9))
+
+    def test_alarm_keeps_bot_state(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "st.json"
+            f.write_text('{"sent": {"k": {"ts": 1}}}', encoding="utf-8")
+            env = {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHAT_ID": "c", "RUN_URL": "u"}
+            with mock.patch.object(ALARM, "STATE", f), mock.patch.dict("os.environ", env), \
+                    mock.patch.object(ALARM, "send", return_value=True) as send, \
+                    contextlib.redirect_stdout(io.StringIO()):
+                ALARM.main()
+                ALARM.main()
+            st = json.loads(f.read_text(encoding="utf-8"))
+        self.assertEqual(send.call_count, 1)
+        self.assertEqual(st["sent"], {"k": {"ts": 1}})
+
+    def test_snapshot_follows_signals(self):
+        with tempfile.TemporaryDirectory() as d:
+            s, st = Path(d) / "s.csv", Path(d) / "st.json"
+            s.write_text("cid,result\na,\nb,win\n", encoding="utf-8")
+            st.write_text('{"ev": {"c": {}}}', encoding="utf-8")
+            with mock.patch.object(SNAP, "SIGNALS", s), mock.patch.object(SNAP, "LONGSHOTS", st):
+                self.assertEqual(SNAP.followed(), {"a", "c"})
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -8,17 +8,24 @@
 422, но это и не нужно: за этой границей остаются рынки, на которых всё равно
 нельзя торговать.
 
+Исключение — рынки, за которыми следит бот: из журнала сигналов (пока не
+закрылись) и из списка проверяемых дешёвых исходов. Они пишутся всегда, при
+любой цене и обороте. До 22.12 в снимках не было 19 из 73 рынков с сигналами,
+и проверить, что стало с их ценой, было не по чему.
+
 Зачем копить снимки — см. pmlib/snap.py и README, раздел 6.
 """
 from __future__ import annotations
 
+import csv
+import json
 import re
 import sys
 import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from pmlib.api import Api, ApiError, GAMMA  # noqa: E402
+from pmlib.api import Api, ApiError, GAMMA, fetch_open  # noqa: E402
 from pmlib import snap  # noqa: E402
 
 # Фильтры «рынок настоящий». Те же по смыслу, что в 05_screen.py: у мёртвого
@@ -37,6 +44,9 @@ _HIGHFREQ = re.compile(
 
 PAGE = 100
 MAX_OFFSET = 5000
+
+SIGNALS = snap.LIVE / "signals.csv"
+LONGSHOTS = snap.ROOT / "data/out/longshots_state.json"
 
 
 def _f(x, default=float("nan")) -> float:
@@ -80,6 +90,20 @@ def fetch_live(api: Api) -> list[dict]:
     return out
 
 
+def followed() -> set[str]:
+    """conditionId рынков, за которыми следит бот: журнал и проверяемые исходы."""
+    out: set[str] = set()
+    if SIGNALS.exists():
+        with SIGNALS.open(encoding="utf-8", newline="") as f:
+            out |= {r["cid"] for r in csv.DictReader(f)
+                    if r.get("cid") and not r.get("result")}
+    try:
+        out |= set(json.loads(LONGSHOTS.read_text(encoding="utf-8")).get("ev") or {})
+    except (OSError, ValueError, AttributeError):
+        pass                   # состояния нет — остаётся журнал
+    return out
+
+
 def main() -> int:
     now = time.time()
     api = Api(min_interval=0.05)
@@ -88,6 +112,11 @@ def main() -> int:
     if not raw:
         print("! gamma не отдала ни одного рынка")
         return 1
+    must = followed()
+    extra, unsure = fetch_open(api, sorted(must - {str(r.get("conditionId")) for r in raw}))
+    raw += extra
+    print(f"под наблюдением бота: {len(must)}, дозапрошено: {len(extra)}"
+          f"{f', не ответили: {len(unsure)}' if unsure else ''}", flush=True)
 
     reg, next_id = snap.registry_load()
     prev = snap.state_load()
@@ -106,14 +135,18 @@ def main() -> int:
         q = r.get("question") or ""
         bid, ask = _f(r.get("bestBid")), _f(r.get("bestAsk"))
         last, vol = _f(r.get("lastTradePrice")), _f(r.get("volumeNum"), 0.0)
-        if not (bid > MIN_BID and ask < MAX_ASK and (ask - bid) <= MAX_SPREAD):
+        keep = cid in must and bid == bid and ask == ask
+        if not keep and not (bid > MIN_BID and ask < MAX_ASK
+                             and (ask - bid) <= MAX_SPREAD):
             n_skip += 1
             continue
-        if vol < MIN_VOL or _HIGHFREQ.search(q) or not r.get("enableOrderBook"):
+        if keep:
+            pass               # рынок с сигналом пишем при любой цене и обороте
+        elif vol < MIN_VOL or _HIGHFREQ.search(q) or not r.get("enableOrderBook"):
             n_skip += 1
             continue
         left_h = (_end_ts(r.get("endDate")) - now) / 3600.0
-        if left_h == left_h and left_h < MIN_HOURS_LEFT:   # NaN пропускаем
+        if not keep and left_h == left_h and left_h < MIN_HOURS_LEFT:   # NaN пропускаем
             n_skip += 1
             continue
 
