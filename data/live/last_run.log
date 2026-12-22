@@ -1,14 +1,12 @@
-живых рынков: 4200 | дешёвых исходов: 72
-подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 1
-  ИИ: 4.5% (high) при цене 6.1¢ — Will the Bank of Russia decrease the key rate by 25 bps at t [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Банк России на заседании 18 декабря 2026 года прямо исключил снижение ставки в феврале 2027 года и sinalизировал о возможном повышении из-за
+живых рынков: 4200 | дешёвых исходов: 74
+подтверждения собраны по 12 исходам, перепроверено кандидатов в сигналы: 2
 ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 72 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
+оценено: 74 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
   средний  ДА  15.1¢ рынок 14.5% | Kalshi 14.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   5.9¢ рынок  5.8% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   4.2¢ рынок  4.2% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   5.8¢ рынок  5.7% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   4.0¢ рынок  3.9% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
-  слабый   ДА   4.7¢ рынок  4.5% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   ДА   3.7¢ рынок  3.5% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
-  слабый   ДА   5.0¢ рынок  4.7% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+  слабый   НЕТ 13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
+  слабый   ДА   5.0¢ рынок  4.8% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 63

@@ -3990,3 +3990,6 @@ id,cid,slug,question,end,neg
 3989,0x12d781610ca7fdd17249557b57e09f454b92667cfaecfb60f0a97abbbbf7a652,will-the-bank-of-brazil-make-no-change-to-the-target-for-the-selic-rate-at-the-january-2027-meeting,Will the Bank of Brazil make no change to the target for the Selic rate at the January meeting?,2027-01-27T23:59:00Z,1
 3990,0x6b72c3d4db0c442ba8cdee4c6b052fd4c39f489a49633e739143543f6449252a,will-waymo-launch-in-london-by-december-31-2026-20260626202855281,"Will Waymo launch in Las Vegas, NV by December 31 2026?",2027-01-01T04:59:00Z,0
 3991,0x80ac8aab5fd1f81eb1265f92b83ce1d0a628e61a91b53b828bc88a426abfdf27,will-deepseek-have-the-best-chinese-ai-model-at-the-end-of-december-2026,Will DeepSeek have the best Chinese AI model at the end of December 2026?,2027-01-01T04:59:00Z,1
+3992,0x01870ba75efdeab8adabf717a6c7545c26000000000000000000000000000000,will-bitcoin-reach-54k-december-21-27-2026,"Will Bitcoin reach $54,000 December 21-27?",2026-12-28T05:00:00Z,0
+3993,0x01de7d75cb6763a9d52af81a9ebb43b14c000000000000000000000000000000,will-bitcoin-reach-50k-december-21-27-2026,"Will Bitcoin reach $50,000 December 21-27?",2026-12-28T05:00:00Z,0
+3994,0x01d8c08656fcd64a0524f2bcf7aa7dc0eb000000000000000000000000000000,bitcoin-above-46k-on-december-23-2026,"Will the price of Bitcoin be above $46,000 on December 23?",2026-12-23T17:00:00Z,0
