@@ -1,14 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 63
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 1
-  ИИ: 6.5% (low) при цене 7.3¢ — Will a polynomial-time classical factoring algorithm be foun [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Новости описывают только субэкспоненциальные улучшения (Google Cogentic — теоретическая гарантия, но медленнее существующих методов; алгорит
-ИИ (OpenRouter, бесплатные модели): за сутки 13 оценок из 16, бесплатно
-оценено: 63 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
-  средний  НЕТ  5.5¢ рынок  5.2% | Kalshi 7.5% | ИИ 5.4% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will France pass a national budget by December 31?
-  слабый   ДА   8.4¢ рынок  8.2% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   3.6¢ рынок  3.6% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
-  слабый   ДА   4.8¢ рынок  4.6% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   ДА   3.5¢ рынок  3.4% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
-  слабый   ДА   9.8¢ рынок  9.2% | ИИ 11.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Take-Two report less than 9 million GTA VI units sold before 2027
+живых рынков: 4200 | дешёвых исходов: 65
+подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 1
+  ИИ: 14.5% (high) при цене 15.1¢ — Will there be no change in Fed interest rates after the Janu [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Все источники сходятся: на Polymarket 84.5% на повышение на 25 бп, на Kalshi 86% на повышение к 27 янв., новости указывают на 84–89% шанс по
+ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
+оценено: 65 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 18
+  средний  ДА  15.1¢ рынок 14.5% | Kalshi 14.0% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (ждёт повтора) | Will there be no change in Fed interest rates after the January 2027 m
+  слабый   ДА   5.0¢ рынок  5.0% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   8.5¢ рынок  8.3% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   4.0¢ рынок  3.9% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
+  слабый   ДА   9.8¢ рынок  9.3% | ИИ 11.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Take-Two report less than 9 million GTA VI units sold before 2027
+  слабый   ДА   3.7¢ рынок  3.5% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 57
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 63
