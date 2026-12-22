@@ -1,14 +1,13 @@
-живых рынков: 4199 | дешёвых исходов: 67
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 0
-  ИИ: 3.5% (low) при цене 3.8¢ — Israeli airspace closed by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс закрытия израильского воздушного пространства к 31 декабря в 3.5%. Новости сообщают о «войне с Ираном», вызывающей сбои
+живых рынков: 4200 | дешёвых исходов: 70
+подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 1
 ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 67 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
-  слабый   ДА   7.1¢ рынок  7.1% | Kalshi 7.5% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   6.2¢ рынок  6.2% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА   5.1¢ рынок  4.9% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   ДА  15.0¢ рынок 14.0% | Kalshi 13.5% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
-  слабый   ДА   4.7¢ рынок  4.3% | ИИ 2.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
-  слабый   ДА   3.8¢ рынок  3.5% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
+оценено: 70 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
+  слабый   ДА   6.3¢ рынок  6.2% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+  слабый   ДА   7.1¢ рынок  6.9% | Kalshi 7.5% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА  14.0¢ рынок 13.5% | Kalshi 13.5% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
+  слабый   ДА   5.0¢ рынок  4.8% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   НЕТ  5.3¢ рынок  5.0% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 22, 2026?
+  слабый   ДА   3.9¢ рынок  3.6% | ИИ 2.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
+закрылось прошлых сигналов: 1
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 59
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 1 — отправлено | под наблюдением: 0 | запросов к Polymarket: 55
