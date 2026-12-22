@@ -1,15 +1,12 @@
 живых рынков: 4200 | дешёвых исходов: 66
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 1
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free ответила не по форме (stop), пробую следующую
-  ИИ: 2.6% (low) при цене 3.0¢ — Will Rahm Emanuel announce a Presidential run before 2027? [nvidia/nemotron-3.5-super-vl:free]
-      Новостей о том, что Эммануэль объявляет о кампании, нет; цена рынка и близкий рынок на Kalshi около двух процентов, крупных покупок на сторо
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 0
 ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 66 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
-  средний  НЕТ  5.5¢ рынок  5.3% | Kalshi 7.5% | ИИ 5.4% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will France pass a national budget by December 31?
-  слабый   ДА   4.8¢ рынок  4.8% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   ДА   7.4¢ рынок  7.2% | Kalshi 7.5% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   6.0¢ рынок  5.6% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА   6.1¢ рынок  5.7% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
+оценено: 66 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 11
+  средний  НЕТ  5.5¢ рынок  5.4% | Kalshi 7.5% | ИИ 5.4% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will France pass a national budget by December 31?
+  слабый   ДА   7.2¢ рынок  7.1% | Kalshi 7.5% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   4.1¢ рынок  4.0% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   5.9¢ рынок  5.6% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+  слабый   ДА   7.1¢ рынок  6.5% | ИИ 8.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Marco Rubio out as Secretary of State by January 31, 2027?
   слабый   ДА   3.8¢ рынок  3.5% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 57
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 56
