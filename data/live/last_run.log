@@ -1,14 +1,12 @@
-живых рынков: 4200 | дешёвых исходов: 61
+живых рынков: 4200 | дешёвых исходов: 59
 подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 1
-  ИИ: 10.5% (medium) при цене 11.1¢ — GTA VI Online released by March 31, 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Цена Polymarket (10.5%) почти совпадает с Manifold по тому же вопросу (11.0%), а лестница Kalshi показывает согласованную кривую вероятносте
 ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 61 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
+оценено: 59 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
   средний  НЕТ  5.5¢ рынок  5.2% | Kalshi 8.5% | ИИ 5.4% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will France pass a national budget by December 31?
-  слабый   ДА   7.2¢ рынок  7.1% | Kalshi 7.5% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   5.0¢ рынок  5.0% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   7.2¢ рынок  7.1% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   3.7¢ рынок  3.6% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
   слабый   ДА   5.5¢ рынок  5.3% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   НЕТ 13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
+  слабый   ДА   3.9¢ рынок  3.8% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА  11.1¢ рынок 10.5% | Manifold 11.0% | ИИ 10.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | GTA VI Online released by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 61
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 59
