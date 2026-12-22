@@ -1,14 +1,12 @@
-живых рынков: 4200 | дешёвых исходов: 65
-подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 2
+живых рынков: 4200 | дешёвых исходов: 68
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 1
 ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 65 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
-  средний  ДА  15.1¢ рынок 14.5% | Kalshi 14.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   8.6¢ рынок  8.5% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   5.0¢ рынок  5.0% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+оценено: 68 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
+  средний  ДА  15.1¢ рынок 14.5% | Kalshi 14.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will there be no change in Fed interest rates after the January 2027 m
+  слабый   ДА   7.9¢ рынок  7.8% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   4.0¢ рынок  3.9% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
-  слабый   НЕТ 13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
   слабый   ДА   5.0¢ рынок  4.8% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  -> новый средний: ДА 15.1¢ | whales | Will there be no change in Fed interest rates after the Janu
-  -> новых покупок не делать: Will France pass a national budget by December 31? — мал оборот или широк спред — по хорошей цене не войти
+  слабый   ДА   4.8¢ рынок  4.5% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   3.7¢ рынок  3.5% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
 
-сигналов: новых и усилившихся 1, причина пропала 1, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 57
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 60
