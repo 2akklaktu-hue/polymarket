@@ -103,3 +103,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result,pv,gone_ts
 2026-12-18T17:50:35Z,alert,средний,0xa04c16368ee3288419caf5e8609da3933a5a617f2ef7d8fcf5354f11f8267e25,YES,0.0908,0.0850,0.1400,0.0932,venue,"Will Alice Huang be federally charged by December 31, 2026?",,,,,
 2026-12-20T05:36:32Z,alert,средний,0x56165f5c4392da9f013c5e728cf0eec8c13d41855e0d9d4300680c0a4d480291,YES,0.0461,0.0375,0.0340,0.0370,whales,AI lab announces P vs NP solution in 2026?,,,,,
 2026-12-21T05:21:13Z,alert,средний,0x76c1a69f2b0a7fcfa97b56ddbeaad1981a8cb3d8f24c1adce62ffa2d010ebbe0,YES,0.0394,0.0345,0.0900,0.0578,news,Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?,lose,,,,
+2026-12-22T03:51:22Z,alert,средний,0x68ad245cb933f6f43524215e2c54af2049c7fd6d187d48b0e6880fe81f27064b,NO,0.0545,0.0525,0.0540,,venue,Will France pass a national budget by December 31?,,0.0750,,,
