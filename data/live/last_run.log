@@ -1,12 +1,15 @@
-живых рынков: 4200 | дешёвых исходов: 65
-подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 0
-ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 65 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 11
-  слабый   ДА   6.5¢ рынок  6.3% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+живых рынков: 4200 | дешёвых исходов: 68
+подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 1
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
+  ИИ: 7.1% (low) при цене 8.1¢ — Marco Rubio Republican nomination odds runner-up on December [nvidia/nemotron-3.5-super-vl:free]
+      Новости только упоминают Рубио как возможного кандидата в 2028, но не подтверждают его второе место в котировках PredictionMarketOdds.com на
+ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
+оценено: 68 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
+  слабый   ДА   6.3¢ рынок  6.2% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
+  слабый   ДА   7.1¢ рынок  7.0% | Kalshi 7.5% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   5.7¢ рынок  5.5% | ИИ 6.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade a Latin American country in 2026?
-  слабый   ДА   7.5¢ рынок  7.2% | Kalshi 7.5% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   5.0¢ рынок  4.8% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
+  слабый   ДА   4.7¢ рынок  4.5% | ИИ 2.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
   слабый   ДА  15.0¢ рынок 14.0% | Kalshi 13.5% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
-  слабый   ДА   4.9¢ рынок  4.5% | ИИ 2.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
-  слабый   ДА   5.8¢ рынок  5.3% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 59
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 61
