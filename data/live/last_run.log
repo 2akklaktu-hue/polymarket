@@ -1,14 +1,16 @@
-живых рынков: 4200 | дешёвых исходов: 77
-подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 2
-  ИИ: 6.0% (medium) при цене 6.7¢ — Will Jean-Luc Mélenchon win the most votes in the first roun [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Kalshi market for same outcome (Mélenchon wins Martinique first round) shows 88% YES / 12% NO, while Polymarket prices NO at 5.6%; other Pol
-ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
-оценено: 77 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 19
-  средний  НЕТ  6.7¢ рынок  5.6% | Kalshi 12.0% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (ждёт повтора) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
+живых рынков: 4200 | дешёвых исходов: 81
+подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 3
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free ответила не по форме (length), пробую следующую
+  ИИ: 94.0% (low) при цене 7.1¢ — Will Marine Le Pen win the most votes in the first round of  [nvidia/nemotron-3.5-super-vl:free]
+      Рынок оценивает шансы Ле Пен на победу в департаменте очень низко, а свежие новости не содержат конкретных данных по Мёрт-et-Мозель.
+ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
+оценено: 81 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
+  средний  НЕТ  5.8¢ рынок  5.0% | Kalshi 12.0% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
   средний  ДА  15.1¢ рынок 14.5% | Kalshi 14.0% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   5.8¢ рынок  5.8% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   4.1¢ рынок  4.0% | ИИ 6.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russia military action against an EU country by December 31, 2026?
-  слабый   НЕТ 14.0¢ рынок 13.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
   слабый   ДА   3.9¢ рынок  3.8% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
+  слабый   ДА   3.9¢ рынок  3.8% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
+  слабый   НЕТ 10.0¢ рынок  9.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
+  -> новый средний: НЕТ 5.8¢ | venue | Will Jean-Luc Mélenchon win the most votes in the first roun
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 1, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 59
