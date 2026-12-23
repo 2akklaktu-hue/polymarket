@@ -402,19 +402,27 @@ def venues(question: str, query: str,
 SMART_PNL = 5000.0        # $ прибыли за всё время
 SMART_MARGIN = 0.02       # и не меньше 2% от оборота: отсекает маркет-мейкеров
 WALLET_TTL_H = 24.0 * 7
+SMART_TTL_H = 3.0         # «прибыльный» — подтверждение сигнала, его проверяем чаще
 
 
 def wallet_stats(api: Api, wallet: str, cache: dict) -> dict:
-    """Прибыль и оборот кошелька за всё время (data-api v2 leaderboard)."""
+    """Прибыль и оборот кошелька за всё время (data-api v2 leaderboard).
+
+    Отметка «прибыльный» живёт SMART_TTL_H, остальные — WALLET_TTL_H. Прежде
+    все жили неделю: 23.12 бот держал сигнал по ФРС на покупке «прибыльного»
+    кошелька, а прямой запрос показал убыток у всех шести крупнейших покупателей.
+    """
     now = time.time()
     hit = cache.get(wallet)
-    if hit and (now - float(hit.get("ts") or 0)) < WALLET_TTL_H * 3600.0:
+    ttl = SMART_TTL_H if hit and is_smart(hit) else WALLET_TTL_H
+    if hit and (now - float(hit.get("ts") or 0)) < ttl * 3600.0:
         return hit
     try:
         d = (api.get(f"{DATA}/v2/leaderboard", {"user": wallet}) or {}).get("data") or {}
     except ApiError:
-        # сбой не кэшируем: иначе кошелёк на неделю остался бы «неизвестным»
-        return {"ts": now, "pnl": None, "vol": None}
+        # Сбой не кэшируем: иначе кошелёк на неделю остался бы «неизвестным».
+        # Прежний ответ лучше, чем никакого: из-за сбоя сигнал не отменяют.
+        return hit or {"ts": now, "pnl": None, "vol": None}
     pnl, vol = _fnum(d.get("pnl")), _fnum(d.get("volume"))
     # None вместо NaN: кэш уходит в JSON, а NaN в нём невалиден
     st = {"ts": now, "pnl": pnl if pnl == pnl else None,

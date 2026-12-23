@@ -309,6 +309,29 @@ class Kalshi(unittest.TestCase):
         self.assertEqual(self.ask({"current_page": []}, None, keep=keep), [])
 
 
+class Wallets(unittest.TestCase):
+    def stats(self, age_h, pnl, answer):
+        """Ответ о кошельке, который бот узнал age_h часов назад с прибылью pnl."""
+        api = mock.Mock()
+        api.get.side_effect = [answer]
+        cache = {"w": {"ts": time.time() - age_h * 3600, "pnl": pnl, "vol": 1e5}}
+        return sources.wallet_stats(api, "w", cache), cache, api.get.call_count
+
+    LOSS = {"data": {"pnl": -900.0, "volume": 1e5}}
+
+    def test_profitable_mark_is_rechecked(self):
+        """ФРС 23.12: сигнал держался на кошельке, который уже был в убытке."""
+        st, cache, n = self.stats(5, 9000.0, self.LOSS)
+        self.assertEqual((sources.is_smart(st), cache["w"]["pnl"], n), (False, -900.0, 1))
+        self.assertEqual(self.stats(1, 9000.0, self.LOSS)[2], 0)     # проверен недавно
+        self.assertEqual(self.stats(100, -5.0, self.LOSS)[2], 0)     # и так не «за»
+
+    def test_silence_does_not_erase_the_mark(self):
+        st, cache, _ = self.stats(5, 9000.0, sources.ApiError("503"))
+        self.assertTrue(sources.is_smart(st))
+        self.assertLess(cache["w"]["ts"], time.time() - 4 * 3600)    # спросим снова
+
+
 class WholeRun(unittest.TestCase):
     """main() целиком. Каждый вызов run() — один часовой прогон."""
 
