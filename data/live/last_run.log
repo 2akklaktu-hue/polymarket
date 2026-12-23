@@ -1,14 +1,12 @@
-живых рынков: 4200 | дешёвых исходов: 76
-подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 1
-  ИИ: 12.5% (low) при цене 13.0¢ — Israeli airspace closed by January 31, 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок оценивает шанс закрытия в 12.5%; более ранний срок (31 декабря) стоит всего 3.2%, а более поздний (31 марта) — 23.5%, что согласуется 
+живых рынков: 4200 | дешёвых исходов: 82
+подтверждения собраны по 11 исходам, перепроверено кандидатов в сигналы: 2
 ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 76 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+оценено: 82 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
   средний  НЕТ  5.8¢ рынок  5.0% | Kalshi 12.0% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
   средний  ДА  15.1¢ рынок 14.5% | Kalshi 14.0% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   5.7¢ рынок  5.5% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by January 31, 2027?
   слабый   ДА   5.0¢ рынок  4.8% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
   слабый   ДА  15.1¢ рынок 14.5% | ИИ 14.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump be impeached by March 31, 2027?
+  слабый   ДА   3.9¢ рынок  3.8% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 64
