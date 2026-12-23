@@ -1,12 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 78
-подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 0
-ИИ (OpenRouter, бесплатные модели): за сутки 13 оценок из 16, бесплатно
-оценено: 78 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
-  средний  НЕТ  6.1¢ рынок  5.2% | Kalshi 11.0% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
+живых рынков: 4200 | дешёвых исходов: 72
+подтверждения собраны по 11 исходам, перепроверено кандидатов в сигналы: 1
+  ИИ: 5.9% (medium) при цене 6.6¢ — Tesla and SpaceX merger officially announced by February 28, [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Множество независимых источников (HackerNoon, Motley Fool, Crypto Briefing, Invezz) сообщают, что переговоры о слиянии прекращены 7 декабря 
+ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
+оценено: 72 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
+  средний  НЕТ  6.1¢ рынок  5.2% | Kalshi 10.5% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
   средний  ДА  12.1¢ рынок 11.5% | Kalshi 12.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   4.1¢ рынок  4.0% | ИИ 3.7% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Iran full airspace closure by December 31?
+  слабый   ДА   4.0¢ рынок  3.9% | ИИ 3.7% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Iran full airspace closure by December 31?
   слабый   ДА  14.1¢ рынок 13.5% | ИИ 13.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Marco Rubio announce a presidential run by March 31, 2027?
   слабый   ДА   4.0¢ рынок  3.8% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
   слабый   НЕТ  9.0¢ рынок  8.5% | ИИ 9.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 53
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 63
