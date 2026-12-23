@@ -1,12 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 80
-подтверждения собраны по 11 исходам, перепроверено кандидатов в сигналы: 1
-ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
-оценено: 80 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
+живых рынков: 4200 | дешёвых исходов: 79
+подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 1
+  ИИ: 14.0% (low) при цене 15.1¢ — Will Trump be impeached by March 31, 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Новости содержат только призывы к импичменту и спекуляции о «скандале с Nvidia», без сообщений о реальных действиях Палаты представителей; у
+ИИ (OpenRouter, бесплатные модели): за сутки 3 оценок из 16, бесплатно
+оценено: 79 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
   средний  НЕТ  5.8¢ рынок  5.0% | Kalshi 12.0% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
   средний  ДА  15.1¢ рынок 14.5% | Kalshi 14.0% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   3.9¢ рынок  3.9% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
-  слабый   НЕТ 10.0¢ рынок  9.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
+  слабый   ДА   5.6¢ рынок  5.5% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   5.0¢ рынок  4.8% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
-  слабый   ДА   3.4¢ рынок  3.1% | Kalshi 2.5% | ИИ 3.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will François Hollande win the 2027 French presidential election?
+  слабый   ДА  15.1¢ рынок 14.5% | ИИ 14.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump be impeached by March 31, 2027?
+  слабый   ДА   3.9¢ рынок  3.8% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 59
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 56
