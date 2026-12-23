@@ -743,12 +743,14 @@ def why_gone(prev: dict, m: dict | None, c: dict | None,
     if asm["whales_ok"] and asm["venue_no"]:
         return res(f"на {asm['venue']['venue']} этот исход не дороже — "
                    f"{pct(asm['pv'])}, а купить здесь стоит {cents(c['cost'])}")
-    if asm["pv"] is not None:
-        return res(f"цены сошлись: {asm['venue']['venue']} даёт {pct(asm['pv'])}, "
-                   f"здесь {pct(c['mkt'])}")
-    if "venue" in str(prev.get("src") or ""):
+    # Причина — про тот источник, на котором держался сигнал. Иначе сигнал
+    # по кошелькам «пропадал» из-за цены Kalshi, которая его не подтверждала.
+    if "venue" not in str(prev.get("src") or ""):
+        return res("за двое суток новых покупок от прибыльных кошельков нет")
+    if asm["pv"] is None:
         return res("такого же рынка на Kalshi бот больше не находит")
-    return res("за двое суток новых покупок от прибыльных кошельков нет")
+    return res(f"цены сошлись: {asm['venue']['venue']} даёт {pct(asm['pv'])}, "
+               f"здесь {pct(c['mkt'])}")
 
 
 def gone_message(items: list[tuple[dict, dict]]) -> str:

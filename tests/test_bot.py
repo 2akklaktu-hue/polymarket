@@ -219,6 +219,18 @@ class Texts(unittest.TestCase):
             self.assertTrue(L.why_gone(prev, market(), c,
                                        L.assess(c, ev, None, "venue"))["bad"])
 
+    def test_gone_names_the_source_that_went_silent(self):
+        """ФРС 23.12: сигнал держали кошельки, а причиной назвали цену Kalshi."""
+        c, v = cand(), row(0.05)
+        near = L.assess(c, evidence([v]), opinion(0.05, v, 0.05))
+        self.assertIsNotNone(near["pv"])
+        for src, a, want in (("whales", near, "кошельков нет"),
+                             ("venue", near, "цены сошлись"),
+                             ("venue+whales", near, "цены сошлись"),
+                             ("whales", L.assess(c, evidence(), None), "кошельков нет"),
+                             ("venue", L.assess(c, evidence(), None), "больше не находит")):
+            self.assertIn(want, L.why_gone({"src": src}, market(), c, a)["why"], src)
+
     def test_messages_fit_telegram(self):
         prev = {"q": "Q" * 150, "side": "НЕТ", "cost": 0.05, "url": "https://x/" + "s" * 160}
         g = {"why": "w" * 90, "px": 0.05, "bid": 0.04, "bad": True}
