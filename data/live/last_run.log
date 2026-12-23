@@ -1,15 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 82
-подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 0
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (503: Provider returned error)
-  ИИ: 4.0% (low) при цене 5.1¢ — Tesla and SpaceX merger officially announced by January 31,  [nvidia/nemotron-3.5-super-vl:free]
-      Новости сообщают, что переговоры о слиянии Tesla и SpaceX прекращены, а рыночная цена уже отражает низкую вероятность объявления до конца ян
-ИИ (OpenRouter, бесплатные модели): за сутки 12 оценок из 16, бесплатно
-оценено: 81 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
-  средний  НЕТ  6.1¢ рынок  5.0% | Kalshi 11.0% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
+живых рынков: 4200 | дешёвых исходов: 83
+подтверждения собраны по 11 исходам, перепроверено кандидатов в сигналы: 1
+  ИИ: 8.0% (low) при цене 9.4¢ — Will Anthropic have the best AI model at the end of December [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок сильно favoreт OpenAI (74%) и Google (17%); свежие новости негативны для Anthropic (обвинения в читинге, безопасность, бенчмарк OpenAI
+ИИ (OpenRouter, бесплатные модели): за сутки 13 оценок из 16, бесплатно
+оценено: 83 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 22
+  средний  НЕТ  6.1¢ рынок  5.2% | Kalshi 11.0% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
   средний  ДА  12.1¢ рынок 11.5% | Kalshi 12.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will there be no change in Fed interest rates after the January 2027 m
   слабый   ДА   3.7¢ рынок  3.6% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
-  слабый   ДА   5.9¢ рынок  5.8% | Kalshi 6.3% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   3.8¢ рынок  3.7% | ИИ 3.7% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Iran full airspace closure by December 31?
+  слабый   НЕТ 12.3¢ рынок 11.9% | ИИ 7.1% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Marco Rubio Republican nomination odds runner-up on December 31?
   слабый   ДА  14.1¢ рынок 13.5% | ИИ 13.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Marco Rubio announce a presidential run by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 61
