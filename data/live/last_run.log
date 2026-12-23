@@ -1,12 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 82
-подтверждения собраны по 11 исходам, перепроверено кандидатов в сигналы: 2
-ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 82 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+живых рынков: 4200 | дешёвых исходов: 84
+подтверждения собраны по 12 исходам, перепроверено кандидатов в сигналы: 1
+  ИИ: 11.3% (medium) при цене 11.9¢ — Will Avengers: Doomsday have the best domestic opening week  [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Новости подтверждают, что «Мстители: День рока» установил новый рекорд кассовых сборов в первый уик-энд в США ($365 млн против $360 млн у «Ч
+ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
+оценено: 84 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 21
   средний  НЕТ  5.8¢ рынок  5.0% | Kalshi 12.0% | ИИ 6.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
   средний  ДА  15.1¢ рынок 14.5% | Kalshi 14.0% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | whales (прислан) | Will there be no change in Fed interest rates after the January 2027 m
+  слабый   ДА   5.9¢ рынок  5.8% | Kalshi 3.0% | ИИ 9.0% (medium) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА  13.0¢ рынок 12.5% | Kalshi 11.0% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by January 31, 2027?
-  слабый   ДА   5.0¢ рынок  4.8% | ИИ 10.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Hamas agree to disarm by December 31?
   слабый   ДА  15.1¢ рынок 14.5% | ИИ 14.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump be impeached by March 31, 2027?
-  слабый   ДА   3.9¢ рынок  3.8% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 64
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 61
