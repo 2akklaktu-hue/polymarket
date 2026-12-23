@@ -53,7 +53,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from pmlib import judge, sources  # noqa: E402
+from pmlib import book, judge, sources  # noqa: E402
 from pmlib.api import Api, ApiError, GAMMA, fetch_open  # noqa: E402
 from pmlib.econ import DEFAULT_FEE_RATE, taker_fee_per_share  # noqa: E402
 from pmlib.notify import Telegram, esc  # noqa: E402
@@ -89,6 +89,7 @@ MIN_VOL24_KEEP = 300.0
 # дней — 25. Плата за это — деньги в ставке заняты дольше, и бот об этом пишет.
 MIN_DAYS, MAX_DAYS = 1.0, 120.0
 LONG_DAYS = 45.0          # с этого срока в сообщении напоминание о замороженных деньгах
+OFFER_ENOUGH = 100.0      # $ в продаже по лучшей цене, после которых цену похуже не пишем
 # gamma отдаёт не больше ~2100 рынков на запрос, поэтому срок делится на окна
 WINDOWS = ((MIN_DAYS, 60.0), (60.0, MAX_DAYS))
 # Здесь слухи цену не двигают: спорт считают букмекеры, курс и погоду — модели.
@@ -237,6 +238,37 @@ def _is_yes_no(m: dict) -> bool:
     return [str(x).strip().lower() for x in o] == ["yes", "no"]
 
 
+def _token(m: dict, yes: bool) -> str:
+    """Номер нашей стороны в стакане; пусто — в ответе gamma его нет."""
+    try:
+        return str(json.loads(m.get("clobTokenIds") or "[]")[0 if yes else 1])
+    except (TypeError, ValueError, IndexError):
+        return ""
+
+
+def offer(api: Api, c: dict) -> dict | None:
+    """Сколько нашей стороны продаётся прямо сейчас. None — узнать не удалось.
+
+    px — лучшая цена продажи, usd — на сколько долларов по ней продают, near —
+    на сколько не дороже чем на тик. 24.12 у 30 из 87 дешёвых исходов по лучшей
+    цене продавали меньше чем на $5, а сообщение об этом молчало.
+    """
+    if not c.get("token"):
+        return None
+    try:
+        b = book.parse(api.book(c["token"]))
+    except (ApiError, requests.RequestException, AttributeError, KeyError,
+            TypeError, ValueError) as e:
+        # без этой строки сообщение остаётся верным, держать его незачем
+        print(f"  ! стакан «{c['q'][:50]}»: {type(e).__name__}", flush=True)
+        return None
+    if b.best_ask is None:
+        return {"px": None, "usd": 0.0, "near": 0.0}
+    eps = 1e-9                               # 0.05 + 0.01 в двоичной записи < 0.06
+    return {"px": b.best_ask, "usd": b.ask_depth_usd(b.best_ask + eps),
+            "near": b.ask_depth_usd(b.best_ask + TICK + eps)}
+
+
 def select(raw: list[dict], now: float, watching: set[str] = frozenset()) -> list[dict]:
     """Дешёвые стороны живых рынков. У рынка в диапазон попадает одна сторона.
 
@@ -311,6 +343,7 @@ def select(raw: list[dict], now: float, watching: set[str] = frozenset()) -> lis
                     by_event.get(str(ev.get("id") or ""), []), key=lambda x: -x[2])
                     if k != str(cid)][:12],
                 "min_size": _f(m.get("orderMinSize"), 5.0),
+                "token": _token(m, yes),
                 "url": (f"https://polymarket.com/event/{ev_slug}/{slug}"
                         if ev_slug and slug else
                         f"https://polymarket.com/event/{ev_slug or slug}"),
@@ -473,12 +506,19 @@ def score2(c: dict, ev: dict, now: float) -> float:
     return s + min(fresh / 4.0, 1.0)
 
 
-def assess(c: dict, ev: dict | None, ai: dict | None, keep: bool = False) -> dict:
+def assess(c: dict, ev: dict | None, ai: dict | None, keep: str = "") -> dict:
     """Проверяет оба источника и считает, сколько из них «за».
 
-    keep — сигнал уже прислан: тогда действует мягкий порог удержания
-    (VENUE_KEEP), а не порог входа. Иначе на ценах 3–15¢ сигнал включался и
-    выключался от одного тика.
+    keep — источники, которые уже подтвердили присланный сигнал («venue»,
+    «whales», «venue+whales»; пусто — сигнал ещё не прислан). Для них действует
+    мягкий порог удержания (VENUE_KEEP), иначе на ценах 3–15¢ сигнал включался
+    и выключался от одного тика. Остальные проверяются по порогу входа: 23.12
+    сигнал по кошельку (ФРС, 12.1¢) стал в отчёте «сильным» при 14% на Kalshi —
+    мягкий порог засчитал источник, который сигнал никогда не подтверждал.
+
+    Покупка кошелька не считается, если на Kalshi тот же исход не дороже, чем
+    здесь: два рынка с настоящими деньгами согласны, что цена верная. 22.12 так
+    ушёл сигнал по 15.1¢ при 14–14.5% на Kalshi (venue_no).
 
     Оценка ИИ (p_ai) здесь только записывается: ни «за», ни «против» она не
     голосует и на ориентир в сообщении не влияет.
@@ -486,7 +526,7 @@ def assess(c: dict, ev: dict | None, ai: dict | None, keep: bool = False) -> dic
     ev = ev or {}
     w = ev.get("whales") or {}
     cost = c["cost"]
-    ratio, gap, slack = ((VENUE_KEEP, 0.0, TICK) if keep
+    ratio, gap, slack = ((VENUE_KEEP, 0.0, TICK) if "venue" in keep
                          else (VENUE_RATIO, MIN_GAP, 0.0))
     a: dict = {"p_ai": ai["p"] if ai else None, "venue": None, "pv": None,
                "venue_exact": False}
@@ -498,15 +538,22 @@ def assess(c: dict, ev: dict | None, ai: dict | None, keep: bool = False) -> dic
                      and a["pv"] - cost >= gap
                      and a["venue"]["venue"] in REAL_MONEY
                      and venue_bid(c, a["venue"], a["pv"]) >= cost - slack)
+    # тик запаса у присланного — чтобы он не мигал от одного шага цены
+    a["venue_no"] = (a["pv"] is not None and a["venue"]["venue"] in REAL_MONEY
+                     and a["pv"] <= cost - (TICK if "whales" in keep else 0.0))
 
     a["smart_for"] = _smart_usd(w, "smart_for")
     a["smart_against"] = _smart_usd(w, "smart_against")
     a["n_smart"] = len(w.get("smart_for") or [])
     a["whales_ok"] = a["smart_for"] > 0 and a["smart_for"] > a["smart_against"]
 
-    a["level"] = int(a["venue_ok"]) + int(a["whales_ok"])
+    # повод присмотреться есть, даже если Kalshi кошельку возражает: тот ли это
+    # рынок, сперва должен проверить ИИ, а цена там может измениться
+    a["lead"] = a["venue_ok"] or a["whales_ok"]
+    whales_count = a["whales_ok"] and not a["venue_no"]
+    a["level"] = int(a["venue_ok"]) + int(whales_count)
     a["sources"] = "+".join(k for k, ok in (("venue", a["venue_ok"]),
-                                            ("whales", a["whales_ok"])) if ok)
+                                            ("whales", whales_count)) if ok)
     # ориентир для сообщения — только цена на Kalshi и только если она «за»
     a["guide"] = a["pv"] if a["venue_ok"] else None
     a["ratio"] = (a["guide"] if a["guide"] is not None else c["mkt"]) / cost
@@ -524,6 +571,24 @@ def pct(p: float) -> str:
 
 def cents(p: float) -> str:
     return f"{p * 100:.1f}".rstrip("0").rstrip(".") + "¢"
+
+
+def offer_lines(c: dict) -> list[str]:
+    """Сколько можно купить по названной цене — строкой, если стакан известен."""
+    o = c.get("offer")
+    if not o:
+        return []
+    if o["px"] is None:
+        return ["В продаже сейчас ничего нет — только своей лимитной заявкой."]
+
+    def usd(x: float) -> str:
+        return "меньше чем на $1" if x < 1.0 else f"на ${x:,.0f}"
+
+    s = f"В продаже сейчас: по {cents(o['px'])} — {usd(o['usd'])}"
+    # банк здесь — десятки долларов: если хватает и по лучшей, дальше не важно
+    if o["usd"] < OFFER_ENOUGH and o["near"] >= o["usd"] + 1.0:
+        s += f", всего не дороже {cents(o['px'] + TICK)} — {usd(o['near'])}"
+    return [s + " (без комиссии)."]
 
 
 def why_lines(c: dict, ai: dict | None, a: dict) -> list[str]:
@@ -544,6 +609,11 @@ def why_lines(c: dict, ai: dict | None, a: dict) -> list[str]:
             # площадка, где исход стоит дешевле, — довод против, а не за
             L.append(f"• ⚠ <b>{name}:</b> {word} там оценивают ниже — "
                      f"в {pct(a['pv'])} (здесь {pct(c['mkt'])})")
+        elif v["venue"] in REAL_MONEY:
+            # до 24.12 такая цена не показывалась вовсе, и по сигналу одного
+            # кошелька не было видно, что Kalshi его не поддерживает
+            L.append(f"• <b>{name}:</b> {word} там оценивают в {pct(a['pv'])} "
+                     f"(здесь {pct(c['mkt'])}) — разница мала, в счёт не идёт")
     if a["smart_for"] > 0:
         n = a["n_smart"]
         who = "кошелёк" if n == 1 else "кошелька" if n < 5 else "кошельков"
@@ -597,7 +667,7 @@ def signal_message(c: dict, ev: dict | None, ai: dict | None, a: dict,
         head = "🟡 <b>Средний сигнал</b> — подтверждает один источник"
     L = [head, f"<b>{esc(c['q'])}</b>", "",
          f"Ставка: <b>{c['side']} по {cents(c['cost'])}</b> — выплата "
-         f"{1.0 / c['cost']:.0f}×",
+         f"{1.0 / c['cost']:.0f}×", *offer_lines(c),
          f"Рынок даёт {pct(c['mkt'])}{guide}", "",
          "<b>Почему рынок может ошибаться:</b>"]
     L += why_lines(c, ai, a)
@@ -670,6 +740,9 @@ def why_gone(prev: dict, m: dict | None, c: dict | None,
         return res(f"прибыльные кошельки теперь покупают обратную сторону — на "
                    f"${asm['smart_against']:,.0f} против ${asm['smart_for']:,.0f}",
                    bad=True)
+    if asm["whales_ok"] and asm["venue_no"]:
+        return res(f"на {asm['venue']['venue']} этот исход не дороже — "
+                   f"{pct(asm['pv'])}, а купить здесь стоит {cents(c['cost'])}")
     if asm["pv"] is not None:
         return res(f"цены сошлись: {asm['venue']['venue']} даёт {pct(asm['pv'])}, "
                    f"здесь {pct(c['mkt'])}")
@@ -748,8 +821,10 @@ def update_signals(rated: list[tuple], sent: dict, now: float,
     уходит всё от ALERT_LEVEL и выше, а о том, что причина пропала, сообщается
     отдельно — иначе старое сообщение звало бы покупать по ушедшей цене.
 
-    У присланного сигнала оценка посчитана по порогам удержания (level), а
-    для «усилился» нужен порог входа (entry_level). ready(t) — можно ли
+    У присланного сигнала мягкий порог действует только для источников из его
+    поля src (см. assess), поэтому рост level значит, что порог входа прошёл
+    новый источник: об этом и сообщается «усилился». Сила в сводке берётся из
+    того же level и с сообщениями не расходится. ready(t) — можно ли
     объявлять: данные собраны в этом прогоне, а при включённом ИИ исход
     посмотрел и он. unsure — рынки, по которым источник не ответил.
     """
@@ -757,13 +832,18 @@ def update_signals(rated: list[tuple], sent: dict, now: float,
     live = {t[0]["key"]: t for t in rated if t[3]["level"] >= ALERT_LEVEL}
     for key, t in live.items():
         c, asm = t[0], t[3]
-        entry = int(asm.get("entry_level", asm["level"]))
+        entry = int(asm["level"])
         prev = sent.get(key)
         if prev and prev.get("active"):
             prev["miss"], prev["ts"] = 0, now
-            if entry > int(prev.get("level") or 0) and ready(t):
-                prev["level"], prev["src"] = entry, asm["sources"]
-                events.append(("up", t))
+            if ready(t):
+                # подтвердивший однажды дальше держится на мягком пороге
+                was = str(prev.get("src") or "").split("+")
+                prev["src"] = "+".join(k for k in ("venue", "whales")
+                                       if k in was or k in asm["sources"])
+                if entry > int(prev.get("level") or 0):
+                    prev["level"] = entry
+                    events.append(("up", t))
             continue
         if entry < ALERT_LEVEL or not ready(t):
             continue                      # не дотягивает до входа или ждёт ИИ
@@ -815,7 +895,8 @@ def digest_message(rows: list[tuple], n_cands: int, n_strong: int,
     for i, (c, ev, ai, a) in enumerate(rows, 1):
         L += ["", f"{i}. <b>{esc(c['q'])}</b>",
               f"{c['side']} по {cents(c['cost'])} (выплата {1.0 / c['cost']:.0f}×) · "
-              f"рынок {pct(c['mkt'])} · <b>{STRENGTH_RU[a['level']]}</b>"]
+              f"рынок {pct(c['mkt'])} · <b>{STRENGTH_RU[a['level']]}</b>",
+              *offer_lines(c)]
         L += why_lines(c, ai, a)
         if not ai:
             L += news_lines(c, ev, now)
@@ -1046,6 +1127,8 @@ def main() -> int:
     now = time.time()
     today = time.strftime("%Y-%m-%d", time.gmtime(now))
     api = Api(min_interval=0.06)
+    # для стакана перед отправкой: он не обязателен, и долго ждать его нельзя
+    quick = Api(min_interval=0.06, timeout=10, retries=2)
     st = state_load()
 
     # gamma отдаёт не больше ~2100 рынков. Без окна дат это были самые
@@ -1139,9 +1222,9 @@ def main() -> int:
     known.sort(key=lambda c: -c["score2"])
 
     def hot(c: dict) -> bool:
-        """Тянет ли исход на сигнал — по ответу ИИ или по грубой сверке."""
+        """Есть ли повод для сигнала — по ответу ИИ или по грубой сверке."""
         ev = ev_of(c)
-        return any(assess(c, ev, x)["level"] >= ALERT_LEVEL for x in (ai_of(c), None))
+        return any(assess(c, ev, x)["lead"] for x in (ai_of(c), None))
 
     # Данные прошлых прогонов годятся, чтобы заметить исход, но не чтобы звать
     # покупать: за три часа цена на Kalshi успевает уйти. Всё, что тянет на
@@ -1156,7 +1239,7 @@ def main() -> int:
     pending = {c["key"] for c in known
                if c["key"] not in watching and c["cid"] in fresh
                and not ai_fresh(c, st["ai"].get(c["key"]), now)
-               and assess(c, ev_of(c), None)["level"] >= ALERT_LEVEL}
+               and assess(c, ev_of(c), None)["lead"]}
     # очередь к ИИ: ждущие сигналы, затем присланные, о которых он ещё не
     # говорил, затем возможные совпадения с Kalshi. Прочие ему не показываем.
     queue = [c for c in known if c["key"] in pending or c["key"] in watching
@@ -1228,7 +1311,7 @@ def main() -> int:
         asm = assess(c, ev, ai)
         entry = asm["level"]
         if c["key"] in watching:           # присланный держится на мягких порогах
-            asm = assess(c, ev, ai, keep=True)
+            asm = assess(c, ev, ai, keep=str(st["sent"][c["key"]].get("src") or ""))
         asm["entry_level"] = entry
         rated.append((c, ev, ai, asm))
 
@@ -1286,6 +1369,11 @@ def main() -> int:
               f"рынок {c['mkt'] * 100:4.1f}% | {told} | "
               f"{asm['sources'] or 'без подтверждений'}{note} | {c['q'][:70]}",
               flush=True)
+    # Кому возразила Kalshi — тоже в отчёт: по истории видно, верно ли правило
+    for c, _ev, _ai, asm in rated:
+        if asm["whales_ok"] and asm["venue_no"]:
+            print(f"  не шлём: {c['side']} {c['cost'] * 100:.1f}¢ — кошельки «за», но "
+                  f"Kalshi {asm['pv'] * 100:.1f}%, не дороже | {c['q'][:70]}", flush=True)
 
     tg = None if a.dry else Telegram()
     log = log_load()
@@ -1369,6 +1457,7 @@ def main() -> int:
         print(f"  -> {'усилился' if kind == 'up' else 'новый'} "
               f"{STRENGTH_RU[asm['level']]}: {c['side']} {c['cost'] * 100:.1f}¢ | "
               f"{asm['sources']} | {c['q'][:60]}", flush=True)
+        c["offer"] = offer(quick, c)
         if not out(signal_message(c, ev, ai, asm, now, upgraded=kind == "up")):
             undo(c["key"])
             continue
@@ -1413,6 +1502,8 @@ def main() -> int:
                 continue
             eids.add(eid)
             top.append(t)
+            if "offer" not in t[0]:          # не присылали в этом же прогоне
+                t[0]["offer"] = offer(quick, t[0])
             if len(top) >= DIGEST_TOP:
                 break
         if out(digest_message(top, len(cands), len(strong), ai_on,

@@ -90,6 +90,31 @@ class Rules(unittest.TestCase):
         self.assertEqual((a["level"], a["sources"]), (2, "venue+whales"))
         self.assertAlmostEqual(a["guide"], 0.09)
 
+    def test_soft_threshold_only_for_confirmed_source(self):
+        """ФРС 23.12: сигнал по кошельку стал «сильным» при 14% против 12.1¢."""
+        c, v = cand(), row(0.062)                      # ×1.19: ниже входа, выше удержания
+        ai = opinion(0.05, v, 0.062)
+        for keep, want in (("", (1, "whales")), ("whales", (1, "whales")),
+                           ("venue", (2, "venue+whales"))):
+            a = L.assess(c, evidence([v], whales(900)), ai, keep)
+            self.assertEqual((a["level"], a["sources"]), want, keep)
+
+    def test_wallet_does_not_count_against_kalshi(self):
+        """ФРС 22.12: сигнал ушёл по 15.1¢, хотя на Kalshi исход стоил 14–14.5%."""
+        c, v = cand(), row(0.05)                       # цена входа 5.19¢
+        ev, ai = evidence([v], whales(900)), opinion(0.05, v, 0.05)
+        a = L.assess(c, ev, ai)
+        self.assertEqual((a["level"], a["sources"], a["lead"]), (0, "", True))
+        self.assertIn("не дороже", L.why_gone({"src": "whales"}, market(), c, a)["why"])
+        # другой рынок по мнению ИИ — возражать нечему
+        self.assertEqual(L.assess(c, ev, opinion(0.05))["level"], 1)
+        # присланный из-за одного тика не отменяется, а из-за двух — да
+        self.assertEqual(L.assess(c, ev, ai, "whales")["level"], 1)
+        self.assertEqual(L.assess(c, evidence([row(0.04)], whales(900)), ai, "whales")["level"], 0)
+        # игровые деньги Manifold не голос ни «за», ни «против»
+        m = row(0.05, venue="Manifold")
+        self.assertEqual(L.assess(c, evidence([m], whales(900)), opinion(0.05, m, 0.05))["level"], 1)
+
     def test_kalshi_price_is_fresh_not_from_ai_record(self):
         old, c = row(0.10), cand()
         ai = opinion(0.05, old, 0.10)
@@ -141,11 +166,46 @@ class Texts(unittest.TestCase):
         for word in ("73", "Келли", "оценка бота"):
             self.assertNotIn(word, t)
 
+    def test_near_kalshi_price_is_shown(self):
+        c, v = cand(), row(0.06)
+        ai = opinion(0.05, v, 0.06)
+        ev = evidence([v], whales(900))
+        t = plain("\n".join(L.why_lines(c, ai, L.assess(c, ev, ai))))
+        self.assertIn("Kalshi: тот же исход там оценивают в 6% (здесь 4.8%) — разница мала", t)
+
+    def test_offer(self):
+        """Сколько продаётся: лучший аск у CLOB — последний в списке."""
+        def ask(asks, token='["yes", "no"]', yes=True):
+            api = mock.Mock()
+            api.book.return_value = {"asks": [{"price": p, "size": s} for p, s in asks]}
+            c = L.select([market(clobTokenIds=token) if yes else
+                          market(bid=0.95, ask=0.955, clobTokenIds=token)], time.time())[0]
+            c["offer"] = L.offer(api, c)
+            return "".join(L.offer_lines(c)), api.book
+
+        t, book = ask([("0.9", "10"), ("0.06", "3500"), ("0.05", "240")])
+        self.assertEqual(t, "В продаже сейчас: по 5¢ — на $12, всего не дороже 6¢ — "
+                            "на $222 (без комиссии).")
+        book.assert_called_once_with("yes")
+        self.assertEqual(ask([("0.06", "3500"), ("0.05", "4000")])[0],
+                         "В продаже сейчас: по 5¢ — на $200 (без комиссии).")
+        ask([("0.05", "9")], yes=False)[1].assert_called_once_with("no")
+        self.assertIn("по 5¢ — меньше чем на $1 (", ask([("0.05", "9")])[0])
+        self.assertIn("ничего нет", ask([])[0])
+        self.assertEqual(ask([("0.05", "9")], token=None)[0], "")   # номера нет — строки нет
+
+    def test_silent_book_does_not_stop_the_signal(self):
+        api, c = mock.Mock(), cand(clobTokenIds='["yes", "no"]')
+        with contextlib.redirect_stdout(io.StringIO()):
+            for e in (L.ApiError("404"), L.requests.ConnectionError(), ValueError()):
+                api.book.side_effect = e
+                self.assertIsNone(L.offer(api, c))
+
     def test_gone_is_not_advice_to_sell(self):
         prev = {"q": Q, "side": "ДА", "yes": True, "cost": 0.05, "url": "u", "src": "venue"}
         c = cand(bid=0.06, ask=0.07)
         g = L.why_gone(prev, market(bid=0.06, ask=0.07), c,
-                       L.assess(c, evidence([row(0.07)]), None, keep=True))
+                       L.assess(c, evidence([row(0.07)]), None, keep="venue"))
         self.assertEqual((g["px"], g["bid"], g["bad"]), (0.07, 0.06, False))
         t = plain(L.gone_message([(prev, g)]))
         self.assertIn("Новых покупок не делать", t)
@@ -156,7 +216,8 @@ class Texts(unittest.TestCase):
         prev = {"q": Q, "yes": True, "cost": 0.05, "src": "venue"}
         c = cand()
         for ev in (evidence([row(0.02)]), evidence(w=whales(300, 900))):
-            self.assertTrue(L.why_gone(prev, market(), c, L.assess(c, ev, None, True))["bad"])
+            self.assertTrue(L.why_gone(prev, market(), c,
+                                       L.assess(c, ev, None, "venue"))["bad"])
 
     def test_messages_fit_telegram(self):
         prev = {"q": "Q" * 150, "side": "НЕТ", "cost": 0.05, "url": "https://x/" + "s" * 160}
@@ -269,7 +330,7 @@ class WholeRun(unittest.TestCase):
             return dict(opinion(0.5), venue_index=0 if vs else -1,
                         venue_side_prob=vs[0]["prob"] if vs else -1.0)
 
-        api = mock.Mock(n_calls=0)
+        self.api = api = mock.Mock(n_calls=0)
         api.get.side_effect = lambda *a: self.closed
         for target, name, new in (
                 (L, "STATE", d / "st.json"), (L, "LOG", d / "s.csv"),
@@ -285,9 +346,9 @@ class WholeRun(unittest.TestCase):
             p.start()
             self.addCleanup(p.stop)
 
-    def run_bot(self) -> list[str]:
+    def run_bot(self, *args: str) -> list[str]:
         self.sent.clear()
-        with mock.patch.object(sys, "argv", ["x"]), \
+        with mock.patch.object(sys, "argv", ["x", *args]), \
                 contextlib.redirect_stdout(io.StringIO()) as buf:
             self.assertEqual(L.main(), 0)
         self.log = buf.getvalue()
@@ -319,6 +380,43 @@ class WholeRun(unittest.TestCase):
         self.assertIn("Итог: ставка выиграла", got[0])
         self.assertEqual(self.run_bot(), [])                 # итог — один раз
         self.assertEqual(self.asked, 1)                      # ИИ спрошен один раз
+
+    def test_wallet_signal_and_kalshi(self):
+        """Путь сигнала ФРС 22–23.12: кошелёк «за», цена на Kalshi ходит рядом."""
+        self.markets = [market(clobTokenIds='["yes", "no"]')]
+        self.api.book.return_value = {"asks": [{"price": "0.05", "size": "240"}]}
+        self.ev = evidence([row(0.05)], whales(900))         # Kalshi не дороже — молчим
+        for _ in range(3):
+            self.assertEqual(self.run_bot(), [])
+        self.assertIn("не шлём: ДА 5.2¢", self.log)
+        self.ev = evidence([row(0.062)], whales(900))        # чуть дороже — средний
+        self.assertEqual(self.run_bot(), [])
+        got = self.run_bot()
+        self.assertIn("Средний сигнал", got[0])
+        self.assertIn("по 5¢ — на $12", got[0])
+        got = self.run_bot("--digest")                       # и в сводке он средний
+        self.assertEqual(len(got), 1)
+        self.assertIn("Сильных сигналов: 0", got[0])
+        self.assertIn("по 5¢ — на $12", got[0])
+        self.assertNotIn("· сильный", got[0])
+        self.ev = evidence([row(0.09)], whales(900))         # теперь Kalshi «за» всерьёз
+        self.assertIn("был средним", self.run_bot()[0])
+        self.ev = evidence([row(0.062)], whales(900))        # и держится на мягком пороге
+        self.assertEqual(self.run_bot(), [])
+        self.assertIn("venue+whales (прислан)", self.log)
+        self.ev = evidence([row(0.04)], whales(900))
+        self.assertEqual(self.run_bot(), [])
+        self.assertIn("не дороже", self.run_bot()[0])
+
+    def test_upgrade_is_announced_when_first_source_is_soft(self):
+        """Kalshi держится на мягком пороге, и приходит кошелёк: это «усилился»."""
+        self.run_bot()
+        self.run_bot()
+        self.ev = evidence([row(0.062)])
+        self.assertEqual(self.run_bot(), [])
+        self.ev = evidence([row(0.062)], whales(900))
+        self.assertIn("был средним", self.run_bot()[0])
+        self.assertEqual(self.run_bot(), [])
 
     def test_stale_kalshi_price_does_not_make_a_signal(self):
         """Lutnick 18.12: сигнал ушёл по 9%, хотя Kalshi уже стоил 5.5%."""
