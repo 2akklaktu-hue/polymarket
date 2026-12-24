@@ -1,10 +1,7 @@
-живых рынков: 4200 | дешёвых исходов: 63
+живых рынков: 4200 | дешёвых исходов: 64
 подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 0
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 11.5% (low) при цене 12.0¢ — Next US-Iran senior diplomatic meeting by January 31, 2027? [nvidia/nemotron-3.5-super-vl:free]
-      Цена рынка и рынок на Kalshi с тем же сроком и порогом сходятся; в новостях нет прямого сообщения о новой встрече США и Ирана до 31 января, 
 ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 63 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+оценено: 64 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
   слабый   ДА  12.0¢ рынок 11.5% | Kalshi 11.0% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
   слабый   ДА   9.8¢ рынок  9.3% | ИИ 6.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
   слабый   ДА  12.1¢ рынок 11.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Howard Lutnick out as Secretary of Commerce by January 31, 2027?
@@ -12,4 +9,4 @@
   слабый   ДА  11.1¢ рынок 10.5% | Kalshi 12.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
   слабый   НЕТ 11.1¢ рынок 10.5% | ИИ 10.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will December 2026 be the highest-grossing December ever at the domest
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 57
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 55
