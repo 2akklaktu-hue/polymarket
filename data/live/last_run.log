@@ -1,12 +1,15 @@
 живых рынков: 4200 | дешёвых исходов: 64
-подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 0
-ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 64 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+подтверждения собраны по 5 исходам, перепроверено кандидатов в сигналы: 1
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
+  ИИ: 20.0% (medium) при цене 8.0¢ — Will China delay rare earth export controls by January 10? [nvidia/nemotron-3.5-super-vl:free]
+      Свежие новости только сообщают о возможных новых ограничениях Китая, а не о продлении существующей приостановки; до 10 января осталось 18 дн
+ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
+оценено: 64 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
   слабый   ДА  12.0¢ рынок 11.5% | Kalshi 11.0% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
-  слабый   ДА   9.8¢ рынок  9.3% | ИИ 6.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
-  слабый   ДА  12.1¢ рынок 11.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Howard Lutnick out as Secretary of Commerce by January 31, 2027?
   слабый   ДА   7.3¢ рынок  7.0% | ИИ 7.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | AI lab announces Hodge Conjecture solution in 2026?
   слабый   ДА  11.1¢ рынок 10.5% | Kalshi 12.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
   слабый   НЕТ 11.1¢ рынок 10.5% | ИИ 10.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will December 2026 be the highest-grossing December ever at the domest
+  слабый   ДА   8.8¢ рынок  8.2% | ИИ 6.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
+  слабый   НЕТ  7.0¢ рынок  6.5% | ИИ 9.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 55
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 54
