@@ -1,15 +1,15 @@
-живых рынков: 4200 | дешёвых исходов: 62
-подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 0
+живых рынков: 4200 | дешёвых исходов: 66
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 0
   ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 3.1% (low) при цене 3.4¢ — Iran full airspace closure by December 31? [nvidia/nemotron-3.5-super-vl:free]
-      В новостях нет сообщений о полном закрытии воздушного пространства Ирана, только общие угрозы ответного удара и ограничения в соседних стран
-ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 62 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 11
+  ИИ: 12.5% (low) при цене 13.0¢ — Russian missile or drone impact in an EU country by December [nvidia/nemotron-3.5-super-vl:free]
+      В новостях российские удары зафиксированы только на Украине, перемирие hält, прямого попадания российской ракеты или беспилотника в страну Е
+ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
+оценено: 66 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+  слабый   ДА  13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russian missile or drone impact in an EU country by December 31, 2026?
   слабый   ДА   3.3¢ рынок  3.2% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
   слабый   ДА  11.0¢ рынок 10.5% | Kalshi 11.0% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
   слабый   ДА  12.1¢ рынок 11.5% | Kalshi 12.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   7.5¢ рынок  7.1% | ИИ 6.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
-  слабый   ДА   5.3¢ рынок  5.0% | ИИ 5.7% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | AI lab announces twin prime conjecture solution in 2026?
-  слабый   ДА   3.6¢ рынок  3.3% | Kalshi 2.5% | ИИ 3.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will François Hollande win the 2027 French presidential election?
+  слабый   НЕТ 11.1¢ рынок 10.5% | ИИ 10.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will December 2026 be the highest-grossing December ever at the domest
+  слабый   ДА   8.2¢ рынок  7.6% | ИИ 6.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 60
