@@ -1,15 +1,12 @@
-живых рынков: 4198 | дешёвых исходов: 66
-подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 1
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ! ИИ: nvidia/nemotron-3.5-super-vl:free ответила не по форме (length), пробую следующую
-  ! ИИ: openrouter/free ответила не по форме (length), пробую следующую
+живых рынков: 4200 | дешёвых исходов: 71
+подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 0
 ИИ (OpenRouter, бесплатные модели): за сутки 12 оценок из 16, бесплатно
-оценено: 66 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
-  слабый   ДА   3.1¢ рынок  3.0% | ИИ 3.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US-Canada diplomatic agreement to lower tariffs by December 31?
-  слабый   ДА   6.8¢ рынок  6.6% | Kalshi 7.5% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+оценено: 71 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
   слабый   ДА   3.3¢ рынок  3.2% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
   слабый   ДА  12.0¢ рынок 11.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russian missile or drone impact in an EU country by December 31, 2026?
+  слабый   ДА   8.6¢ рынок  8.2% | ИИ 6.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
   слабый   ДА  12.1¢ рынок 11.5% | Kalshi 9.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   8.8¢ рынок  8.3% | ИИ 6.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
+  слабый   ДА   6.7¢ рынок  6.3% | Kalshi 7.5% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   5.3¢ рынок  5.0% | ИИ 5.7% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | AI lab announces twin prime conjecture solution in 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 57
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 58
