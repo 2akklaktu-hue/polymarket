@@ -1,16 +1,15 @@
-живых рынков: 4200 | дешёвых исходов: 70
-подтверждения собраны по 11 исходам, перепроверено кандидатов в сигналы: 0
+живых рынков: 4200 | дешёвых исходов: 68
+подтверждения собраны по 6 исходам, перепроверено кандидатов в сигналы: 0
   ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 7.5% (low) при цене 8.4¢ — AI lab announces Hodge Conjecture solution in 2026? [nvidia/nemotron-3.5-super-vl:free]
-      В новостях сообщается о решениях других задач (гипотеза Бейла и BSD), но не о гипотезе Ходжа; крупные покупки идут на сторону Нет, а конкрет
-ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
-оценено: 70 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
-  слабый   ДА   3.2¢ рынок  3.0% | ИИ 3.7% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Iran full airspace closure by December 31?
+  ИИ: 11.5% (low) при цене 12.1¢ — Howard Lutnick out as Secretary of Commerce by January 31, 2 [nvidia/nemotron-3.5-super-vl:free]
+      Новости не сообщают об отставке или увольнении Лютника, только о его сенатских показаниях и скандале с чипами; рыночная цена и крупные ставк
+ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
+оценено: 68 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
   слабый   ДА  12.1¢ рынок 11.5% | Kalshi 12.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   8.8¢ рынок  8.2% | ИИ 6.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
-  слабый   НЕТ  8.0¢ рынок  7.5% | ИИ 9.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
+  слабый   ДА  12.1¢ рынок 11.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Howard Lutnick out as Secretary of Commerce by January 31, 2027?
+  слабый   НЕТ  9.0¢ рынок  8.5% | ИИ 9.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran effective ceasefire continues through December 25, 2026?
   слабый   ДА   9.1¢ рынок  8.5% | Kalshi 7.1% | ИИ 13.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Export-control chip security become law this year?
-  слабый   ДА   3.6¢ рынок  3.3% | Kalshi 2.5% | ИИ 3.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will François Hollande win the 2027 French presidential election?
-  -> новых покупок не делать: Will Jean-Luc Mélenchon win the most votes in the first roun — мал оборот или широк спред — по хорошей цене не войти
+  слабый   ДА   3.7¢ рынок  3.4% | Kalshi 2.5% | ИИ 3.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will François Hollande win the 2027 French presidential election?
+  слабый   ДА  15.1¢ рынок 14.0% | ИИ 13.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Marco Rubio announce a presidential run by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 1, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 63
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 55
