@@ -1,12 +1,15 @@
-живых рынков: 4200 | дешёвых исходов: 71
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 0
-ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
-оценено: 71 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
-  средний  НЕТ  8.1¢ рынок  7.0% | Kalshi 13.0% | ИИ 7.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
+живых рынков: 4200 | дешёвых исходов: 70
+подтверждения собраны по 12 исходам, перепроверено кандидатов в сигналы: 0
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
+  ИИ: 8.5% (low) при цене 9.2¢ — Will OpenAI have the best AI model at the end of December 20 [nvidia/nemotron-3.5-super-vl:free]
+      Рынок оценивает шанс стороны «Нет» в 8.5%, крупные покупки идут на сторону «Да», а прямых новостей о исходе нет.
+ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
+оценено: 70 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+  средний  НЕТ  7.1¢ рынок  6.5% | Kalshi 13.0% | ИИ 7.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
   слабый   ДА   3.6¢ рынок  3.6% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
-  слабый   ДА   8.5¢ рынок  8.2% | Kalshi 7.5% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   7.0¢ рынок  6.8% | Kalshi 7.5% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   4.4¢ рынок  4.2% | ИИ 2.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
   слабый   ДА  12.1¢ рынок 11.5% | Kalshi 9.5% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА  12.1¢ рынок 11.5% | Manifold 14.0% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | GTA VI Online released by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 59
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 68
