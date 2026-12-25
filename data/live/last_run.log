@@ -1,15 +1,15 @@
-живых рынков: 4199 | дешёвых исходов: 70
-подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 2
+живых рынков: 4200 | дешёвых исходов: 71
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 2
   ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 12.5% (low) при цене 13.0¢ — US x Iran effective ceasefire continues through December 31, [nvidia/nemotron-3.5-super-vl:free]
-      Свежие новости не сообщают о qualificated military action со стороны США против Ирана, а упомянутое нападение Ирана на американскую батарею 
-ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
-оценено: 70 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
+  ИИ: 6.1% (low) при цене 6.3¢ — Miguel Díaz-Canel out as President of Cuba by December 31? [nvidia/nemotron-3.5-super-vl:free]
+      Диас-Канель всё ещё руководит Кубой и publicly отвергает давление, прямых новостей об отставке или смещении нет; похожий рынок на Kalshi с т
+ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
+оценено: 71 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 14
   средний  НЕТ  7.1¢ рынок  6.0% | Kalshi 13.0% | ИИ 7.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
+  средний  ДА   6.3¢ рынок  6.1% | Kalshi 8.6% | ИИ 6.1% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (ждёт повтора) | Miguel Díaz-Canel out as President of Cuba by December 31?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
-  слабый   ДА   7.8¢ рынок  7.6% | Kalshi 7.1% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   7.8¢ рынок  7.5% | Kalshi 7.1% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   НЕТ 13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 31, 2026?
   слабый   ДА   3.7¢ рынок  3.6% | ИИ 4.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
-  слабый   ДА  14.2¢ рынок 13.6% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | P vs NP solved by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 59
