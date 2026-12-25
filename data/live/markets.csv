@@ -4123,3 +4123,7 @@ id,cid,slug,question,end,neg
 4122,0x01f892719ad0ada27217208edd5658f805000000000000000000000000000000,nfl-buf-den-2026-12-25,Bills vs. Broncos,2026-12-25T21:30:00Z,0
 4123,0x4669581cb5c701fd3632a5529ee702353d91d3d4320aba33a31683b388b83869,will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1550-by-december-31-144-471-117,Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?,2027-01-01T04:59:00Z,0
 4124,0x04d27f2b1ec53ddd04db787e732fca62aa008000000000000000000000803200,dune-part-three-2nd-weekend-box-office-threshold-50,"Will ""Dune: Part Three"" gross at least $50M on its 2nd weekend?",2026-12-27T12:00:00Z,0
+4125,0x01d7872ed61867c66a598cef1ea9e87d4f000000000000000000000000000000,itf-weber1-prihod1-2026-12-25,M15 Bali: Arthur Weber vs Oleg Prihodko,2027-01-01T02:00:00Z,0
+4126,0x770151cb17598659525b80ae8297ae9fa4b06720b8c160ccd64415121635b7fe,h100-average-rental-price-in-february-2027-above-2pt40,Will the average Ornn H100 rental price in February 2027 be above $2.40?,2027-03-01T04:59:00Z,0
+4127,0x8d23001d212151dca90f761c038ff03ab77858e5158b23aabb9ea6b569a17c2f,h200-average-rental-price-in-june-2027-above-4pt00,Will the average Ornn H200 rental price in June 2027 be above $4.00?,2027-07-01T03:59:00Z,0
+4128,0x04e774ed00ac82074b24333bf0a082e310008000000000000000000000803800,avengers-doomsday-2nd-weekend-box-office-threshold-56,"Will ""Avengers: Doomsday"" gross at least $140M on its 2nd weekend?",2026-12-27T12:00:00Z,0
