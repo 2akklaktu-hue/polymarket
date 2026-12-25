@@ -1,12 +1,15 @@
-живых рынков: 4200 | дешёвых исходов: 64
-подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 3
-ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 64 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+живых рынков: 4200 | дешёвых исходов: 70
+подтверждения собраны по 13 исходам, перепроверено кандидатов в сигналы: 2
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
+  ИИ: 4.0% (low) при цене 4.2¢ — Will Frank Ocean release an album in 2026? [nvidia/nemotron-3.5-super-vl:free]
+      Новости содержат только слухи о рождественском релизе, официального анонса альбома нет. Цена рынка уже низкая и продолжает падать, что говор
+ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
+оценено: 70 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
   средний  НЕТ  7.1¢ рынок  6.0% | Kalshi 13.0% | ИИ 7.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
-  слабый   ДА   3.6¢ рынок  3.6% | ИИ 4.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
+  слабый   ДА   3.7¢ рынок  3.6% | ИИ 4.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
   слабый   ДА  14.2¢ рынок 13.6% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | P vs NP solved by March 31, 2027?
-  слабый   ДА  12.1¢ рынок 11.5% | Kalshi 11.0% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
-  слабый   ДА   7.9¢ рынок  7.5% | Kalshi 7.1% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА  11.1¢ рынок 10.5% | Kalshi 11.0% | ИИ 14.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
+  слабый   ДА   4.0¢ рынок  3.8% | Kalshi 3.5% | ИИ 3.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will François Hollande win the 2027 French presidential election?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 64
