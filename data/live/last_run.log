@@ -1,12 +1,15 @@
-живых рынков: 4200 | дешёвых исходов: 58
-подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 3
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 58 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+живых рынков: 4199 | дешёвых исходов: 61
+подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 3
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
+  ИИ: 14.0% (low) при цене 15.1¢ — Will Pete Hegseth visit Cuba by March 31, 2027? [nvidia/nemotron-3.5-super-vl:free]
+      В новостях нет сведений о планируемом визите Хегсета на Кубу; он был на южной границе США, а нахождение в Гуантанамо по правилам не засчитыв
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 61 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 16
+  средний  ДА   4.5¢ рынок  4.1% | Kalshi 7.0% | ИИ 4.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (ждёт повтора) | Will Frank Ocean release an album in 2026?
   средний  ДА  12.1¢ рынок 11.0% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Trump not sign the chip export bill by January 8?
   слабый   ДА   3.7¢ рынок  3.6% | ИИ 4.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
   слабый   ДА   3.1¢ рынок  3.0% | ИИ 3.8% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US-Canada diplomatic agreement to lower tariffs by December 31?
-  слабый   НЕТ 12.0¢ рынок 11.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 31, 2026?
-  слабый   ДА  11.1¢ рынок 10.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Howard Lutnick out as Secretary of Commerce by January 31, 2027?
+  слабый   НЕТ 13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 31, 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 60
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 61
