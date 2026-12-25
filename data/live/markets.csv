@@ -4127,3 +4127,9 @@ id,cid,slug,question,end,neg
 4126,0x770151cb17598659525b80ae8297ae9fa4b06720b8c160ccd64415121635b7fe,h100-average-rental-price-in-february-2027-above-2pt40,Will the average Ornn H100 rental price in February 2027 be above $2.40?,2027-03-01T04:59:00Z,0
 4127,0x8d23001d212151dca90f761c038ff03ab77858e5158b23aabb9ea6b569a17c2f,h200-average-rental-price-in-june-2027-above-4pt00,Will the average Ornn H200 rental price in June 2027 be above $4.00?,2027-07-01T03:59:00Z,0
 4128,0x04e774ed00ac82074b24333bf0a082e310008000000000000000000000803800,avengers-doomsday-2nd-weekend-box-office-threshold-56,"Will ""Avengers: Doomsday"" gross at least $140M on its 2nd weekend?",2026-12-27T12:00:00Z,0
+4129,0x01f89bb7fc46c3c644d82ea13ae682dc81000000000000000000000000000000,bkkbl-lg-dae-2026-12-25,LG Sakers vs. Daegu Pegasus,2027-01-01T05:00:00Z,0
+4130,0x019fb47e0ccfd795d071a40c12381f9344000000000000000000000000000000,bkkbl-goy-mob-2026-12-25,Goyang vs. Mobis Phoebus,2027-01-01T05:00:00Z,0
+4131,0x01eaef1ef63cea1bb16936919fd1bc78fe000000000000000000000000000000,will-bitcoin-reach-56k-december-21-27-2026,"Will Bitcoin reach $56,000 December 21-27?",2026-12-28T05:00:00Z,0
+4132,0x029ff8c2358ad6364a8a4e3b8e05595736008000000000000000000000000400,will-trump-not-sign-the-chip-export-bill-by-january-8,Will Trump not sign the chip export bill by January 8?,2027-01-09T04:59:00Z,1
+4133,0x6947d1e419f570b92a6aa509cbb2eaf137fa9a0a1618b669b87a0bb354af3bd4,will-lana-del-rey-release-an-album-in-2026,Will Lana Del Rey release an album in 2026?,2027-01-02T07:59:00Z,0
+4134,0xa333c64e877fce7153de6913f1822980877e1a2e22d51098fc5645ff151e07da,will-tencent-have-the-best-chinese-ai-model-at-the-end-of-december-2026,Will Tencent have the best Chinese AI model at the end of December 2026?,2027-01-01T04:59:00Z,1
