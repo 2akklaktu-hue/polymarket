@@ -1,16 +1,15 @@
-живых рынков: 4200 | дешёвых исходов: 61
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 3
+живых рынков: 4200 | дешёвых исходов: 64
+подтверждения собраны по 11 исходам, перепроверено кандидатов в сигналы: 2
   ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 7.0% (low) при цене 8.1¢ — Will December 2026 be the highest-grossing December ever at  [nvidia/nemotron-3.5-super-vl:free]
-      Новости сообщают о rekordных сборах декабря 2026 благодаря Avengers: Doomsday и Dune, а цена рынка на сторону «нет» очень baixa, что говорит
-ИИ (OpenRouter, бесплатные модели): за сутки 14 оценок из 16, бесплатно
-оценено: 61 | сильных: 0 | средних: 2 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
-  средний  ДА   7.3¢ рынок  6.6% | Kalshi 8.6% | ИИ 6.1% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Miguel Díaz-Canel out as President of Cuba by December 31?
-  средний  ДА  12.1¢ рынок 11.0% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | whales | Will Trump not sign the chip export bill by January 8?
+  ИИ: 3.8% (low) при цене 4.5¢ — US-Canada diplomatic agreement to lower tariffs by December  [nvidia/nemotron-3.5-super-vl:free]
+      Крупных покупок дешёвой стороны нет, а против неё сделка на 1289 долларов. Новости касаются сделок Индии и только возможных переговоров Кана
+ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
+оценено: 64 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+  средний  ДА  12.1¢ рынок 11.0% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | whales (прислан) | Will Trump not sign the chip export bill by January 8?
+  слабый   ДА   8.1¢ рынок  8.0% | Kalshi 8.2% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   3.7¢ рынок  3.6% | ИИ 4.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
-  слабый   ДА   8.3¢ рынок  8.2% | Kalshi 8.2% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
-  слабый   ДА   3.6¢ рынок  3.6% | ИИ 3.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
-  -> новый средний: ДА 12.1¢ | whales | Will Trump not sign the chip export bill by January 8?
+  слабый   ДА   8.2¢ рынок  7.8% | Kalshi 7.0% | ИИ 6.1% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (прислан) | Miguel Díaz-Canel out as President of Cuba by December 31?
+  слабый   ДА  14.7¢ рынок 13.9% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | P vs NP solved by March 31, 2027?
 
-сигналов: новых и усилившихся 1, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 60
