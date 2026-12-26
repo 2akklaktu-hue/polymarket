@@ -4172,3 +4172,8 @@ id,cid,slug,question,end,neg
 4171,0x01ba3a386ff8d27d07f947ca3a72d56ba9000000000000000000000000000000,will-bitcoin-dip-to-46k-december-21-27-2026,"Will Bitcoin dip to $46,000 December 21-27?",2026-12-28T05:00:00Z,0
 4172,0x0130f4446a99dcf85c225cfbc548ac59fd000000000000000000000000000000,will-ethereum-reach-1700-december-21-27-2026,"Will Ethereum reach $1,700 December 21-27?",2026-12-28T05:00:00Z,0
 4173,0x0122ba176475679d229c02e45ea4b1aa37000000000000000000000000000000,nfl-cin-ind-2026-12-27,Bengals vs. Colts,2026-12-27T05:00:00Z,0
+4174,0x0131128168c6e4c1dde555e9fc32d7fda6000000000000000000000000000000,itf-seidel1-milova2-2026-12-26,W35 Pune: Ella Seidel vs Victoria Milovanova,2027-01-02T04:30:00Z,0
+4175,0x01f73b0d64d71f97c9149e1d381f099856000000000000000000000000000000,bkkbl-won-any-2026-12-26,Wonju DB Promy vs. Anyang,2027-01-02T05:00:00Z,0
+4176,0x025062834f4012273829892ab8e6e9b3f5008000000000000000000000000100,will-hideo-higashikokubaru-win-the-2026-miyazaki-gubernatorial-election,Will Hideo Higashikokubaru win the 2026 Miyazaki gubernatorial election?,2026-12-28T04:59:00Z,1
+4177,0x04d27f2b1ec53ddd04db787e732fca62aa008000000000000000000000802800,dune-part-three-2nd-weekend-box-office-threshold-40,"Will ""Dune: Part Three"" gross at least $40M on its 2nd weekend?",2026-12-27T12:00:00Z,0
+4178,0xb4bd0440399a198b700190832d6083de7c21b43868cd2915ecac3266786ff412,will-the-median-home-value-in-the-us-be-less-than-403000-on-december-31-2026,"Will the median home value in the US be less than $403,000 on December 31?",2027-01-11T04:59:00Z,1
