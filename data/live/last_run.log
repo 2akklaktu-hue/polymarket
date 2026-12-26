@@ -1,13 +1,15 @@
-живых рынков: 4199 | дешёвых исходов: 59
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 2
-ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 59 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
-  слабый   ДА  10.8¢ рынок 10.5% | Kalshi 9.4% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+живых рынков: 4200 | дешёвых исходов: 59
+подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 2
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
+  ИИ: 11.5% (low) при цене 12.1¢ — Marco Rubio out as Secretary of State by February 28, 2027? [nvidia/nemotron-3.5-super-vl:free]
+      Новости не сообщают об уходе Рубио с поста госсекретаря, только рассуждения о выборах 2028 года и призывы аналитиков. Цена рынка согласуется
+ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
+оценено: 59 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+  слабый   ДА  11.6¢ рынок 11.5% | Kalshi 9.4% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
   слабый   ДА   3.1¢ рынок  3.0% | ИИ 3.8% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US-Canada diplomatic agreement to lower tariffs by December 31?
-  слабый   ДА  14.0¢ рынок 13.5% | ИИ 13.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by January 31, 2027?
+  слабый   ДА   9.0¢ рынок  8.5% | Kalshi 9.4% | ИИ 6.1% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as President of Cuba by December 31?
   слабый   ДА   6.3¢ рынок  5.9% | Manifold 5.3% | ИИ 5.9% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Taylor Swift pregnant before 2027?
-  слабый   НЕТ 10.0¢ рынок  9.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 31, 2026?
-  -> новых покупок не делать: Will Frank Ocean release an album in 2026? — цены сошлись: Kalshi даёт 3.5%, здесь 2.6%
+  слабый   ДА  12.1¢ рынок 11.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Marco Rubio out as Secretary of State by February 28, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 1, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 60
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 58
