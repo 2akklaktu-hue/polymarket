@@ -1,12 +1,16 @@
-живых рынков: 4200 | дешёвых исходов: 59
-подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 3
-ИИ (OpenRouter, бесплатные модели): за сутки 0 оценок из 16, бесплатно
-оценено: 59 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
-  средний  ДА   4.3¢ рынок  3.5% | Kalshi 6.5% | ИИ 4.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Frank Ocean release an album in 2026?
+живых рынков: 4200 | дешёвых исходов: 55
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 3
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
+  ИИ: 4.0% (low) при цене 4.9¢ — Will François Hollande win the 2027 French presidential elec [nvidia/nemotron-3.5-super-vl:free]
+      Рынок оценивает победу Олланда в 4,5%, аналогичный рынок на Kalshi — в 3,5%; новости не называют его кандидатом-победителем, а лидируют Ле 펜
+ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
+оценено: 55 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+  средний  ДА   4.6¢ рынок  4.1% | Kalshi 6.5% | ИИ 4.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Frank Ocean release an album in 2026?
   слабый   ДА   3.7¢ рынок  3.6% | ИИ 4.3% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
   слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
   слабый   ДА   3.1¢ рынок  3.0% | ИИ 3.8% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US-Canada diplomatic agreement to lower tariffs by December 31?
-  слабый   НЕТ 13.0¢ рынок 12.5% | ИИ 12.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 31, 2026?
   слабый   ДА  11.1¢ рынок 10.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Howard Lutnick out as Secretary of Commerce by January 31, 2027?
+  слабый   ДА   8.0¢ рынок  7.5% | ИИ 7.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Iran by March 31, 2027?
+  -> новых покупок не делать: Will Trump not sign the chip export bill by January 8? — за двое суток новых покупок от прибыльных кошельков нет
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 2 | запросов к Polymarket: 61
+сигналов: новых и усилившихся 0, причина пропала 1, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 60
