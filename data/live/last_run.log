@@ -1,15 +1,16 @@
-живых рынков: 4196 | дешёвых исходов: 59
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 2
+живых рынков: 4200 | дешёвых исходов: 59
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 1
   ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 11.5% (low) при цене 12.0¢ — US x Iran effective ceasefire continues through December 31, [nvidia/nemotron-3.5-super-vl:free]
-      Свежих новостей об американском ударе по Ирану нет, крупные покупки идут на сторону «да», а рынки на январь показывают, что перемирие считае
-ИИ (OpenRouter, бесплатные модели): за сутки 9 оценок из 16, бесплатно
+  ИИ: 14.0% (low) при цене 15.0¢ — Russian missile or drone impact in an EU country by December [nvidia/nemotron-3.5-super-vl:free]
+      В новостях только перехват российской ракеты над Финляндией и нарушение польского воздушного пространства, но не сообщается о падении или вз
+ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
 оценено: 59 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 19
   слабый   ДА   3.5¢ рынок  3.5% | ИИ 3.1% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
-  слабый   ДА  14.1¢ рынок 13.8% | ИИ 14.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Cuba military clash in 2026?
-  слабый   ДА   5.6¢ рынок  5.5% | Kalshi 5.7% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (прислан) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   5.5¢ рынок  5.3% | ИИ 6.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
+  слабый   ДА  13.5¢ рынок 13.1% | ИИ 14.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Cuba military clash in 2026?
+  слабый   ДА  15.0¢ рынок 14.5% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Russian missile or drone impact in an EU country by December 31, 2026?
   слабый   ДА  15.0¢ рынок 14.5% | ИИ 13.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by January 31, 2027?
-  слабый   ДА  14.0¢ рынок 13.5% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | EU country blames Russia for new sabotage attack by December 31, 2026?
-  слабый   ДА   5.3¢ рынок  5.1% | ИИ 6.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
+  слабый   ДА   5.6¢ рынок  5.4% | Kalshi 5.7% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений (прислан) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  -> новых покупок не делать: Miguel Díaz-Canel out as leader of Cuba by December 31? — цены сошлись: Kalshi даёт 5.7%, здесь 5.4%
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 60
+сигналов: новых и усилившихся 0, причина пропала 1, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 64
