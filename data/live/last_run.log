@@ -1,15 +1,12 @@
-живых рынков: 4198 | дешёвых исходов: 63
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 2
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 3.2% (low) при цене 3.3¢ — Will the Fed decrease interest rates by 25 bps after the Mar [nvidia/nemotron-3.5-super-vl:free]
-      Новости и другие исходы события указывают на ожидание повышения ставки или её сохранения, а не снижения на 25 бп. Крупные покупки идут на ст
+живых рынков: 4200 | дешёвых исходов: 61
+подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 4
 ИИ (OpenRouter, бесплатные модели): за сутки 4 оценок из 16, бесплатно
-оценено: 63 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 21
+оценено: 61 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 2 | с оценкой ИИ: 22
+  средний  ДА   5.8¢ рынок  5.7% | Kalshi 9.2% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (ждёт повтора) | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  средний  ДА   6.6¢ рынок  6.0% | Kalshi 9.2% | ИИ 6.1% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (ждёт повтора) | Miguel Díaz-Canel out as President of Cuba by December 31?
   слабый   ДА   3.8¢ рынок  3.8% | ИИ 3.1% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
-  слабый   ДА   3.5¢ рынок  3.5% | ИИ 3.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
   слабый   ДА   3.3¢ рынок  3.2% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
   слабый   ДА  15.0¢ рынок 14.5% | ИИ 13.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by January 31, 2027?
-  слабый   ДА   6.0¢ рынок  5.8% | ИИ 6.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
-  слабый   ДА   8.0¢ рынок  7.7% | Kalshi 8.0% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Miguel Díaz-Canel out as leader of Cuba by December 31?
+  слабый   ДА   5.8¢ рынок  5.6% | ИИ 6.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 61
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 59
