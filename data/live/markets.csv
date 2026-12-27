@@ -4208,3 +4208,6 @@ id,cid,slug,question,end,neg
 4207,0x0184a5bd98347585b665e7b722c178eaeb000000000000000000000000000000,nfl-ne-nyj-2026-12-27-spread-home-2pt5,Spread: Jets (-2.5),2026-12-27T18:00:00Z,0
 4208,0x0170f3ff8a42550691d091c83dc15681d3000000000000000000000000000000,nfl-cle-bal-2026-12-27-spread-home-2pt5,Spread: Ravens (-2.5),2026-12-27T18:00:00Z,0
 4209,0x01b09f68e10d49891063472f9790846817000000000000000000000000000000,itf-milova2-yamala1-2026-12-27,W35 Pune: Victoria Milovanova vs Sahaja Yamalapalli,2027-01-03T04:30:00Z,0
+4210,0x015bc0c35353fe61223639d10dd25b2da2000000000000000000000000000000,nfl-sf-kc-2026-12-27,49ers vs. Chiefs,2026-12-27T21:25:00Z,0
+4211,0xf7e8ff2152dafbb4d2d70b0d73d1eb6cdc3f2f0cadd0c71a7dd7ee35b87e1d93,will-the-next-russia-ukraine-senior-diplomatic-meeting-take-place-in-the-uae-by-december-31-2027,"Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",2028-01-01T04:59:00Z,1
+4212,0x9a868a790eb18e325fd4a8e414b0921bb2f428b0314d7bf8c4b3a19a56ed6308,will-israel-have-an-alternate-prime-minister-by-february-28-2027,"Will Israel have an Alternate Prime Minister by February 28, 2027?",2027-03-01T04:59:00Z,0
