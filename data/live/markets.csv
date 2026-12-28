@@ -4269,3 +4269,6 @@ id,cid,slug,question,end,neg
 4268,0x01eadde3fafa637781e48ef5d51ce07a6a000000000000000000000000000000,nba-gsw-phx-2026-12-28,Warriors vs. Suns,2026-12-29T02:00:00Z,0
 4269,0x010aa212612832aead437408f205cb9a08000000000000000000000000000000,cuban-airspace-closed-by-december-31-2026,"Cuban airspace closed by December 31, 2026?",2027-01-01T04:59:00Z,0
 4270,0x29625b4088e63567da0a05b51035e6ed1f29208def148a60fbc090dad40916d7,cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31-2027,"Cuba leader Miguel Diaz-Canel in US custody by December 31, 2027?",2028-01-01T04:59:00Z,0
+4271,0x015e77524ba7404b5940d4e1781a5e1a57000000000000000000000000000000,will-sierra-be-acquired-or-acquihired-before-2028,Will Sierra be acquired or acquihired before 2028?,2028-01-01T04:59:00Z,0
+4272,0x0257a4e4808032cb2cff9a3c6d080c5a03001e00000000000000000000001d00,will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026,"Will there be no next Grok model (4.8+) release by December 31, 2026?",2027-01-01T04:59:00Z,1
+4273,0x2c05ea473c99847b2f779069e713cf46369fdeb179d4c262946bef60c753f665,will-anthropic-be-the-best-ai-lab-on-january-15-2027,"Will Anthropic be the best AI lab on January 15, 2027?",2027-01-16T04:59:00Z,1
