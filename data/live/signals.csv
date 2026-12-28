@@ -119,3 +119,4 @@ ts,kind,strength,cid,side,cost,mkt,p_ai,p_est,sources,question,result,pv,gone_ts
 2026-12-27T09:53:57Z,digest,средний,0x115374e9cb26f7c375f35cdfec08167024dbfc5a20f339806d81236ed25ab781,YES,0.0560,0.0540,0.0500,,venue,Miguel Díaz-Canel out as leader of Cuba by December 31?,,0.0915,,,
 2026-12-27T09:53:57Z,digest,средний,0x2952817b1f49f7658ab3c1730fcc38a8a2fa67ca002651821870a60ee2084c1b,YES,0.0616,0.0570,0.0610,,venue,Miguel Díaz-Canel out as President of Cuba by December 31?,,0.0915,,,
 2026-12-28T10:47:54Z,alert,средний,0xc5b751a3ead913be1a0fa6f1f587a52dd1b7fb3a8f15288e43c430d54b6e8d52,YES,0.0340,0.0310,0.0500,,venue,Will Frank Ocean release an album in 2026?,,0.0800,,,
+2026-12-28T13:38:19Z,alert,средний,0xc476305664a8b06e1df5151daef77e35f90d632bd2ecc1ea29f1c945e4e1c98a,YES,0.0440,0.0405,0.0500,,whales,Ex-Cuba leader Raul Castro in US custody by December 31?,,,,,
