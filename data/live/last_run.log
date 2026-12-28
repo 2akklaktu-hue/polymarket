@@ -1,15 +1,12 @@
 живых рынков: 4200 | дешёвых исходов: 54
-подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 1
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 8.7% (low) при цене 9.5¢ — Will OpenAI have the best AI model at the end of December 20 [nvidia/nemotron-3.5-super-vl:free]
-      Рынок уже высоко оценивает шансы OpenAI, а другие исходы того же события стоят вместе очень дёшево. Новостей о том, что другая компания обго
+подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 1
 ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
-оценено: 54 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+оценено: 54 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 20
+  слабый   ДА   4.8¢ рынок  4.8% | ИИ 6.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
+  слабый   ДА  14.1¢ рынок 14.0% | ИИ 14.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Cuba military clash in 2026?
   слабый   ДА   3.0¢ рынок  2.9% | ИИ 3.1% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by December 31, 2026?
-  слабый   ДА  11.8¢ рынок 11.4% | ИИ 14.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Cuba military clash in 2026?
-  слабый   НЕТ 14.0¢ рынок 13.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 31, 2026?
-  слабый   ДА   5.7¢ рынок  5.5% | ИИ 6.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
+  слабый   НЕТ 11.0¢ рынок 10.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 31, 2026?
+  слабый   НЕТ  9.5¢ рынок  9.1% | ИИ 8.7% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will OpenAI have the best AI model at the end of December 2026?
   слабый   ДА   3.7¢ рынок  3.6% | ИИ 3.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
-  слабый   ДА   3.2¢ рынок  3.0% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 58
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 57
