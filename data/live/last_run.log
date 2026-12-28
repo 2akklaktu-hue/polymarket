@@ -1,12 +1,17 @@
-живых рынков: 4199 | дешёвых исходов: 60
+живых рынков: 4200 | дешёвых исходов: 62
 подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 0
-ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 60 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
+  ИИ: 5.0% (low) при цене 5.4¢ — Ex-Cuba leader Raul Castro in US custody by December 31? [nvidia/nemotron-3.5-super-vl:free]
+      Новости упоминают обвинение и удары по Кубе, но не сообщают, что Рауль Кастро взят под стражу США; за четыре дня до конца крупные ставки сде
+  ИИ: 11.5% (low) при цене 12.0¢ — Cuban airspace closed by December 31, 2026? [nvidia/nemotron-3.5-super-vl:free]
+      Свежие новости сообщают о запрете FAA для американских авиакомпаний и ударах по Кубе, но не о закрытии воздушного пространства самими кубинс
+ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
+оценено: 62 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 1 | с оценкой ИИ: 22
   средний  ДА   3.4¢ рынок  3.1% | Kalshi 8.0% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Will Frank Ocean release an album in 2026?
-  слабый   ДА   7.5¢ рынок  7.4% | ИИ 6.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
+  средний  ДА   5.4¢ рынок  4.8% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | whales (ждёт повтора) | Ex-Cuba leader Raul Castro in US custody by December 31?
+  слабый   ДА   6.7¢ рынок  6.6% | ИИ 6.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
   слабый   ДА   3.5¢ рынок  3.5% | ИИ 3.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
   слабый   ДА  13.0¢ рынок 12.5% | ИИ 14.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | EU country blames Russia for new sabotage attack by December 31, 2026?
-  слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.2% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
-  слабый   ДА  11.0¢ рынок 10.5% | Kalshi 10.5% | ИИ 14.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
+  слабый   ДА  12.0¢ рынок 11.5% | ИИ 11.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuban airspace closed by December 31, 2026?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 57
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 56
