@@ -1,14 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 58
-подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 0
-  ИИ: 13.5% (medium) при цене 14.1¢ — Will Marine Le Pen win the most votes in the first round of  [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рыночная цена 13.5% за NO совпадает с Kalshi (85% за победу Ле Пен в этом департаменте). Нацпolls показывают лидирующую Ле Пен, но новостей 
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 58 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
+живых рынков: 4199 | дешёвых исходов: 63
+подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 0
+  ИИ: 2.5% (medium) при цене 3.3¢ — US strike on Mexico by December 31? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      США уже нанесли удар по Кубе, Трамп заявляет о переходе к «наземным операциям» в Мексике, но за 2 дня до дедлайна удара по Мексике нет; на M
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 63 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 16
   слабый   ДА   3.6¢ рынок  3.6% | ИИ 3.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
+  слабый   ДА   3.6¢ рынок  3.6% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
   слабый   ДА  15.0¢ рынок 14.5% | ИИ 14.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by January 31, 2027?
   слабый   ДА  14.0¢ рынок 13.5% | ИИ 14.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?
-  слабый   ДА   3.5¢ рынок  3.4% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
-  слабый   НЕТ 14.1¢ рынок 13.5% | Kalshi 15.0% | ИИ 13.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Marine Le Pen win the most votes in the first round of the 2027 F
+  слабый   НЕТ 10.0¢ рынок  9.5% | ИИ 8.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | US x Iran effective ceasefire continues through December 31, 2026?
   слабый   ДА  12.1¢ рынок 11.5% | ИИ 8.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will there be no change in Fed interest rates after the January 2027 m
 
 сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 57
