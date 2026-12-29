@@ -4312,3 +4312,5 @@ id,cid,slug,question,end,neg
 4311,0x015eda835c53d6e2684f2f109fb87474ff000000000000000000000000000000,bitcoin-above-46k-on-december-29-2026,"Will the price of Bitcoin be above $46,000 on December 29?",2026-12-29T17:00:00Z,0
 4312,0x01bb6da73851f87d4173fe353e5825b2d8000000000000000000000000000000,cuba-declares-state-of-war-by-january-31,Cuba declares state of war by January 31?,2027-02-01T04:59:00Z,0
 4313,0x0257a4e4808032cb2cff9a3c6d080c5a03001e00000000000000000000001c00,will-the-next-grok-model-4pt8-be-released-on-december-31-2026,"Will the next Grok model (4.8+) be released on December 31, 2026?",2027-01-01T04:59:00Z,1
+4314,0x9e2820e6dd501127d0478c0986b21c3e6091e260e4f21b80c171fdd56e038de5,will-jahmyr-gibbs-win-the-2026-nfl-mvp,Will Jahmyr Gibbs win the 2026 NFL MVP?,2027-03-01T04:59:00Z,1
+4315,0x015a39da6afe990ea29f95f0714bbabe83000000000000000000000000000000,house-votes-on-trump-impeachment-by-january-15-2027,"House votes on Trump impeachment by January 15, 2027?",2027-01-16T04:59:00Z,0
