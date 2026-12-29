@@ -1,15 +1,12 @@
-живых рынков: 4200 | дешёвых исходов: 72
+живых рынков: 4200 | дешёвых исходов: 68
 подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 0
-  ! ИИ: nvidia/nemotron-3-ultra-550b-a55b:free не ответила (404: Provider returned error)
-  ИИ: 8.0% (low) при цене 9.0¢ — Cuban airspace closed by December 31, 2026? [nvidia/nemotron-3.5-super-vl:free]
-      Закрытие ввели американские FAA только для своих авиакомпаний, а правила требуют общего закрытия кубинскими властями для всех коммерческих р
 ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
-оценено: 72 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
-  средний  ДА   6.3¢ рынок  5.5% | Kalshi 9.5% | ИИ 5.7% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Tesla and SpaceX merger officially announced by February 28, 2027?
-  слабый   ДА   3.8¢ рынок  3.8% | ИИ 4.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
+оценено: 68 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+  средний  ДА   6.3¢ рынок  5.6% | Kalshi 9.5% | ИИ 5.7% (low) [nvidia/nemotron-3.5-super-vl:free] | venue (прислан) | Tesla and SpaceX merger officially announced by February 28, 2027?
+  слабый   ДА   3.2¢ рынок  3.1% | ИИ 4.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Cuba in 2026?
   слабый   ДА   3.6¢ рынок  3.6% | ИИ 3.6% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
+  слабый   ДА   4.3¢ рынок  4.2% | ИИ 3.5% (high) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
   слабый   ДА  15.0¢ рынок 14.5% | ИИ 14.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?
   слабый   ДА  15.0¢ рынок 14.5% | ИИ 14.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by January 31, 2027?
-  слабый   ДА   4.5¢ рынок  4.3% | ИИ 3.5% (high) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 62
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 58
