@@ -1,18 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 62
-подтверждения собраны по 11 исходам, перепроверено кандидатов в сигналы: 0
-  ИИ: 13.0% (medium) при цене 14.1¢ — Will the next Grok model (4.8+) be released on December 31,  [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Новости подтверждают, что Grok 4.8 существует и проходит бета-тестирование, но доступ ограничен SpaceX, Tesla и партнёрами — не عامةственнос
-  ИИ: 3.5% (low) при цене 3.5¢ — Will the Fed decrease interest rates by 25 bps after the Mar [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок Polymarket даёт 62.5% на повышение на 25 п.б. и 33.5% на отсутствие изменений в марте 2027 года; новости касаются только декабря 2026 
-  ИИ: 10.5% (low) при цене 11.5¢ — Will OpenAI have the best AI model on LiveBench (Coding) at  [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рынок даёт 89.5% шанса, что OpenAI возьмёт первое место на LiveBench Coding к 31 декабря. В новостях нет данных по самому LiveBench — только
-ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
-оценено: 62 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
-  слабый   ДА   3.5¢ рынок  3.5% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
-  слабый   НЕТ  3.5¢ рынок  3.4% | ИИ 3.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump not sign the chip export bill by January 8?
-  слабый   ДА   4.9¢ рынок  4.8% | ИИ 5.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
+живых рынков: 4200 | дешёвых исходов: 60
+подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 0
+  ИИ: 7.5% (low) при цене 8.0¢ — Will Trump meet with Recep Tayyip Erdoğan by January 31, 202 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает встречу в 7.5% за 33 дня до дедлайна; крупные ставки ($1.5к) идут против, но объём мал. Новостей о запланированной встрече Т
+ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
+оценено: 60 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+  слабый   ДА   4.8¢ рынок  4.8% | ИИ 5.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
+  слабый   НЕТ  3.4¢ рынок  3.4% | ИИ 3.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump not sign the chip export bill by January 8?
+  слабый   ДА   6.7¢ рынок  6.5% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
+  слабый   ДА   3.3¢ рынок  3.2% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
   слабый   ДА  15.0¢ рынок 14.5% | ИИ 14.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Israeli airspace closed by January 31, 2027?
-  слабый   ДА   6.9¢ рынок  6.6% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
-  слабый   ДА  15.1¢ рынок 14.5% | ИИ 12.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Pete Hegseth out as Secretary of Defense by January 31, 2027?
+  слабый   ДА  14.1¢ рынок 13.5% | ИИ 12.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Pete Hegseth out as Secretary of Defense by January 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 64
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 54
