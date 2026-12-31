@@ -1,14 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 59
-подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 0
-  ИИ: 3.0% (low) при цене 3.5¢ — Israeli airspace closed by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Рыночная цена 3% отражает отсутствие новостей о NOTAM или закрытии воздушного пространства к концу дня.
-ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
-оценено: 58 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
-  средний  НЕТ  6.1¢ рынок  5.5% | Kalshi 10.5% | ИИ 7.0% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will "Artificial" score at least 86 on the Rotten Tomatoes Tomatometer
-  слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
-  слабый   ДА   4.0¢ рынок  3.9% | ИИ 3.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Iran by January 31, 2027?
+живых рынков: 4192 | дешёвых исходов: 60
+подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 0
+  ИИ: 45.0% (medium) при цене 15.1¢ — Will J.D. Vance announce a presidential run by March 31, 202 [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Kalshi market for nearly identical deadline (May 1 vs March 31) prices YES at 49.5%, far above Polymarket's 14.5%; news only discusses 2028 
+ИИ (OpenRouter, бесплатные модели): за сутки 2 оценок из 16, бесплатно
+оценено: 60 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 20
+  средний  НЕТ  6.1¢ рынок  5.5% | Kalshi 9.5% | ИИ 7.0% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will "Artificial" score at least 86 on the Rotten Tomatoes Tomatometer
+  слабый   ДА   3.1¢ рынок  3.0% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
+  слабый   ДА   6.1¢ рынок  5.9% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
+  слабый   ДА  15.1¢ рынок 14.5% | ИИ 45.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will J.D. Vance announce a presidential run by March 31, 2027?
+  слабый   ДА  14.8¢ рынок 14.1% | ИИ 13.4% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Google have the best AI model at the end of December 2026?
   слабый   ДА   4.2¢ рынок  4.0% | ИИ 5.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
-  слабый   ДА  11.0¢ рынок 10.5% | ИИ 14.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?
-  слабый   ДА   4.9¢ рынок  4.7% | ИИ 6.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuban regime falls by January 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 60
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 64
