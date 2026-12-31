@@ -1,12 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 54
-подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 0
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 54 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 18
+живых рынков: 4200 | дешёвых исходов: 59
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 0
+  ИИ: 3.0% (low) при цене 3.5¢ — Israeli airspace closed by December 31, 2026? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рыночная цена 3% отражает отсутствие новостей о NOTAM или закрытии воздушного пространства к концу дня.
+ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
+оценено: 58 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 17
   средний  НЕТ  6.1¢ рынок  5.5% | Kalshi 10.5% | ИИ 7.0% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Will "Artificial" score at least 86 on the Rotten Tomatoes Tomatometer
-  слабый   НЕТ  3.2¢ рынок  3.1% | ИИ 3.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump not sign the chip export bill by January 8?
+  слабый   ДА   3.2¢ рынок  3.1% | ИИ 3.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the Fed decrease interest rates by 25 bps after the March 2027 me
+  слабый   ДА   4.0¢ рынок  3.9% | ИИ 3.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Iran by January 31, 2027?
+  слабый   ДА   4.2¢ рынок  4.0% | ИИ 5.2% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
   слабый   ДА  11.0¢ рынок 10.5% | ИИ 14.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?
-  слабый   ДА   4.0¢ рынок  3.8% | ИИ 3.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will the U.S. invade Iran by January 31, 2027?
   слабый   ДА   4.9¢ рынок  4.7% | ИИ 6.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuban regime falls by January 31, 2027?
-  слабый   ДА   6.7¢ рынок  6.3% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 57
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 60
