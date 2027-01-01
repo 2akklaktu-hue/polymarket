@@ -1,12 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 33
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 0
-ИИ (OpenRouter, бесплатные модели): за сутки 0 оценок из 16, бесплатно
-оценено: 33 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 9
-  слабый   ДА   5.3¢ рынок  5.2% | ИИ 6.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuban regime falls by January 31, 2027?
-  слабый   ДА   4.5¢ рынок  4.4% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
-  слабый   ДА   3.6¢ рынок  3.5% | ИИ 3.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
+живых рынков: 4200 | дешёвых исходов: 34
+подтверждения собраны по 7 исходам, перепроверено кандидатов в сигналы: 0
+  ИИ: 2.7% (low) при цене 3.1¢ — US-Iran Nuclear Deal by January 31, 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Новости описывают активную войну США с Ираном с февраля 2026 года, убийство Хамнеи и планирование новых ударов Трампа; дипломатический проце
+ИИ (OpenRouter, бесплатные модели): за сутки 1 оценок из 16, бесплатно
+оценено: 34 | сильных: 0 | средних: 0 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 10
+  слабый   ДА   3.5¢ рынок  3.4% | ИИ 3.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will the US confirm that aliens exist by March 31, 2027?
+  слабый   ДА   5.0¢ рынок  4.8% | ИИ 6.5% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Cuban regime falls by January 31, 2027?
   слабый   ДА  13.1¢ рынок 12.5% | ИИ 11.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump be impeached by February 28, 2027?
-  слабый   ДА  10.0¢ рынок  9.5% | ИИ 10.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuban regime falls by March 31, 2027?
+  слабый   ДА  10.0¢ рынок  9.5% | ИИ 8.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuba coup attempt by March 31, 2027?
   слабый   ДА   6.4¢ рынок  6.0% | Kalshi 5.5% | ИИ 4.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will François Hollande win the 2027 French presidential election?
+  слабый   ДА   5.5¢ рынок  5.2% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 57
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 0 | запросов к Polymarket: 53
