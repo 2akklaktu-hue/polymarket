@@ -1,17 +1,17 @@
-живых рынков: 4200 | дешёвых исходов: 48
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 0
-  ИИ: 7.0% (low) при цене 9.4¢ — Will OpenAI launch a new consumer hardware product by March  [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Новости за последний месяц — только спекулятивные обзоры трендов 2027 года и заметка о найме маркетологов в Азию; официального анонса продук
-  ИИ: 11.5% (low) при цене 12.1¢ — Venezuela election scheduled by March 31, 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Ни одна из новостей не сообщает об объявлении даты президентских выборов во Венесуэле; цена рынка снижается, что отражает отсутствие признак
-ИИ (OpenRouter, бесплатные модели): за сутки 8 оценок из 16, бесплатно
-оценено: 48 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 13
-  средний  ДА   4.9¢ рынок  4.8% | Kalshi 8.5% | ИИ 4.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Trump impeached and removed by March 31, 2027?
-  слабый   НЕТ  3.3¢ рынок  3.2% | Kalshi 4.5% | ИИ 3.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
-  слабый   ДА   4.3¢ рынок  4.1% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
+живых рынков: 4200 | дешёвых исходов: 52
+подтверждения собраны по 13 исходам, перепроверено кандидатов в сигналы: 0
+  ИИ: 2.5% (low) при цене 3.1¢ — Tesla and SpaceX merger officially announced by January 31,  [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Новости 29–31 декабря сообщают, что переговоры о слиянии прекращены 7 декабря; до дедлайна 31 января остаётся 31 день, официального заявлени
+  ИИ: 6.0% (medium) при цене 6.8¢ — Tesla and SpaceX merger officially announced by February 28, [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Несколько источников (Barron's, Foreign Policy Journal, Yahoo Finance) подтверждают, что переговоры о слиянии прекращены 7 декабря 2026 года
+ИИ (OpenRouter, бесплатные модели): за сутки 10 оценок из 16, бесплатно
+оценено: 52 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+  средний  ДА   4.8¢ рынок  4.7% | Kalshi 8.5% | ИИ 4.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Trump impeached and removed by March 31, 2027?
+  слабый   НЕТ  3.2¢ рынок  3.2% | Kalshi 4.5% | ИИ 3.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Jean-Luc Mélenchon win the most votes in the first round of the 2
   слабый   НЕТ 10.0¢ рынок  9.5% | ИИ 15.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will China delay rare earth export controls by January 10?
   слабый   ДА  12.1¢ рынок 11.5% | ИИ 11.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Venezuela election scheduled by March 31, 2027?
-  слабый   ДА   9.0¢ рынок  8.5% | ИИ 10.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuban regime falls by March 31, 2027?
+  слабый   ДА  11.1¢ рынок 10.5% | ИИ 11.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump be impeached by February 28, 2027?
+  слабый   ДА   4.4¢ рынок  4.2% | ИИ 5.0% (low) [nvidia/nemotron-3.5-super-vl:free] | без подтверждений | Will Trump veto the chip export bill?
 закрылось прошлых сигналов: 1
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 1 — отправлено | под наблюдением: 1 | запросов к Polymarket: 56
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 1 — отправлено | под наблюдением: 1 | запросов к Polymarket: 68
