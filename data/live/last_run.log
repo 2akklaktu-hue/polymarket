@@ -1,14 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 59
-подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 0
-  ИИ: 4.5% (medium) при цене 5.2¢ — Will Marine Le Pen be on the ballot for the 2027 French pres [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Polymarket (4.5% NO) и Kalshi (4% NO) сходятся в оценке; новости называют Ле Пен фаворитом выборов 2027 года без признаков дисквалификации.
-ИИ (OpenRouter, бесплатные модели): за сутки 15 оценок из 16, бесплатно
-оценено: 59 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
-  средний  ДА   4.7¢ рынок  4.7% | Kalshi 8.0% | ИИ 4.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Trump impeached and removed by March 31, 2027?
+живых рынков: 4200 | дешёвых исходов: 57
+подтверждения собраны по 12 исходам, перепроверено кандидатов в сигналы: 0
+  ИИ: 8.5% (medium) при цене 9.0¢ — US x Iran effective ceasefire continues through January 31,  [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Рынок оценивает шанс перемирия до 31 января в 8,5%, что согласуется с падающей кривой вероятностей по датам (15,5% на 15 января). Новости 31
+ИИ (OpenRouter, бесплатные модели): за сутки 16 оценок из 16, бесплатно
+оценено: 57 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 9
+  средний  ДА   4.8¢ рынок  4.7% | Kalshi 8.5% | ИИ 4.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Trump impeached and removed by March 31, 2027?
   слабый   ДА   3.1¢ рынок  3.0% | ИИ 5.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US-Iran Hormuz Agreement by January 31, 2027?
-  слабый   ДА  15.0¢ рынок 14.5% | Kalshi 14.0% | ИИ 14.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
-  слабый   ДА  10.0¢ рынок  9.5% | ИИ 10.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuban regime falls by March 31, 2027?
-  слабый   ДА  15.0¢ рынок 14.0% | ИИ 14.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran effective ceasefire continues through February 28, 2027?
-  слабый   ДА  15.0¢ рынок 14.0% | ИИ 4.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuban airspace closed by January 31, 2027?
+  слабый   ДА   9.0¢ рынок  8.5% | ИИ 8.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US x Iran effective ceasefire continues through January 31, 2027?
+  слабый   ДА  15.0¢ рынок 14.0% | Kalshi 14.0% | ИИ 14.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
+  слабый   ДА   7.1¢ рынок  6.5% | Manifold 3.9% | ИИ 5.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump be impeached by January 31, 2027?
+  слабый   ДА  12.1¢ рынок 11.0% | ИИ 11.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Venezuela election scheduled by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 61
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 68
