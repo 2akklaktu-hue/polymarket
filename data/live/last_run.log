@@ -1,12 +1,14 @@
-живых рынков: 4200 | дешёвых исходов: 70
-подтверждения собраны по 9 исходам, перепроверено кандидатов в сигналы: 0
-ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
-оценено: 70 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 15
+живых рынков: 4198 | дешёвых исходов: 65
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 0
+  ИИ: 3.0% (medium) при цене 15.6¢ — P vs NP solved by March 31, 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Нет никаких новостей о прогрессе в решении P vs NP; дедлайн 31 марта 2027 (89 дней) крайне короток для прохождения рецензирования в квалифиц
+ИИ (OpenRouter, бесплатные модели): за сутки 7 оценок из 16, бесплатно
+оценено: 65 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
   средний  ДА   4.8¢ рынок  4.8% | Kalshi 10.5% | ИИ 4.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Trump impeached and removed by March 31, 2027?
-  слабый   ДА   6.4¢ рынок  6.2% | ИИ 5.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US-Iran Hormuz Agreement by January 31, 2027?
-  слабый   ДА  14.0¢ рынок 13.5% | Kalshi 14.0% | ИИ 14.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Next US-Iran senior diplomatic meeting by January 31, 2027?
+  слабый   ДА  15.6¢ рынок 14.9% | ИИ 3.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | P vs NP solved by March 31, 2027?
   слабый   ДА  10.0¢ рынок  9.5% | ИИ 10.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuban regime falls by March 31, 2027?
+  слабый   ДА  12.1¢ рынок 11.5% | Manifold 10.0% | ИИ 5.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will Trump be impeached by January 31, 2027?
   слабый   НЕТ  9.0¢ рынок  8.5% | ИИ 15.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will China delay rare earth export controls by January 10?
   слабый   ДА  15.0¢ рынок 14.0% | ИИ 14.0% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will OpenAI IPO by March 31 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 55
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 61
