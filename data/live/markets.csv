@@ -5234,3 +5234,10 @@ id,cid,slug,question,end,neg
 5233,0x01137e8b80f78733fc1933d015ddfdc5c6000000000000000000000000000000,bitcoin-above-42k-on-january-2-2027,"Will the price of Bitcoin be above $42,000 on January 2?",2027-01-02T17:00:00Z,0
 5234,0x011d70dfb085690f3f7441c17944e2770d000000000000000000000000000000,bitcoin-above-48k-on-january-3-2027,"Will the price of Bitcoin be above $48,000 on January 3?",2027-01-03T17:00:00Z,0
 5235,0xbd732154ead2ef38389ea47cc2541fb6e5b7f1af93909943035c0f0866ba10ba,next-us-iran-senior-diplomatic-meeting-by-february-28-2027,"Next US-Iran senior diplomatic meeting by February 28, 2027?",2027-03-01T04:59:00Z,0
+5236,0x01ef9fa4080576b9b319d290541b5e7c6a000000000000000000000000000000,atp-hewitt-bu-2027-01-01,"Brisbane International, Qualification: Cruz Hewitt vs Yunchaokete Bu",2027-01-09T01:30:00Z,0
+5237,0x011c4ab5d38dadb93e53e934a6ec8788e6000000000000000000000000000000,atp-svajda-dimitro-2027-01-01,"Brisbane International, Qualification: Zachary Svajda vs Grigor Dimitrov",2027-01-09T01:30:00Z,0
+5238,0x01ef9e20c196227a2bb44d6f6e2e010142000000000000000000000000000000,wta-pigato-tormo-2027-01-01,"ASB Classic, Qualification: Lisa Pigato vs Sara Sorribes Tormo",2027-01-09T02:30:00Z,0
+5239,0x01f430c69ce5aa2990d1c794a68a9b15d3000000000000000000000000000000,itf-dougaz1-echarg1-2027-01-02,M25 Bali: Aziz Dougaz vs Moez Echargui,2027-01-09T01:00:00Z,0
+5240,0x016dc301bd6df4563f64d12e36771fb28e000000000000000000000000000000,wta-montgom-podoros-2027-01-01,"ASB Classic, Qualification: Robin Montgomery vs Nadia Podoroska",2027-01-09T01:00:00Z,0
+5241,0x01a5775a52f663b40d371202a7056f08c5000000000000000000000000000000,will-ukraine-re-enter-rai-oleksandrivka-by-january-31-2027,"Will Ukraine re-enter Rai-Oleksandrivka by January 31, 2027?",2027-02-01T04:59:00Z,0
+5242,0x04ff7d44f768ab36cc07179c84a5c4ec59008000000000000000000000803c00,jumanji-open-world-2nd-weekend-box-office-threshold-60,"Will ""Jumanji: Open World"" gross at least $30M on its 2nd weekend?",2027-01-03T12:00:00Z,0
