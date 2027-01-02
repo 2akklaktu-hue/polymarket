@@ -1,14 +1,14 @@
-живых рынков: 4199 | дешёвых исходов: 71
-подтверждения собраны по 8 исходам, перепроверено кандидатов в сигналы: 0
-  ИИ: 8.5% (low) при цене 9.4¢ — Will a polynomial-time classical factoring algorithm be foun [nvidia/nemotron-3-ultra-550b-a55b:free]
-      Нет релевантных новостей; ближайший рынок Kalshi (дедлайн 1 июля 2027) даёт 12% на YES, что согласуется с 8.5% для более раннего дедлайна 31
-ИИ (OpenRouter, бесплатные модели): за сутки 5 оценок из 16, бесплатно
-оценено: 71 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 12
+живых рынков: 4200 | дешёвых исходов: 72
+подтверждения собраны по 10 исходам, перепроверено кандидатов в сигналы: 1
+  ИИ: 14.0% (medium) при цене 15.0¢ — Will OpenAI IPO by March 31 2027? [nvidia/nemotron-3-ultra-550b-a55b:free]
+      Аналитик Nicholas Mugalli (01.01.2027) прогнозирует IPO OpenAI в сентябре‑ноябре 2027 года, что сильно позже 31 марта. На Kalshi вероятность
+ИИ (OpenRouter, бесплатные модели): за сутки 6 оценок из 16, бесплатно
+оценено: 72 | сильных: 0 | средних: 1 | ждут ИИ: 0 | ждут повтора: 0 | с оценкой ИИ: 14
   средний  ДА   4.8¢ рынок  4.8% | Kalshi 9.5% | ИИ 4.5% (medium) [nvidia/nemotron-3-ultra-550b-a55b:free] | venue (прислан) | Trump impeached and removed by March 31, 2027?
+  слабый   ДА   6.4¢ рынок  6.2% | ИИ 5.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US-Iran Hormuz Agreement by January 31, 2027?
   слабый   ДА  13.1¢ рынок 12.5% | ИИ 10.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Trump declares election interference national emergency by March 31, 2
   слабый   ДА  10.0¢ рынок  9.5% | ИИ 10.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Cuban regime falls by March 31, 2027?
   слабый   НЕТ  9.0¢ рынок  8.5% | ИИ 15.0% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | Will China delay rare earth export controls by January 10?
-  слабый   ДА   6.9¢ рынок  6.5% | ИИ 5.5% (low) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US-Iran Hormuz Agreement by January 31, 2027?
   слабый   ДА   8.0¢ рынок  7.5% | ИИ 7.5% (high) [nvidia/nemotron-3-ultra-550b-a55b:free] | без подтверждений | US-Iran Nuclear Deal by March 31, 2027?
 
-сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 55
+сигналов: новых и усилившихся 0, причина пропала 0, итогов 0 — отправлено | под наблюдением: 1 | запросов к Polymarket: 61
